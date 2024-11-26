@@ -1,0 +1,1 @@
+"/usr/local/MATLAB/R2024a/bin/glnxa64/gmake" -f MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W.mk  GENERATE_ASAP2=0 MCHP_AUTO_FLASH=1 MCHP_MULTITHREAD_COMPILATION=1 LinkWithMaster=0 OPTS="-DTID01EQ=0 -mdfp=/home/rdelpoux/.mchp_packs/Microchip/dsPIC33AK-MC_DFP/1.0.28/xc16" -j 5 -l 5 2>&1

@@ -1,0 +1,16 @@
+build/Simulink/production/MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W_main.o: \
+ MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W_main.c \
+ MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W.h rtwtypes.h \
+ MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W_types.h \
+ zero_crossing_types.h \
+ MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W_private.h
+
+MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W.h:
+
+rtwtypes.h:
+
+MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W_types.h:
+
+zero_crossing_types.h:
+
+MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W_private.h:

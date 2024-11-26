@@ -1,0 +1,920 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MF0 version="1.1" packageUris="http://schema.mathworks.com/mf0/ci/19700101 http://schema.mathworks.com/mf0/sl_data_duplicateandconsistencycheck/R2022b http://schema.mathworks.com/mf0/sl_modelref_info/R2023b http://schema.mathworks.com/mf0/slexec_mm_sto/R2023a_202208151321 http://schema.mathworks.com/mf0/sltp_mm/R2023a_202209151115">
+  <ModelRefInfoRepo.ModelRefInfoRoot type="ModelRefInfoRepo.ModelRefInfoRoot" uuid="c0dae6a0-e6bd-4a9b-9b2a-76ab5530cd7f">
+    <JITEngines>s2GmQ5NoblR910Lm0BIuXoH</JITEngines>
+    <calibrationData type="ModelRefInfoRepo.CalibrationData" uuid="481a71a5-2b23-4936-ae8b-002c5e96af4d">
+      <InternalData>[{&quot;Name&quot;:&quot;&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;R&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;L&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;gainElec&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;p&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;gainMeca&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;enable&quot;,&quot;Profile&quot;:&quot;&quot;},{&quot;Name&quot;:&quot;alpha&quot;,&quot;Profile&quot;:&quot;&quot;}]</InternalData>
+      <ModelName>MCU_regionalPolePlacementLMI_SAME54_MCLV2</ModelName>
+    </calibrationData>
+    <childModelRefInfo type="ModelRefInfoRepo.ChildModelRefInfo" uuid="461f0964-8feb-4e50-ad94-fa2093c096cf">
+      <isSingleInstance>true</isSingleInstance>
+      <modelName>MCU_regionalPolePlacementLMI_SAME54_MCLV2</modelName>
+      <modelPath>MCU_regionalPolePlacementLMI_SAME54_MCLV2</modelPath>
+    </childModelRefInfo>
+    <compiledTFinal>10.0</compiledTFinal>
+    <dataSourceInfo type="ModelRefInfoRepo.DataSourceInfo" uuid="51677f5b-1d81-4180-a58f-439793655bbe">
+      <dataSources type="ModelRefInfoRepo.SourceInfo" uuid="7077923f-4804-4341-9f1e-5f7ad6b358ec">
+        <includeAllSections>true</includeAllSections>
+        <sourceName>base workspace</sourceName>
+        <type>BaseWorkspace</type>
+      </dataSources>
+      <modelName>MCU_regionalPolePlacementLMI_SAME54_MCLV2</modelName>
+    </dataSourceInfo>
+    <dataTransferInfos>AAFJTQAAAAAOAAAAOAAAAAYAAAAIAAAAAgAAAAAAAAAFAAAACAAAAAAAAAABAAAAAQAAAAAAAAAFAAQAAQAAAAEAAAAAAAAA</dataTransferInfos>
+    <defaultsCMapping>{&quot;Inports&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;Outports&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;ParameterArguments&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;LocalParameters&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;GlobalParameters&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;InternalData&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;SharedLocalDataStores&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;GlobalDataStores&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;Constants&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;DataTransfers&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;ModelData&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;InitializeTerminate&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;Execution&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;,&quot;SharedUtility&quot;:&quot;{\&quot;Name\&quot;:\&quot;Default\&quot;,\&quot;Checksum\&quot;:\&quot;Default\&quot;,\&quot;PerInstancePropertiesChecksum\&quot;:\&quot;\&quot;,\&quot;MemorySectionName\&quot;:\&quot;None\&quot;,\&quot;MemorySectionChecksum\&quot;:\&quot;None\&quot;}&quot;}</defaultsCMapping>
+    <fastestNoncontSigFeedingDerivPorts>-1.0</fastestNoncontSigFeedingDerivPorts>
+    <fundamentalSampleTimePeriod>5e-05</fundamentalSampleTimePeriod>
+    <globalVariables>A</globalVariables>
+    <globalVariables>Bu</globalVariables>
+    <globalVariables>F</globalVariables>
+    <globalVariables>FF</globalVariables>
+    <globalVariables>FFF</globalVariables>
+    <globalVariables>FFF_bus</globalVariables>
+    <globalVariables>FF_bus</globalVariables>
+    <globalVariables>FINV</globalVariables>
+    <globalVariables>F_bus</globalVariables>
+    <globalVariables>UNK2</globalVariables>
+    <globalVariables>UNK_bus</globalVariables>
+    <globalVariables>V</globalVariables>
+    <globalVariables>VDC</globalVariables>
+    <globalVariables>slBus1_UNK1</globalVariables>
+    <globalVariables>slBus2_Ft1x</globalVariables>
+    <globalVariables>slBus2_UNK2</globalVariables>
+    <globalVariables>slBus3_Ft1</globalVariables>
+    <globalVariables>slBus3_Ft2x</globalVariables>
+    <globalVariables>slBus4_Ft1</globalVariables>
+    <globalVariables>slBus4_Ft2</globalVariables>
+    <globalVariables>slBus4_Ft3x</globalVariables>
+    <globalVariables>slBus5_Ft2</globalVariables>
+    <globalVariables>slBus5_Ft3</globalVariables>
+    <globalVariables>slBus5_Ft4x</globalVariables>
+    <globalVariables>slBus6_Ft3</globalVariables>
+    <globalVariables>slBus6_Ft4</globalVariables>
+    <globalVariables>slBus7_Ft4</globalVariables>
+    <hasBlockWithPeriodicDiscreteSampleTime>true</hasBlockWithPeriodicDiscreteSampleTime>
+    <hasBwsAccessed>true</hasBwsAccessed>
+    <hasBwsAccessedByAnyModel>true</hasBwsAccessedByAnyModel>
+    <hasNonVirtualConstantTs>true</hasNonVirtualConstantTs>
+    <hasStatesModifiedInOutputUpdate>true</hasStatesModifiedInOutputUpdate>
+    <isBdInSimModeForSimCodegenVariants>false</isBdInSimModeForSimCodegenVariants>
+    <isInlineParamsOn>true</isInlineParamsOn>
+    <isNumAllowedInstancesOne>true</isNumAllowedInstancesOne>
+    <loggingSaveFormat>2</loggingSaveFormat>
+    <maxFreqHz>-1.0</maxFreqHz>
+    <numDStateRecs>16</numDStateRecs>
+    <numDataInputPorts>0</numDataInputPorts>
+    <numLoggableDStateRecs>16</numLoggableDStateRecs>
+    <numLoggableJacobianDStates>9</numLoggableJacobianDStates>
+    <removeResetFunc>true</removeResetFunc>
+    <runtimeNonFcnCallRateInfos type="ModelRefInfoRepo.RateInfo">
+      <compiled>true</compiled>
+      <isEmpty>true</isEmpty>
+      <nonFcnCallPartitionName>D1</nonFcnCallPartitionName>
+      <period>5e-05</period>
+      <priority>40</priority>
+      <rateIdx>0</rateIdx>
+    </runtimeNonFcnCallRateInfos>
+    <runtimeNonFcnCallRateInfos type="ModelRefInfoRepo.RateInfo">
+      <compiled>true</compiled>
+      <nonFcnCallPartitionName>D2</nonFcnCallPartitionName>
+      <period>.0001</period>
+      <priority>41</priority>
+      <rateIdx>1</rateIdx>
+    </runtimeNonFcnCallRateInfos>
+    <runtimeNonFcnCallRateInfos type="ModelRefInfoRepo.RateInfo">
+      <compiled>true</compiled>
+      <nonFcnCallPartitionName>D3</nonFcnCallPartitionName>
+      <period>.001</period>
+      <priority>42</priority>
+      <rateIdx>2</rateIdx>
+    </runtimeNonFcnCallRateInfos>
+    <runtimeNonFcnCallRateInfos type="ModelRefInfoRepo.RateInfo">
+      <compiled>true</compiled>
+      <nonFcnCallPartitionName>D4</nonFcnCallPartitionName>
+      <period>.01</period>
+      <priority>43</priority>
+      <rateIdx>3</rateIdx>
+    </runtimeNonFcnCallRateInfos>
+    <runtimeNonFcnCallRateInfos type="ModelRefInfoRepo.RateInfo">
+      <compiled>true</compiled>
+      <nonFcnCallPartitionName>D5</nonFcnCallPartitionName>
+      <period>.1</period>
+      <priority>44</priority>
+      <rateIdx>4</rateIdx>
+    </runtimeNonFcnCallRateInfos>
+    <runtimeNonFcnCallRateInfos type="ModelRefInfoRepo.RateInfo">
+      <compiled>true</compiled>
+      <nonFcnCallPartitionName>D6</nonFcnCallPartitionName>
+      <period>1.0</period>
+      <priority>45</priority>
+      <rateIdx>5</rateIdx>
+    </runtimeNonFcnCallRateInfos>
+    <sampleTimeInheritanceRule>2</sampleTimeInheritanceRule>
+    <solverStatusFlags>323</solverStatusFlags>
+    <structTypeBusTypeMap type="ModelRefInfoRepo.StructTypeBusTypeElem" uuid="5c8ad8eb-ce27-471c-89a0-793d455833b5">
+      <busType>slBus7_Ft4</busType>
+      <structType>struct_TSXiL5G7t5KrlukoaiInTH</structType>
+    </structTypeBusTypeMap>
+    <structTypeBusTypeMap type="ModelRefInfoRepo.StructTypeBusTypeElem" uuid="1f56b4c6-e343-49f2-bb1b-e2b9d18410d4">
+      <busType>slBus4_Ft1</busType>
+      <structType>struct_YOAbxrQbhTraFdfA4V1RS</structType>
+    </structTypeBusTypeMap>
+    <structTypeBusTypeMap type="ModelRefInfoRepo.StructTypeBusTypeElem" uuid="18dd4c67-2093-45fe-9b69-d5bf94d17bc1">
+      <busType>slBus1_UNK1</busType>
+      <structType>struct_aB4fwzt6oBoaPvFBOlFz1G</structType>
+    </structTypeBusTypeMap>
+    <structTypeBusTypeMap type="ModelRefInfoRepo.StructTypeBusTypeElem" uuid="5c0749a0-5359-438f-9d0e-69ecb66b3ad7">
+      <busType>FFF_bus</busType>
+      <structType>struct_o5K9ZwJSOXrSxVIZgGuawC</structType>
+    </structTypeBusTypeMap>
+    <structTypeBusTypeMap type="ModelRefInfoRepo.StructTypeBusTypeElem" uuid="b10e6e69-b62e-44b3-972d-89ecba0a318f">
+      <busType>slBus2_UNK2</busType>
+      <structType>struct_oJgPw9poYsV1YoIqLrD8qD</structType>
+    </structTypeBusTypeMap>
+    <structTypeBusTypeMap type="ModelRefInfoRepo.StructTypeBusTypeElem" uuid="9e15e534-6929-4f9a-8f57-d7a93c574c70">
+      <busType>UNK_bus</busType>
+      <structType>struct_qFRgAKR8phBKsF69F4m4PD</structType>
+    </structTypeBusTypeMap>
+    <structTypeBusTypeMap type="ModelRefInfoRepo.StructTypeBusTypeElem" uuid="5ab7bbd6-da61-4f16-92db-0ec062fe9439">
+      <busType>FF_bus</busType>
+      <structType>struct_wE6Usu7rUR76yMUZkiU3eE</structType>
+    </structTypeBusTypeMap>
+    <structTypeBusTypeMap type="ModelRefInfoRepo.StructTypeBusTypeElem" uuid="b426134e-8f62-4e8b-811f-e2a1489de0ff">
+      <busType>F_bus</busType>
+      <structType>struct_yTp1igKzySTVuFUtPtyYJH</structType>
+    </structTypeBusTypeMap>
+    <timingAndTaskingRegistry>&lt;?xml version=&quot;1.0&quot;?&gt;
+&lt;slexec_sto version=&quot;1.1&quot; packageUris=&quot;http://schema.mathworks.com/mf0/slexec_mm_sto/R2023a_202208151321&quot;&gt;
+  &lt;sto.Registry type=&quot;sto.Registry&quot; uuid=&quot;cf78b43c-d30b-4b21-a4d2-55ef09e10c7c&quot;&gt;
+    &lt;executionSpec&gt;Undetermined&lt;/executionSpec&gt;
+    &lt;identifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2&lt;/identifier&gt;
+    &lt;clockRegistry type=&quot;sto.ClockRegistry&quot; uuid=&quot;3fadd29c-a910-4526-8477-2d1dd75a3058&quot;&gt;
+      &lt;clocks type=&quot;sto.Timer&quot; uuid=&quot;1d511ee3-2555-4859-9e4d-dc04af6aa780&quot;&gt;
+        &lt;clockTickConstraint&gt;PeriodicWithFixedResolution&lt;/clockTickConstraint&gt;
+        &lt;computedFundamentalDiscretePeriod&gt;5e-05&lt;/computedFundamentalDiscretePeriod&gt;
+        &lt;fastestDiscreteRate type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;34d12ae1-1903-4244-aa12-fa13facc9f59&quot;/&gt;
+        &lt;isDefaultTimer&gt;true&lt;/isDefaultTimer&gt;
+        &lt;resolution&gt;5e-05&lt;/resolution&gt;
+        &lt;timeAdvanceMode&gt;FixedStep&lt;/timeAdvanceMode&gt;
+        &lt;identifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/identifier&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;34d12ae1-1903-4244-aa12-fa13facc9f59&quot;&gt;
+          &lt;annotation&gt;D1&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;description&gt;Discrete 1&lt;/description&gt;
+          &lt;taskId&gt;_task0&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;c975b190-ca2a-4633-9c61-eca1a7723bb3&quot;&gt;
+            &lt;period&gt;5e-05&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;3a92a481-87d0-4406-aadd-767c2ffe9056&quot;&gt;
+          &lt;annotation&gt;D2&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;1&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 2&lt;/description&gt;
+          &lt;rateIdx&gt;1&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task1&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;4f8508d5-c9cf-4a42-844f-59c60b08d2da&quot;&gt;
+            &lt;period&gt;.0001&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;896469d1-21fd-46ca-a2f3-b6b7f0adc7b3&quot;&gt;
+          &lt;annotation&gt;D3&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;2&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 3&lt;/description&gt;
+          &lt;rateIdx&gt;2&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task2&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;7ddcc3a4-5bb7-43eb-9c04-554e284cf6e9&quot;&gt;
+            &lt;period&gt;.001&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;d9551468-087b-41c8-876b-59c953301864&quot;&gt;
+          &lt;annotation&gt;D4&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;3&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 4&lt;/description&gt;
+          &lt;rateIdx&gt;3&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task3&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;75b76fab-0c70-403a-82f2-ea02b391fa07&quot;&gt;
+            &lt;period&gt;.01&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;1ade2acf-210f-4684-bce5-3b771b08df01&quot;&gt;
+          &lt;annotation&gt;D5&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;4&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 5&lt;/description&gt;
+          &lt;rateIdx&gt;4&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task4&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;65d0ae8b-7c72-4974-b624-580fa54040fa&quot;&gt;
+            &lt;period&gt;.1&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;8bb25607-27de-410a-855a-2eaafb713435&quot;&gt;
+          &lt;annotation&gt;D6&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;5&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 6&lt;/description&gt;
+          &lt;rateIdx&gt;5&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task5&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;a4b5788e-04cc-422b-8231-276323db38ec&quot;&gt;
+            &lt;period&gt;1.0&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;baseRate type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;9edac505-190f-4e13-9298-fee537f5324b&quot;&gt;
+          &lt;annotation&gt;D1&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;description&gt;Discrete 1&lt;/description&gt;
+          &lt;taskId&gt;_task0&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;3d66b0d5-3cb6-4d3d-9cba-63431e51e960&quot;&gt;
+            &lt;period&gt;5e-05&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/baseRate&gt;
+      &lt;/clocks&gt;
+      &lt;clocks type=&quot;sto.Event&quot; uuid=&quot;0a6a9dfe-b7e3-4acc-b8dd-a48dec1131de&quot;&gt;
+        &lt;eventType&gt;ASYNCHRONOUS_INTERRUPT&lt;/eventType&gt;
+        &lt;cNum&gt;1&lt;/cNum&gt;
+        &lt;clockType&gt;Event&lt;/clockType&gt;
+        &lt;identifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0&lt;/identifier&gt;
+        &lt;rates type=&quot;sto.LegacyAsyncRate&quot; uuid=&quot;fcc7ec8b-1417-465c-a8e5-dd4feace60c3&quot;&gt;
+          &lt;annotation&gt;A1&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0&lt;/clockId&gt;
+          &lt;colorIndex&gt;-1&lt;/colorIndex&gt;
+          &lt;description&gt;Asynchronous 1&lt;/description&gt;
+          &lt;rateIdx&gt;6&lt;/rateIdx&gt;
+          &lt;taskId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0.ExplicitTask0&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;d8d740a8-2063-4572-8992-ac5c73b82ba0&quot;&gt;
+            &lt;offset&gt;-2.0&lt;/offset&gt;
+            &lt;period&gt;-1.0&lt;/period&gt;
+            &lt;rateType&gt;LegacyAsync&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+      &lt;/clocks&gt;
+      &lt;clocks type=&quot;sto.Event&quot; uuid=&quot;b062ec8f-9a57-4b25-a647-d6500b8ecdc6&quot;&gt;
+        &lt;eventType&gt;PARAMETER_CHANGE_EVENT&lt;/eventType&gt;
+        &lt;cNum&gt;2&lt;/cNum&gt;
+        &lt;clockType&gt;Event&lt;/clockType&gt;
+        &lt;identifier&gt;ParameterChangeEvent&lt;/identifier&gt;
+        &lt;rates type=&quot;sto.ModelWideEventRate&quot; uuid=&quot;da30192b-e6ab-4352-acfb-a74fa9b394df&quot;&gt;
+          &lt;clockId&gt;ParameterChangeEvent&lt;/clockId&gt;
+          &lt;rateIdx&gt;-1&lt;/rateIdx&gt;
+          &lt;taskId&gt;ModelWideParameterChangeEvent&lt;/taskId&gt;
+          &lt;useForExecution&gt;NotForExecution&lt;/useForExecution&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;11793222-5291-4a45-87c8-3c938aef1b29&quot;&gt;
+            &lt;period&gt;inf&lt;/period&gt;
+            &lt;rateType&gt;ModelWideParameterChangeEvent&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+      &lt;/clocks&gt;
+      &lt;timeAdvanceMode&gt;FixedStep&lt;/timeAdvanceMode&gt;
+    &lt;/clockRegistry&gt;
+    &lt;taskRegistry type=&quot;sto.TaskRegistry&quot; uuid=&quot;ff94d808-a1cc-42e8-93c5-50d6343d0095&quot;&gt;
+      &lt;hasUnknownEdges&gt;true&lt;/hasUnknownEdges&gt;
+      &lt;rootTaskHierarchyElements type=&quot;sto.Task&quot; uuid=&quot;f9f42e52-16ad-4cb3-a8ce-e2cb70604f93&quot;&gt;
+        &lt;isExplicit&gt;true&lt;/isExplicit&gt;
+        &lt;rates type=&quot;sto.ModelWideEventRate&quot; uuid=&quot;8cd10572-fc9b-49fd-8b01-c8581c70a6a3&quot;&gt;
+          &lt;clockId&gt;ParameterChangeEvent&lt;/clockId&gt;
+          &lt;rateIdx&gt;-1&lt;/rateIdx&gt;
+          &lt;taskId&gt;ModelWideParameterChangeEvent&lt;/taskId&gt;
+          &lt;useForExecution&gt;NotForExecution&lt;/useForExecution&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;d1e45a0c-f23a-4a7a-85db-7a0acad7d4cb&quot;&gt;
+            &lt;period&gt;inf&lt;/period&gt;
+            &lt;rateType&gt;ModelWideParameterChangeEvent&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;schedulingClockId&gt;ParameterChangeEvent&lt;/schedulingClockId&gt;
+        &lt;timeKeeperClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/timeKeeperClockId&gt;
+        &lt;elementType&gt;Task&lt;/elementType&gt;
+        &lt;identifier&gt;ModelWideParameterChangeEvent&lt;/identifier&gt;
+        &lt;priority&gt;-1&lt;/priority&gt;
+      &lt;/rootTaskHierarchyElements&gt;
+      &lt;rootTaskHierarchyElements type=&quot;sto.Task&quot; uuid=&quot;38d1b6e8-c9ae-4d81-85f7-012ea9e8a4ae&quot;&gt;
+        &lt;isExecutable&gt;true&lt;/isExecutable&gt;
+        &lt;isExplicit&gt;true&lt;/isExplicit&gt;
+        &lt;rates type=&quot;sto.LegacyAsyncRate&quot; uuid=&quot;b63f3f5e-061e-419a-b7a9-cc431fd9a6c6&quot;&gt;
+          &lt;annotation&gt;A1&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0&lt;/clockId&gt;
+          &lt;colorIndex&gt;-1&lt;/colorIndex&gt;
+          &lt;description&gt;Asynchronous 1&lt;/description&gt;
+          &lt;rateIdx&gt;6&lt;/rateIdx&gt;
+          &lt;taskId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0.ExplicitTask0&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;04936ee0-06ce-4fd7-8bfd-30fe103ed955&quot;&gt;
+            &lt;offset&gt;-2.0&lt;/offset&gt;
+            &lt;period&gt;-1.0&lt;/period&gt;
+            &lt;rateType&gt;LegacyAsync&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;schedulingClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0&lt;/schedulingClockId&gt;
+        &lt;tNum&gt;6&lt;/tNum&gt;
+        &lt;timeKeeperClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/timeKeeperClockId&gt;
+        &lt;elementType&gt;Task&lt;/elementType&gt;
+        &lt;identifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0.ExplicitTask0&lt;/identifier&gt;
+        &lt;priority&gt;-50&lt;/priority&gt;
+      &lt;/rootTaskHierarchyElements&gt;
+      &lt;rootTaskHierarchyElements type=&quot;sto.Task&quot; uuid=&quot;0a4fcaa1-298a-4ca8-9317-0e024eb0e2a0&quot;&gt;
+        &lt;isExecutable&gt;true&lt;/isExecutable&gt;
+        &lt;orderIndex&gt;1&lt;/orderIndex&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;13dad2a9-d888-40da-a296-5bb9956aab7d&quot;&gt;
+          &lt;annotation&gt;D1&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;description&gt;Discrete 1&lt;/description&gt;
+          &lt;taskId&gt;_task0&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;3170bfb9-628c-4983-8a34-af6a654bfa93&quot;&gt;
+            &lt;period&gt;5e-05&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;schedulingClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/schedulingClockId&gt;
+        &lt;timeKeeperClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/timeKeeperClockId&gt;
+        &lt;elementType&gt;Task&lt;/elementType&gt;
+        &lt;identifier&gt;_task0&lt;/identifier&gt;
+        &lt;priority&gt;40&lt;/priority&gt;
+      &lt;/rootTaskHierarchyElements&gt;
+      &lt;rootTaskHierarchyElements type=&quot;sto.Task&quot; uuid=&quot;dad58658-c5b3-4e32-9654-fedb24ec1fa4&quot;&gt;
+        &lt;isExecutable&gt;true&lt;/isExecutable&gt;
+        &lt;orderIndex&gt;2&lt;/orderIndex&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;f1a0b45b-abcb-413e-bad4-b42ef60289b0&quot;&gt;
+          &lt;annotation&gt;D2&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;1&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 2&lt;/description&gt;
+          &lt;rateIdx&gt;1&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task1&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;ceb4f962-14b9-4452-8124-2cad26475dd3&quot;&gt;
+            &lt;period&gt;.0001&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;schedulingClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/schedulingClockId&gt;
+        &lt;tNum&gt;1&lt;/tNum&gt;
+        &lt;timeKeeperClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/timeKeeperClockId&gt;
+        &lt;elementType&gt;Task&lt;/elementType&gt;
+        &lt;identifier&gt;_task1&lt;/identifier&gt;
+        &lt;priority&gt;41&lt;/priority&gt;
+      &lt;/rootTaskHierarchyElements&gt;
+      &lt;rootTaskHierarchyElements type=&quot;sto.Task&quot; uuid=&quot;3ba76909-fd85-44c4-bac6-02efe9088d61&quot;&gt;
+        &lt;isExecutable&gt;true&lt;/isExecutable&gt;
+        &lt;orderIndex&gt;3&lt;/orderIndex&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;032860e3-85bf-4f96-b92c-12af50104fba&quot;&gt;
+          &lt;annotation&gt;D3&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;2&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 3&lt;/description&gt;
+          &lt;rateIdx&gt;2&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task2&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;44fa1f38-588b-4324-b3da-eee1dda13e86&quot;&gt;
+            &lt;period&gt;.001&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;schedulingClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/schedulingClockId&gt;
+        &lt;tNum&gt;2&lt;/tNum&gt;
+        &lt;timeKeeperClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/timeKeeperClockId&gt;
+        &lt;elementType&gt;Task&lt;/elementType&gt;
+        &lt;identifier&gt;_task2&lt;/identifier&gt;
+        &lt;priority&gt;42&lt;/priority&gt;
+      &lt;/rootTaskHierarchyElements&gt;
+      &lt;rootTaskHierarchyElements type=&quot;sto.Task&quot; uuid=&quot;5ff3cfad-1520-48eb-807a-56960c10af68&quot;&gt;
+        &lt;isExecutable&gt;true&lt;/isExecutable&gt;
+        &lt;orderIndex&gt;4&lt;/orderIndex&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;b3f81e0b-f568-4ca4-b541-aa31c46da9a2&quot;&gt;
+          &lt;annotation&gt;D4&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;3&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 4&lt;/description&gt;
+          &lt;rateIdx&gt;3&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task3&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;01af8ff3-ba3c-49dd-a222-0a28d6d545df&quot;&gt;
+            &lt;period&gt;.01&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;schedulingClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/schedulingClockId&gt;
+        &lt;tNum&gt;3&lt;/tNum&gt;
+        &lt;timeKeeperClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/timeKeeperClockId&gt;
+        &lt;elementType&gt;Task&lt;/elementType&gt;
+        &lt;identifier&gt;_task3&lt;/identifier&gt;
+        &lt;priority&gt;43&lt;/priority&gt;
+      &lt;/rootTaskHierarchyElements&gt;
+      &lt;rootTaskHierarchyElements type=&quot;sto.Task&quot; uuid=&quot;0779f2af-a56f-4d19-bb23-63aa4cf48e93&quot;&gt;
+        &lt;isExecutable&gt;true&lt;/isExecutable&gt;
+        &lt;orderIndex&gt;5&lt;/orderIndex&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;ed4d2549-d52a-4d1a-8a41-7cbcf142885d&quot;&gt;
+          &lt;annotation&gt;D5&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;4&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 5&lt;/description&gt;
+          &lt;rateIdx&gt;4&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task4&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;2d0f92e5-0c52-4f0a-975a-49c70f4f7e11&quot;&gt;
+            &lt;period&gt;.1&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;schedulingClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/schedulingClockId&gt;
+        &lt;tNum&gt;4&lt;/tNum&gt;
+        &lt;timeKeeperClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/timeKeeperClockId&gt;
+        &lt;elementType&gt;Task&lt;/elementType&gt;
+        &lt;identifier&gt;_task4&lt;/identifier&gt;
+        &lt;priority&gt;44&lt;/priority&gt;
+      &lt;/rootTaskHierarchyElements&gt;
+      &lt;rootTaskHierarchyElements type=&quot;sto.Task&quot; uuid=&quot;3a9ee433-1944-4410-b159-80d4a06dd240&quot;&gt;
+        &lt;isExecutable&gt;true&lt;/isExecutable&gt;
+        &lt;orderIndex&gt;6&lt;/orderIndex&gt;
+        &lt;rates type=&quot;sto.ClassicPeriodicDiscreteRate&quot; uuid=&quot;13e3af68-47fe-4e6e-b537-d4c5e52e0b98&quot;&gt;
+          &lt;annotation&gt;D6&lt;/annotation&gt;
+          &lt;clockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockId&gt;
+          &lt;colorIndex&gt;5&lt;/colorIndex&gt;
+          &lt;description&gt;Discrete 6&lt;/description&gt;
+          &lt;rateIdx&gt;5&lt;/rateIdx&gt;
+          &lt;taskId&gt;_task5&lt;/taskId&gt;
+          &lt;rateSpec type=&quot;sto.RateSpec&quot; uuid=&quot;d110dabd-ab42-4cfb-8437-4c977593ae3b&quot;&gt;
+            &lt;period&gt;1.0&lt;/period&gt;
+            &lt;rateType&gt;ClassicPeriodicDiscrete&lt;/rateType&gt;
+          &lt;/rateSpec&gt;
+        &lt;/rates&gt;
+        &lt;schedulingClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/schedulingClockId&gt;
+        &lt;tNum&gt;5&lt;/tNum&gt;
+        &lt;timeKeeperClockId&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/timeKeeperClockId&gt;
+        &lt;elementType&gt;Task&lt;/elementType&gt;
+        &lt;identifier&gt;_task5&lt;/identifier&gt;
+        &lt;priority&gt;45&lt;/priority&gt;
+      &lt;/rootTaskHierarchyElements&gt;
+      &lt;taskDependencyGraph type=&quot;sto.SerializedTaskConnectionList&quot; uuid=&quot;34f20177-ef7d-42cd-b98a-4f25e3dac572&quot;&gt;
+        &lt;clockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockIdentifier&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;fbd34fb5-0dee-4c82-8385-725794d70e4a&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task5&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;6eff7f3e-b668-4b94-bac6-c4f233fda722&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0.ExplicitTask0&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;6e142e42-f167-44c9-a93e-fcd35824d1fd&quot;&gt;
+          &lt;orderingImpact&gt;Impacted&lt;/orderingImpact&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task2&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;2df57067-3c32-4afe-ba33-86d00c570d72&quot;&gt;
+          &lt;orderingImpact&gt;Impacted&lt;/orderingImpact&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task1&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;taskIdentifier&gt;_task4&lt;/taskIdentifier&gt;
+      &lt;/taskDependencyGraph&gt;
+      &lt;taskDependencyGraph type=&quot;sto.SerializedTaskConnectionList&quot; uuid=&quot;e03762cd-d93f-43c4-ba17-59f342f37a1a&quot;&gt;
+        &lt;clockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockIdentifier&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;dfbf05eb-f7bd-404e-a3f6-0409456bef7f&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task4&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;c0888d54-31a0-4133-9ae0-680b864b85f3&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task3&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;7def5ece-0c80-417a-b7ef-246f2e263cc2&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task1&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;taskIdentifier&gt;_task2&lt;/taskIdentifier&gt;
+      &lt;/taskDependencyGraph&gt;
+      &lt;taskDependencyGraph type=&quot;sto.SerializedTaskConnectionList&quot; uuid=&quot;597d7bb3-ea46-422e-98b0-c9666685942c&quot;&gt;
+        &lt;clockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockIdentifier&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;dc78b112-a0a8-4e70-8ad8-a844d9b26c60&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0.ExplicitTask0&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;88edccee-00bc-475c-a954-91447abfe55a&quot;&gt;
+          &lt;orderingImpact&gt;Impacted&lt;/orderingImpact&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task2&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;6d390bf7-3cd8-4e44-882b-e8fb546b491a&quot;&gt;
+          &lt;orderingImpact&gt;Impacted&lt;/orderingImpact&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task3&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;8069eb48-9b8c-4cf4-a81b-42330842ac83&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task5&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;9f33b7ed-5ecb-403f-9d0c-04632ff40303&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task4&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;taskIdentifier&gt;_task1&lt;/taskIdentifier&gt;
+      &lt;/taskDependencyGraph&gt;
+      &lt;taskDependencyGraph type=&quot;sto.SerializedTaskConnectionList&quot; uuid=&quot;b6eeb23e-0f28-4536-8008-a677ea4858fe&quot;&gt;
+        &lt;clockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0&lt;/clockIdentifier&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;f86d3889-d397-4ac9-b10c-99cd7ba017e6&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task3&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;db9b86e9-b830-49ec-97e3-b4519de9901e&quot;&gt;
+          &lt;orderingImpact&gt;Impacted&lt;/orderingImpact&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task4&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;c37136aa-2a8b-4403-a3a2-b2ee24704710&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task1&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;taskIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0.ExplicitTask0&lt;/taskIdentifier&gt;
+      &lt;/taskDependencyGraph&gt;
+      &lt;taskDependencyGraph type=&quot;sto.SerializedTaskConnectionList&quot; uuid=&quot;53e6f5d2-7ead-4b83-a3a5-116b4ec1b2db&quot;&gt;
+        &lt;clockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockIdentifier&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;b82ef979-8c76-4aed-9b10-fb2ce371efd8&quot;&gt;
+          &lt;orderingImpact&gt;Impacted&lt;/orderingImpact&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task4&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;e696d045-5d82-40a3-881f-a4ef6e6b72db&quot;&gt;
+          &lt;orderingImpact&gt;Impacted&lt;/orderingImpact&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task1&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;taskIdentifier&gt;_task5&lt;/taskIdentifier&gt;
+      &lt;/taskDependencyGraph&gt;
+      &lt;taskDependencyGraph type=&quot;sto.SerializedTaskConnectionList&quot; uuid=&quot;06320306-958f-43a1-9733-0f7c0562dc02&quot;&gt;
+        &lt;clockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockIdentifier&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;7d649886-b335-4cc2-9dc4-f5a062b143b0&quot;&gt;
+          &lt;orderingImpact&gt;Impacted&lt;/orderingImpact&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2/Gains Tunning/Idle Task,0,0.ExplicitTask0&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;35ba112a-2d52-4f13-afb1-3af50bd77b83&quot;&gt;
+          &lt;isInternal&gt;true&lt;/isInternal&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task1&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;serializedConnectionProperties type=&quot;sto.SerializedConnectionProperties&quot; uuid=&quot;30eeb128-25f2-4b40-aca2-c6d2897a02ea&quot;&gt;
+          &lt;orderingImpact&gt;Impacted&lt;/orderingImpact&gt;
+          &lt;targetClockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/targetClockIdentifier&gt;
+          &lt;targetTaskIdentifier&gt;_task2&lt;/targetTaskIdentifier&gt;
+        &lt;/serializedConnectionProperties&gt;
+        &lt;taskIdentifier&gt;_task3&lt;/taskIdentifier&gt;
+      &lt;/taskDependencyGraph&gt;
+      &lt;taskDependencyGraph type=&quot;sto.SerializedTaskConnectionList&quot; uuid=&quot;5b8b62d5-a8de-4e6e-b4a0-a29a46816a27&quot;&gt;
+        &lt;clockIdentifier&gt;MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer&lt;/clockIdentifier&gt;
+        &lt;taskIdentifier&gt;_task0&lt;/taskIdentifier&gt;
+      &lt;/taskDependencyGraph&gt;
+      &lt;taskDependencyGraph type=&quot;sto.SerializedTaskConnectionList&quot; uuid=&quot;8e9318cd-e383-4e37-9e8c-f749dbaff2a2&quot;&gt;
+        &lt;clockIdentifier&gt;ParameterChangeEvent&lt;/clockIdentifier&gt;
+        &lt;taskIdentifier&gt;ModelWideParameterChangeEvent&lt;/taskIdentifier&gt;
+      &lt;/taskDependencyGraph&gt;
+      &lt;taskPriorityDirection&gt;HighNumberLast&lt;/taskPriorityDirection&gt;
+      &lt;taskingMode&gt;ClassicMultiTasking&lt;/taskingMode&gt;
+    &lt;/taskRegistry&gt;
+  &lt;/sto.Registry&gt;
+&lt;/slexec_sto&gt;</timingAndTaskingRegistry>
+    <zeroCrossingInfo type="ModelRefInfoRepo.ZeroCrossingInfo" uuid="4672c60b-4a93-4f89-9e47-124c7fde7f46">
+      <direction>7</direction>
+      <isDiscrete>true</isDiscrete>
+      <name>Trig</name>
+      <needsEventNotification>true</needsEventNotification>
+      <tolerance>-1.0</tolerance>
+      <type>1</type>
+      <width>1</width>
+    </zeroCrossingInfo>
+    <zeroInternalMemoryAtStartupUnchecked>true</zeroInternalMemoryAtStartupUnchecked>
+    <FMUBlockMap type="ModelRefInfoRepo.FMUBlockInfo" uuid="f16084b5-3f4c-4ff6-b2df-c9a4b68721ca"/>
+    <codeGenInfo type="ModelRefInfoRepo.CodeGenInformation" uuid="549b8c5a-94e7-42dc-8a54-60c03a003e5b"/>
+    <compiledVariantInfos type="ModelRefInfoRepo.CompiledVariantInfoMap" uuid="5e4ddfb5-337a-4b99-a858-e2c51752e8cb"/>
+    <configSettingsForConsistencyChecks type="ModelRefInfoRepo.ConfigSettingsForConsistencyChecks" uuid="99520164-f4ed-4c98-85c5-0d0115963c43">
+      <consistentOutportInitialization>true</consistentOutportInitialization>
+      <fixedStepSize>5e-05</fixedStepSize>
+      <frameDiagnosticSetting>2</frameDiagnosticSetting>
+      <hasHybridSampleTime>true</hasHybridSampleTime>
+      <isRateGrouped>true</isRateGrouped>
+      <optimizedInitCode>true</optimizedInitCode>
+      <signalLoggingSaveFormat>2</signalLoggingSaveFormat>
+      <simSIMDOptimization>1</simSIMDOptimization>
+      <solverMode>SOLVER_MODE_MULTITASKING</solverMode>
+      <solverName>FixedStepDiscrete</solverName>
+      <solverType>SOLVER_TYPE_FIXEDSTEP</solverType>
+      <hardwareSettings type="ModelRefInfoRepo.HardwareSettings" uuid="dd8266d6-9f7f-41e0-8dc3-c6cd57335cc1">
+        <prodBitPerChar>8</prodBitPerChar>
+        <prodBitPerDouble>64</prodBitPerDouble>
+        <prodBitPerFloat>32</prodBitPerFloat>
+        <prodBitPerInt>32</prodBitPerInt>
+        <prodBitPerLong>32</prodBitPerLong>
+        <prodBitPerLongLong>64</prodBitPerLongLong>
+        <prodBitPerPointer>32</prodBitPerPointer>
+        <prodBitPerPtrDiffT>32</prodBitPerPtrDiffT>
+        <prodBitPerShort>16</prodBitPerShort>
+        <prodBitPerSizeT>32</prodBitPerSizeT>
+        <prodEndianess>1</prodEndianess>
+        <prodLargestAtomicFloat>1</prodLargestAtomicFloat>
+        <prodLargestAtomicInteger>3</prodLargestAtomicInteger>
+        <prodShiftRight>true</prodShiftRight>
+        <prodWordSize>32</prodWordSize>
+      </hardwareSettings>
+    </configSettingsForConsistencyChecks>
+    <controllableInputRatesMap type="ModelRefInfoRepo.VarTsUIDMap" uuid="e9b954c4-13b2-481e-beca-a7222ab949fe"/>
+    <controllableOutputRatesMap type="ModelRefInfoRepo.VarTsUIDMap" uuid="6ea7f83b-3d12-4c0d-bc9c-e588bfdbb8e5"/>
+    <dataPortGroup type="ModelRefInfoRepo.DataPortGroup" uuid="0989da0f-d0fc-4079-abb0-573ef2e2d334"/>
+    <expFcnUnconnectedDataPortGroup type="ModelRefInfoRepo.DataPortGroup" uuid="1a4ff4d7-8f4c-4b07-bee3-7fb73f5a538d"/>
+    <interfaceParameterInfo type="ModelRefInfoRepo.InterfaceParameterInfo" uuid="22d67e6b-0b7b-400e-a9e1-189210b13b1a"/>
+    <messageInfo type="ModelRefInfoRepo.MessageInformation" uuid="39fc7a39-7dfe-4499-86f8-41110e24c6c4"/>
+    <methodInfo type="ModelRefInfoRepo.MethodExistenceInfo" uuid="d48bcc11-7204-42b9-af69-883c06edf8c8">
+      <hasEnableMethod>true</hasEnableMethod>
+      <hasSystemInitializeMethod>true</hasSystemInitializeMethod>
+      <hasSystemResetMethod>true</hasSystemResetMethod>
+      <hasTerminateMethod>true</hasTerminateMethod>
+      <hasUpdateMethod>true</hasUpdateMethod>
+    </methodInfo>
+    <periodicEventPortUnsupportedBlockInfo type="ModelRefInfoRepo.PeriodicEventPortUnsupportedBlockInfo" uuid="0a61cdee-5f8b-4638-af4f-3fdcdeef1325">
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/Control/Rate Transition1</deterministicRTBs>
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/Control/Rate Transition3</deterministicRTBs>
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/Control/Rate Transition4</deterministicRTBs>
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/Control/Rate Transition5</deterministicRTBs>
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/Control/Rate Transition7</deterministicRTBs>
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/Control/Rate Transition8</deterministicRTBs>
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/DataVisu/Rate Transition1</deterministicRTBs>
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/DataVisu/Rate Transition2</deterministicRTBs>
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/DataVisu/Rate Transition3</deterministicRTBs>
+      <deterministicRTBs>MCU_regionalPolePlacementLMI_SAME54_MCLV2/DataVisu/Rate Transition4</deterministicRTBs>
+    </periodicEventPortUnsupportedBlockInfo>
+    <portGroupsRequireSameRate type="ModelRefInfoRepo.PortGroupsRequireSameRate" uuid="f337c4ab-526c-480c-a403-7a679cebb46a">
+      <DSMPortGroups type="ModelRefInfoRepo.NameToPortGroupIdxVectMap" uuid="333d7dab-04cc-46cf-bc1d-b9a9e851ca58"/>
+      <GlobalDSMPortGroups type="ModelRefInfoRepo.NameToPortGroupIdxVectMap" uuid="9e262ce9-0642-49fe-86d1-43e2f61a96c5"/>
+      <mergedPortGroups type="ModelRefInfoRepo.NameToPortGroupIdxVectMap" uuid="7331caf9-a29c-4d2f-89ee-6ab4b8b2183a"/>
+    </portGroupsRequireSameRate>
+    <rateBasedMdlGlobalDSMRateSpec type="ModelRefInfoRepo.GlobalDSMRateSpecMap" uuid="cd30c975-a4f4-449e-a36e-e770c97579ed"/>
+    <rateSpecOfGlobalDSMAccessedByDescExpFcnMdlMap type="ModelRefInfoRepo.GlobalDSMRateSpecMap" uuid="c564c0fb-853f-4c5f-8548-bde9ac378181"/>
+    <rootBlockDiagramInterface type="ci.Model" uuid="5a973ee1-53fd-4915-a8d7-30de2af83043">
+      <p_RootComponentInterface type="ci.ComponentInterface" uuid="6ad21528-1c7e-4930-8fe0-3d8de7e97b72">
+        <p_Name>MCU_regionalPolePlacementLMI_SAME54_MCLV2</p_Name>
+        <p_Type>ROOT</p_Type>
+      </p_RootComponentInterface>
+    </rootBlockDiagramInterface>
+    <simulinkFunctions type="ModelRefInfoRepo.SimulinkFunctions" uuid="fb8bddd5-8f1c-412c-9f40-2c82489d2ade">
+      <compSimulinkFunctionCatalog></compSimulinkFunctionCatalog>
+    </simulinkFunctions>
+    <sltpContext type="sltp.mm.core.Context" uuid="220e6a0b-36a6-4dac-91fe-9bbe31e641c8">
+      <priorityDirection>HighNumberLast</priorityDirection>
+      <unusedTaskIds>2</unusedTaskIds>
+      <defaultEventBehavior type="sltp.mm.core.EventBehavior" uuid="8a47f6a8-d488-4272-b506-fc2ff2a2e2c8"/>
+      <editorState type="sltp.mm.core.EditorState" uuid="7c09ce62-97fa-4f90-81c8-381fea60607b">
+        <isSynchronized>true</isSynchronized>
+        <panelState type="sltp.mm.core.EditorPanelState" uuid="40351671-6e8d-42e8-8985-a13a23eabe4c"/>
+      </editorState>
+      <rootTask type="sltp.mm.core.Task" uuid="a336fd77-e15b-430e-95bf-f9debea58799">
+        <context type="sltp.mm.core.Context" uuid="220e6a0b-36a6-4dac-91fe-9bbe31e641c8"/>
+        <explicit>false</explicit>
+        <name>Default</name>
+        <priority>-2147483648</priority>
+        <subgraph type="sltp.mm.core.Graph" uuid="bf09fa31-a433-4d75-9015-d1719274d028">
+          <connections type="sltp.mm.core.Connection" uuid="d665117d-f016-4327-8e4b-45de52864589">
+            <dst type="sltp.mm.core.Task" uuid="9ee471bb-ba59-446d-97fd-66cab18ba15d"/>
+            <src type="sltp.mm.core.Task" uuid="dd20cc0f-3bef-47d7-8410-4e52caa9c1d8"/>
+          </connections>
+          <connections type="sltp.mm.core.Connection" uuid="fbe6b110-47aa-4ca1-a907-abcc73d31a91">
+            <dst type="sltp.mm.core.Task" uuid="dd20cc0f-3bef-47d7-8410-4e52caa9c1d8"/>
+            <src type="sltp.mm.core.Task" uuid="aac1df64-e495-44f1-977e-0af7be242983"/>
+          </connections>
+          <connections type="sltp.mm.core.Connection" uuid="6e62d0f8-84b8-40e0-a25b-71715e2ed7d3">
+            <dst type="sltp.mm.core.Task" uuid="aac1df64-e495-44f1-977e-0af7be242983"/>
+            <src type="sltp.mm.core.Task" uuid="dd20cc0f-3bef-47d7-8410-4e52caa9c1d8"/>
+          </connections>
+          <connections type="sltp.mm.core.Connection" uuid="339eba16-ffbe-4a98-aa25-a3fde7e077f1">
+            <dst type="sltp.mm.core.Task" uuid="dd20cc0f-3bef-47d7-8410-4e52caa9c1d8"/>
+            <src type="sltp.mm.core.Task" uuid="294a5416-78fd-4a74-b689-abf493a99246"/>
+          </connections>
+          <connections type="sltp.mm.core.Connection" uuid="3c5b6a48-27f3-4bd4-ab9f-80b03962323c">
+            <dst type="sltp.mm.core.Task" uuid="aac1df64-e495-44f1-977e-0af7be242983"/>
+            <src type="sltp.mm.core.Task" uuid="294a5416-78fd-4a74-b689-abf493a99246"/>
+          </connections>
+          <connections type="sltp.mm.core.Connection" uuid="03e9eb40-897a-4c5e-bd44-301762a8c529">
+            <dst type="sltp.mm.core.Task" uuid="dd20cc0f-3bef-47d7-8410-4e52caa9c1d8"/>
+            <src type="sltp.mm.core.Task" uuid="3fead3c8-4bb0-4669-b670-c1c18203950e"/>
+          </connections>
+          <connections type="sltp.mm.core.Connection" uuid="3222fead-98b8-4cad-bede-5971e63b6c4f">
+            <dst type="sltp.mm.core.Task" uuid="9ee471bb-ba59-446d-97fd-66cab18ba15d"/>
+            <src type="sltp.mm.core.Task" uuid="aac1df64-e495-44f1-977e-0af7be242983"/>
+          </connections>
+          <connections type="sltp.mm.core.Connection" uuid="d829b3bd-af90-4c2a-8b64-9e16bc3ebb92">
+            <dst type="sltp.mm.core.Task" uuid="3fead3c8-4bb0-4669-b670-c1c18203950e"/>
+            <src type="sltp.mm.core.Task" uuid="dd20cc0f-3bef-47d7-8410-4e52caa9c1d8"/>
+          </connections>
+          <connections type="sltp.mm.core.Connection" uuid="1ff264ee-45e7-4b3e-a3fb-6b01b2e279d2">
+            <dst type="sltp.mm.core.Task" uuid="9ee471bb-ba59-446d-97fd-66cab18ba15d"/>
+            <src type="sltp.mm.core.Task" uuid="3fead3c8-4bb0-4669-b670-c1c18203950e"/>
+          </connections>
+          <tasks type="sltp.mm.core.Task" uuid="ac94f6d0-5625-46fe-a79a-044c271011ad">
+            <context type="sltp.mm.core.Context" uuid="220e6a0b-36a6-4dac-91fe-9bbe31e641c8"/>
+            <explicit>false</explicit>
+            <id>5</id>
+            <isTimed>true</isTimed>
+            <name>D1</name>
+            <priority>40</priority>
+            <rates type="sltp.mm.core.Rate" uuid="62fad510-afe9-4c1d-af70-a5a9deb9ef4e">
+              <annotation>D1</annotation>
+              <color>-12240129</color>
+              <identifier>ClassicPeriodicDiscrete5e-050</identifier>
+              <rateIndex>0</rateIndex>
+              <rateSpec type="sltp.mm.core.RateSpec">
+                <period>5e-05</period>
+              </rateSpec>
+              <sti>0</sti>
+            </rates>
+          </tasks>
+          <tasks type="sltp.mm.core.Task" uuid="dd20cc0f-3bef-47d7-8410-4e52caa9c1d8">
+            <context type="sltp.mm.core.Context" uuid="220e6a0b-36a6-4dac-91fe-9bbe31e641c8"/>
+            <explicit>false</explicit>
+            <id>1</id>
+            <inConnections type="sltp.mm.core.Connection" uuid="fbe6b110-47aa-4ca1-a907-abcc73d31a91"/>
+            <inConnections type="sltp.mm.core.Connection" uuid="339eba16-ffbe-4a98-aa25-a3fde7e077f1"/>
+            <inConnections type="sltp.mm.core.Connection" uuid="03e9eb40-897a-4c5e-bd44-301762a8c529"/>
+            <isTimed>true</isTimed>
+            <name>D2</name>
+            <outConnections type="sltp.mm.core.Connection" uuid="d665117d-f016-4327-8e4b-45de52864589"/>
+            <outConnections type="sltp.mm.core.Connection" uuid="6e62d0f8-84b8-40e0-a25b-71715e2ed7d3"/>
+            <outConnections type="sltp.mm.core.Connection" uuid="d829b3bd-af90-4c2a-8b64-9e16bc3ebb92"/>
+            <priority>41</priority>
+            <rates type="sltp.mm.core.Rate" uuid="af900f80-0b19-45f9-b2a1-3b4e8fdc87aa">
+              <annotation>D2</annotation>
+              <color>986198527</color>
+              <hasBlocks>true</hasBlocks>
+              <rateIndex>1</rateIndex>
+              <rateSpec type="sltp.mm.core.RateSpec">
+                <period>.0001</period>
+              </rateSpec>
+              <sti>1</sti>
+            </rates>
+          </tasks>
+          <tasks type="sltp.mm.core.Task" uuid="9ee471bb-ba59-446d-97fd-66cab18ba15d">
+            <context type="sltp.mm.core.Context" uuid="220e6a0b-36a6-4dac-91fe-9bbe31e641c8"/>
+            <explicit>false</explicit>
+            <id>6</id>
+            <inConnections type="sltp.mm.core.Connection" uuid="d665117d-f016-4327-8e4b-45de52864589"/>
+            <inConnections type="sltp.mm.core.Connection" uuid="3222fead-98b8-4cad-bede-5971e63b6c4f"/>
+            <inConnections type="sltp.mm.core.Connection" uuid="1ff264ee-45e7-4b3e-a3fb-6b01b2e279d2"/>
+            <isTimed>true</isTimed>
+            <name>D3</name>
+            <priority>42</priority>
+            <rates type="sltp.mm.core.Rate" uuid="728dd6f3-9a93-4f51-9fd5-0f9d1b59cc53">
+              <annotation>D3</annotation>
+              <color>234946559</color>
+              <hasBlocks>true</hasBlocks>
+              <identifier>ClassicPeriodicDiscrete0.0010</identifier>
+              <rateIndex>2</rateIndex>
+              <rateSpec type="sltp.mm.core.RateSpec">
+                <period>.001</period>
+              </rateSpec>
+              <sti>2</sti>
+            </rates>
+          </tasks>
+          <tasks type="sltp.mm.core.Task" uuid="3fead3c8-4bb0-4669-b670-c1c18203950e">
+            <context type="sltp.mm.core.Context" uuid="220e6a0b-36a6-4dac-91fe-9bbe31e641c8"/>
+            <explicit>false</explicit>
+            <id>7</id>
+            <inConnections type="sltp.mm.core.Connection" uuid="d829b3bd-af90-4c2a-8b64-9e16bc3ebb92"/>
+            <isTimed>true</isTimed>
+            <name>D4</name>
+            <outConnections type="sltp.mm.core.Connection" uuid="03e9eb40-897a-4c5e-bd44-301762a8c529"/>
+            <outConnections type="sltp.mm.core.Connection" uuid="1ff264ee-45e7-4b3e-a3fb-6b01b2e279d2"/>
+            <priority>43</priority>
+            <rates type="sltp.mm.core.Rate" uuid="42823d10-1140-432e-9606-2778bfdc0e05">
+              <annotation>D4</annotation>
+              <color>234946559</color>
+              <hasBlocks>true</hasBlocks>
+              <identifier>ClassicPeriodicDiscrete0.010</identifier>
+              <rateIndex>3</rateIndex>
+              <rateSpec type="sltp.mm.core.RateSpec">
+                <period>.01</period>
+              </rateSpec>
+              <sti>3</sti>
+            </rates>
+          </tasks>
+          <tasks type="sltp.mm.core.Task" uuid="aac1df64-e495-44f1-977e-0af7be242983">
+            <context type="sltp.mm.core.Context" uuid="220e6a0b-36a6-4dac-91fe-9bbe31e641c8"/>
+            <explicit>false</explicit>
+            <id>3</id>
+            <inConnections type="sltp.mm.core.Connection" uuid="6e62d0f8-84b8-40e0-a25b-71715e2ed7d3"/>
+            <inConnections type="sltp.mm.core.Connection" uuid="3c5b6a48-27f3-4bd4-ab9f-80b03962323c"/>
+            <isTimed>true</isTimed>
+            <name>D5</name>
+            <outConnections type="sltp.mm.core.Connection" uuid="fbe6b110-47aa-4ca1-a907-abcc73d31a91"/>
+            <outConnections type="sltp.mm.core.Connection" uuid="3222fead-98b8-4cad-bede-5971e63b6c4f"/>
+            <priority>44</priority>
+            <rates type="sltp.mm.core.Rate" uuid="5309ae22-68cd-40e8-addc-4025004c6e98">
+              <annotation>D5</annotation>
+              <color>234946559</color>
+              <hasBlocks>true</hasBlocks>
+              <rateIndex>4</rateIndex>
+              <rateSpec type="sltp.mm.core.RateSpec">
+                <period>.1</period>
+              </rateSpec>
+              <sti>4</sti>
+            </rates>
+          </tasks>
+          <tasks type="sltp.mm.core.Task" uuid="294a5416-78fd-4a74-b689-abf493a99246">
+            <context type="sltp.mm.core.Context" uuid="220e6a0b-36a6-4dac-91fe-9bbe31e641c8"/>
+            <explicit>false</explicit>
+            <id>4</id>
+            <isTimed>true</isTimed>
+            <name>D6</name>
+            <outConnections type="sltp.mm.core.Connection" uuid="339eba16-ffbe-4a98-aa25-a3fde7e077f1"/>
+            <outConnections type="sltp.mm.core.Connection" uuid="3c5b6a48-27f3-4bd4-ab9f-80b03962323c"/>
+            <priority>45</priority>
+            <rates type="sltp.mm.core.Rate" uuid="423a2c2c-707c-4e09-a35e-e29d9cbaf671">
+              <annotation>D6</annotation>
+              <color>234946559</color>
+              <hasBlocks>true</hasBlocks>
+              <rateIndex>5</rateIndex>
+              <rateSpec type="sltp.mm.core.RateSpec">
+                <period>1.0</period>
+              </rateSpec>
+              <sti>5</sti>
+            </rates>
+          </tasks>
+        </subgraph>
+      </rootTask>
+    </sltpContext>
+    <stateWriterToOwnerMap type="ModelRefInfoRepo.StateWriterInfo" uuid="504481ff-f40c-42d5-99c9-ddc9cc754491"/>
+    <stoClientDataRegistry type="sto.ClientDataRegistry" uuid="e8a47502-2c1c-4488-8616-d811748642c7">
+      <dataSets type="sto.ClientClockNamedDataSet" uuid="5996ecca-2090-42d6-a306-48174d71ac9d">
+        <tag>sltpEvents</tag>
+      </dataSets>
+      <dataSets type="sto.ClientTaskHierarchyElementNamedDataSet" uuid="5a04523a-314a-4367-999b-30a4bc965506">
+        <tag>sltpTaskGroups</tag>
+      </dataSets>
+      <dataSets type="sto.ClientTaskHierarchyElementNamedDataSet" uuid="3e4c01a5-e516-42db-9163-022e6318afa2">
+        <dSet type="ModelRefInfoRepo.SltpTaskData" uuid="7d29ceb8-dc7d-40a2-8dd4-2444c5e37961"/>
+        <dSet type="ModelRefInfoRepo.SltpTaskData" uuid="0bbff0b4-ff37-41db-b37a-f4bd7f337f86"/>
+        <dSet type="ModelRefInfoRepo.SltpTaskData" uuid="bdb89ed3-0cef-42ca-91eb-b826005b6d1a"/>
+        <dSet type="ModelRefInfoRepo.SltpTaskData" uuid="57b173d4-f76a-4433-8b18-42eb0e8304af"/>
+        <dSet type="ModelRefInfoRepo.SltpTaskData" uuid="a04bfa6b-794d-4068-8ab9-a00928cb00ce"/>
+        <dSet type="ModelRefInfoRepo.SltpTaskData" uuid="7574f8e5-ed74-4c82-8952-d9392cbf4ac7"/>
+        <tSet type="ModelRefInfoRepo.SltpTaskData" uuid="7d29ceb8-dc7d-40a2-8dd4-2444c5e37961">
+          <dataName>D1</dataName>
+          <linkedSet type="sto.ClientTaskHierarchyElementNamedDataSet" uuid="3e4c01a5-e516-42db-9163-022e6318afa2"/>
+          <id type="sto.TaskHierarchyElementId">
+            <clockId>MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer</clockId>
+            <id>_task0</id>
+          </id>
+        </tSet>
+        <tSet type="ModelRefInfoRepo.SltpTaskData" uuid="0bbff0b4-ff37-41db-b37a-f4bd7f337f86">
+          <dataName>D2</dataName>
+          <linkedSet type="sto.ClientTaskHierarchyElementNamedDataSet" uuid="3e4c01a5-e516-42db-9163-022e6318afa2"/>
+          <id type="sto.TaskHierarchyElementId">
+            <clockId>MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer</clockId>
+            <id>_task1</id>
+          </id>
+        </tSet>
+        <tSet type="ModelRefInfoRepo.SltpTaskData" uuid="bdb89ed3-0cef-42ca-91eb-b826005b6d1a">
+          <dataName>D3</dataName>
+          <linkedSet type="sto.ClientTaskHierarchyElementNamedDataSet" uuid="3e4c01a5-e516-42db-9163-022e6318afa2"/>
+          <id type="sto.TaskHierarchyElementId">
+            <clockId>MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer</clockId>
+            <id>_task2</id>
+          </id>
+        </tSet>
+        <tSet type="ModelRefInfoRepo.SltpTaskData" uuid="57b173d4-f76a-4433-8b18-42eb0e8304af">
+          <dataName>D4</dataName>
+          <linkedSet type="sto.ClientTaskHierarchyElementNamedDataSet" uuid="3e4c01a5-e516-42db-9163-022e6318afa2"/>
+          <id type="sto.TaskHierarchyElementId">
+            <clockId>MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer</clockId>
+            <id>_task3</id>
+          </id>
+        </tSet>
+        <tSet type="ModelRefInfoRepo.SltpTaskData" uuid="a04bfa6b-794d-4068-8ab9-a00928cb00ce">
+          <dataName>D5</dataName>
+          <linkedSet type="sto.ClientTaskHierarchyElementNamedDataSet" uuid="3e4c01a5-e516-42db-9163-022e6318afa2"/>
+          <id type="sto.TaskHierarchyElementId">
+            <clockId>MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer</clockId>
+            <id>_task4</id>
+          </id>
+        </tSet>
+        <tSet type="ModelRefInfoRepo.SltpTaskData" uuid="7574f8e5-ed74-4c82-8952-d9392cbf4ac7">
+          <dataName>D6</dataName>
+          <linkedSet type="sto.ClientTaskHierarchyElementNamedDataSet" uuid="3e4c01a5-e516-42db-9163-022e6318afa2"/>
+          <id type="sto.TaskHierarchyElementId">
+            <clockId>MCU_regionalPolePlacementLMI_SAME54_MCLV2::defaultTimer</clockId>
+            <id>_task5</id>
+          </id>
+        </tSet>
+        <tag>sltpTasks</tag>
+      </dataSets>
+    </stoClientDataRegistry>
+    <varTsUIDMap type="ModelRefInfoRepo.VarTsUIDMap" uuid="a4093c61-d0b0-446b-a4a1-49f221a05b9e"/>
+  </ModelRefInfoRepo.ModelRefInfoRoot>
+</MF0>

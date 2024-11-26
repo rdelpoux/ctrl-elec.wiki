@@ -1,0 +1,2150 @@
+Archive member included to satisfy reference by file (symbol)
+
+/home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+                              MCU_regionalPolePlacementLMI_SAME54_MCLV2.o (arm_sub_f32)
+/home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+                              MCU_regionalPolePlacementLMI_SAME54_MCLV2.o (arm_add_f32)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+                              /tmp/cc52gyYM.o (__pic32c_data_initialization)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                              MCU_regionalPolePlacementLMI_SAME54_MCLV2.o (fminf)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                              MCU_regionalPolePlacementLMI_SAME54_MCLV2.o (fmaxf)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                              MCU_regionalPolePlacementLMI_SAME54_MCLV2.o (__aeabi_dadd)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                              /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o) (ilogb)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                              /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o) (ldexp)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+                              /tmp/cc52gyYM.o (__libc_init_array)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+                              /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o) (__progname_full)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+                              MCU_regionalPolePlacementLMI_SAME54_MCLV2.o (memcpy)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+                              MCU_regionalPolePlacementLMI_SAME54_MCLV2.o (memset)
+/opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+                              /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o) (__environ)
+
+Allocating common symbols
+Common symbol       size              file
+
+MCHP_ADC0           0x4               MCHP_ADC0_RESRDY_Interrupt.o
+rtNaNF              0x4               rt_nonfinite.o
+MCHP_ADC1           0x2               MCHP_ADC0_RESRDY_Interrupt.o
+rtInfF              0x4               rt_nonfinite.o
+rtInf               0x8               rt_nonfinite.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_DW
+                    0x130             MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+rtNaN               0x8               rt_nonfinite.o
+rtMinusInf          0x8               rt_nonfinite.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_PrevZCX
+                    0x1               MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+rtMinusInfF         0x4               rt_nonfinite.o
+
+Microchip PIC32 Memory-Usage Report
+
+ROM Program-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+.vectors                         0          0x264         612   
+.text                        0x264           0x20          32  App's exec code 
+.rodata                      0x284            0x4           4  Read-only const 
+.text                        0x288         0x8408       33800  App's exec code 
+.rodata                     0x8690         0x2ca0       11424  Read-only const 
+MCHP_MemSectionSchedule     0xb330          0x364         868   
+.text.__SEGGER_RTL_floa     0xb694          0xcd0        3280   
+.text.__mulsc3              0xc364          0xac0        2752   
+.text.__aeabi_dadd          0xce24          0x240         576   
+.text.__aeabi_ddiv          0xd064          0x1c4         452   
+.rodata.__aeabi_ddiv_re     0xd228          0x180         384   
+.text.__aeabi_dmul          0xd3a8          0x130         304   
+.text                       0xd4d8          0x220         544  App's exec code 
+.dinit                      0xd6f8           0xd0         208   
+.text                       0xd7c8           0xc0         192  App's exec code 
+.text.arm_sub_f32           0xd888           0xb4         180   
+.text.arm_add_f32           0xd93c           0xb4         180   
+.text                       0xd9f0           0x94         148  App's exec code 
+.text.Reset_Handler         0xda84           0x90         144   
+.text.__pic32c_data_ini     0xdb14           0x88         136   
+.text.__aeabi_d2lz          0xdb9c           0x80         128   
+.text                       0xdc1c           0x78         120  App's exec code 
+.text.__aeabi_f2lz          0xdc94           0x74         116   
+.text.__SEGGER_RTL_floa     0xdd08          0x1c0         448   
+.text.__aeabi_l2d           0xdec8           0x68         104   
+.text.__aeabi_cdcmp_imp     0xdf30           0x64         100   
+.text.__aeabi_l2f           0xdf94           0x64         100   
+.text.__aeabi_ul2d          0xdff8           0x5c          92   
+.text.__libc_start_init     0xe054           0x5c          92   
+.text.ilogb                 0xe0b0           0x58          88   
+.text.__aeabi_ul2f          0xe108           0x54          84   
+.text.ldexp                 0xe15c           0x54          84   
+.text.__aeabi_d2iz          0xe1b0           0x4c          76   
+.text.__aeabi_d2f           0xe1fc           0x4c          76   
+.text                       0xe248           0x40          64  App's exec code 
+.text.__aeabi_f2ulz         0xe288           0x40          64   
+.text.__aeabi_d2ulz         0xe2c8           0x40          64   
+.text                       0xe308           0x3c          60  App's exec code 
+.text.__SEGGER_RTL_floa     0xe344           0x78         120   
+.text.__aeabi_dcmple        0xe3bc           0x3c          60   
+.text.__aeabi_dcmpge        0xe3f8           0x3c          60   
+.text.__SEGGER_RTL_floa     0xe434           0x78         120   
+.text.__aeabi_dcmpgt        0xe4ac           0x38          56   
+.text.__aeabi_dcmplt        0xe4e4           0x38          56   
+.text.__SEGGER_RTL_floa     0xe51c           0x68         104   
+.text.__aeabi_dcmpeq        0xe584           0x34          52   
+.text.__aeabi_f2d           0xe5b8           0x34          52   
+.text.__SEGGER_RTL_floa     0xe5ec           0x68         104   
+.text.fminf                 0xe654           0x30          48   
+.text.fmaxf                 0xe684           0x30          48   
+.text.__divdc3              0xe6b4           0xb0         176   
+.text.__SEGGER_RTL_floa     0xe764           0x28          40   
+.text.__SEGGER_RTL_floa     0xe78c           0x28          40   
+.text.__SEGGER_RTL_floa     0xe7b4           0x28          40   
+.text.__SEGGER_RTL_floa     0xe7dc           0x28          40   
+.text.__aeabi_dcmpun        0xe804           0x28          40   
+.text.__aeabi_cfcmpeq       0xe82c           0x28          40   
+.text.__aeabi_i2d           0xe854           0x28          40   
+.text.__SEGGER_RTL_floa     0xe87c           0x28          40   
+.text.__SEGGER_RTL_floa     0xe8a4           0x28          40   
+.text.__SEGGER_RTL_floa     0xe8cc           0x28          40   
+.text.__SEGGER_RTL_floa     0xe8f4           0x28          40   
+.text.__aeabi_d2uiz         0xe91c           0x24          36   
+.text.__aeabi_cfcmp_imp     0xe940           0x22          34   
+.text.Dummy_Handler         0xe962            0x2           2   
+.text.__SEGGER_RTL_floa     0xe964           0x80         128   
+.text                       0xe9e8           0x1c          28  App's exec code 
+.text.__aeabi_cdrcmple      0xea04           0x1c          28   
+.text.__aeabi_ui2d          0xea20           0x1c          28   
+.text.__SEGGER_RTL_floa     0xea3c           0x30          48   
+.text.__aeabi_fcmple        0xea6c           0x18          24   
+.text.__aeabi_fcmpeq        0xea84           0x18          24   
+.text.__aeabi_fcmpge        0xea9c           0x18          24   
+.text.__aeabi_fcmpgt        0xeab4           0x18          24   
+.text.__aeabi_fcmplt        0xeacc           0x18          24   
+.text.__aeabi_fcmpun        0xeae4           0x18          24   
+.text.__SEGGER_RTL_floa     0xeafc           0x30          48   
+.text.memcpy                0xeb2c           0x16          22   
+.text.__dummy               0xeb42            0x2           2   
+.text.__SEGGER_RTL_floa     0xeb44           0x14          20   
+.text.__SEGGER_RTL_floa     0xeb58           0x14          20   
+.text.__SEGGER_RTL_floa     0xeb6c           0x14          20   
+.text.__SEGGER_RTL_floa     0xeb80           0x14          20   
+.text.__SEGGER_RTL_floa     0xeb94           0x14          20   
+.text.__SEGGER_RTL_floa     0xeba8           0x14          20   
+.text.__aeabi_fadd          0xebbc           0x14          20   
+.text.__aeabi_fsub          0xebd0           0x14          20   
+.text.__aeabi_frsub         0xebe4           0x14          20   
+.text.__aeabi_fmul          0xebf8           0x14          20   
+.text.__aeabi_fdiv          0xec0c           0x14          20   
+.text.__aeabi_cfcmple       0xec20           0x14          20   
+.text.__aeabi_cfrcmple      0xec34           0x14          20   
+.text.__SEGGER_RTL_floa     0xec48           0x14          20   
+.text.__SEGGER_RTL_floa     0xec5c           0x14          20   
+.text.__SEGGER_RTL_floa     0xec70           0x14          20   
+.text.__SEGGER_RTL_floa     0xec84           0x14          20   
+.text.__SEGGER_RTL_floa     0xec98           0x14          20   
+.text.__SEGGER_RTL_floa     0xecac           0x14          20   
+.text.__SEGGER_RTL_floa     0xecc0           0x20          32   
+.text.__aeabi_cdcmpeq       0xece0           0x10          16   
+.text.__aeabi_cdcmple       0xecf0           0x10          16   
+.text.__aeabi_f2iz          0xed00           0x10          16   
+.text.__aeabi_f2uiz         0xed10           0x10          16   
+.text.__aeabi_i2f           0xed20           0x10          16   
+.text.__aeabi_ui2f          0xed30           0x10          16   
+.text.__SEGGER_RTL_floa     0xed40           0x20          32   
+.text.memset                0xed60           0x10          16   
+.text.__SEGGER_RTL_floa     0xed70            0x8           8   
+.text.__SEGGER_RTL_floa     0xed78            0x8           8   
+.text.__SEGGER_RTL_floa     0xed80            0x8           8   
+.text.__SEGGER_RTL_floa     0xed88            0x8           8   
+.text.__aeabi_dsub          0xed90            0x8           8   
+.text.__aeabi_drsub         0xed98            0x8           8   
+.text.__SEGGER_RTL_floa     0xeda0            0x8           8   
+.text.__SEGGER_RTL_floa     0xeda8            0x8           8   
+.text.ilogbl                0xedb0            0x8           8   
+.text.__SEGGER_RTL_floa     0xedb8            0x8           8   
+.text.__SEGGER_RTL_floa     0xedc0            0x8           8   
+.text.ldexpl                0xedc8            0x8           8   
+      Total ROM used  :      0xedcc       60876  5.8% of 0x100000
+        --------------------------------------------------------------------------
+         Total Program Memory used  :      0xedcc       60876  5.8% of 0x100000
+        --------------------------------------------------------------------------
+
+
+RAM Data-Memory Usage
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+.bss                    0x20000000          0x164         356  Uninitialized data 
+.bss                    0x20000164          0x1c8         456  Uninitialized data 
+.data                   0x2000032c            0x4           4  Initialized data 
+.bss                    0x20000330            0xc          12  Uninitialized data 
+.eh_frame               0x2000033c            0x4           4   
+.bss                    0x20000340            0x1           1  Uninitialized data 
+         Total RAM used  :       0x341         833  0.3% of 0x40000
+        --------------------------------------------------------------------------
+            Total Data Memory used  :       0x341         833  0.3% of 0x40000
+        --------------------------------------------------------------------------
+
+
+Dynamic Data-Memory Reservation
+section                    address  length [bytes]      (dec)  Description
+-------                 ----------  -------------------------  -----------
+heap                    0x20000348          0x400        1024  Reserved for heap 
+stack                   0x20000760        0x3f890      260240  Reserved for stack 
+
+        --------------------------------------------------------------------------
+
+Discarded input sections
+
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+ .xc_stack_usage
+                0x00000000       0x26 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+ .xc_stack_usage
+                0x00000000       0x3c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .xc_stack_usage
+                0x00000000       0x2a /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .xc_stack_usage
+                0x00000000      0x284 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+ .xc_stack_usage
+                0x00000000      0x284 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+ .xc_stack_usage
+                0x00000000      0x518 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+ .xc_stack_usage
+                0x00000000      0x298 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .xc_stack_usage
+                0x00000000      0x298 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+ .xc_stack_usage
+                0x00000000       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+ .xc_stack_usage
+                0x00000000       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .xc_stack_usage
+                0x00000000       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .xc_stack_usage.hdr
+                0x00000000        0xe /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+rom              0x00000000         0x00100000         xrl
+ram              0x20000000         0x00040000         xw !r
+tcm              0x03000000         0x00000000         xw
+bkupram          0x47000000         0x00002000
+config_00804000  0x00804000         0x00000004
+config_00804004  0x00804004         0x00000004
+config_00804008  0x00804008         0x00000004
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+LOAD /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x00000400                _min_heap_size = 0x400
+LOAD MCHP_ADC0_RESRDY_Interrupt.o
+LOAD MCHP_USART2_Rx_Interrupt.o
+LOAD MCHP_USART2_Tx_Interrupt.o
+LOAD MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+LOAD MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+LOAD MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+LOAD rtGetInf.o
+LOAD rtGetNaN.o
+LOAD rt_nonfinite.o
+LOAD /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a
+LOAD /tmp/cc52gyYM.o
+START GROUP
+LOAD /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a
+LOAD /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a
+LOAD /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a
+LOAD /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a
+LOAD /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/libgcc.a
+END GROUP
+LOAD /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtend.o
+LOAD /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x00100000                __rom_end = (ORIGIN (rom) + LENGTH (rom))
+                0x20040000                __ram_end = (ORIGIN (ram) + LENGTH (ram))
+
+.config_00804000
+                0x00804000        0x4
+ *(.config_00804000)
+ .config_00804000
+                0x00804000        0x4 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+                0x00804000                __config_00804000
+
+.config_00804004
+                0x00804004        0x4
+ *(.config_00804004)
+ .config_00804004
+                0x00804004        0x4 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+                0x00804004                __config_00804004
+
+.config_00804008
+                0x00804008        0x4
+ *(.config_00804008)
+ .config_00804008
+                0x00804008        0x4 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+                0x00804008                __config_00804008
+
+.vectors        0x00000000      0x264
+                0x00000000                . = ALIGN (0x4)
+                0x00000000                _sfixed = .
+ *(.vectors .vectors.* .vectors_default .vectors_default.*)
+ .vectors.default
+                0x00000000      0x264 /tmp/cc52gyYM.o
+                0x00000000                exception_table
+ *(.isr_vector)
+ *(.reset*)
+ *(.after_vectors)
+
+.text           0x00000264       0x20
+                0x00000264                . = ALIGN (0x4)
+ *(.glue_7t)
+ .glue_7t       0x00000264        0x0 linker stubs
+ *(.glue_7)
+ .glue_7        0x00000264        0x0 linker stubs
+ *(.gnu.linkonce.r.*)
+ *(.ARM.extab* .gnu.linkonce.armextab.*)
+                0x00000264                . = ALIGN (0x4)
+ *(.init)
+ .init          0x00000264        0x4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x00000264                _init
+ .init          0x00000268        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x00000270                . = ALIGN (0x4)
+                0x00000270                __preinit_array_start = .
+ *(.preinit_array)
+                0x00000270                __preinit_array_end = .
+                0x00000270                . = ALIGN (0x4)
+                0x00000270                __init_array_start = .
+ *(SORT_BY_NAME(.init_array.*))
+ *(.init_array)
+ .init_array    0x00000270        0x4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x00000274                __init_array_end = .
+                0x00000274                . = ALIGN (0x4)
+ *crtbegin.o(.ctors)
+ *(EXCLUDE_FILE(*crtend.o) .ctors)
+ *(SORT_BY_NAME(.ctors.*))
+ *crtend.o(.ctors)
+                0x00000274                . = ALIGN (0x4)
+ *(.fini)
+ .fini          0x00000274        0x4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+                0x00000274                _fini
+ .fini          0x00000278        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtn.o
+                0x00000280                . = ALIGN (0x4)
+                0x00000280                __fini_array_start = .
+ *(.fini_array)
+ .fini_array    0x00000280        0x4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ *(SORT_BY_NAME(.fini_array.*))
+                0x00000284                __fini_array_end = .
+ *crtbegin.o(.dtors)
+ *(EXCLUDE_FILE(*crtend.o) .dtors)
+ *(SORT_BY_NAME(.dtors.*))
+ *crtend.o(.dtors)
+                0x00000284                . = ALIGN (0x4)
+                0x00000284                _efixed = .
+                [!provide]                PROVIDE (__exidx_start = .)
+
+.ARM.exidx
+ *(.ARM.exidx* .gnu.linkonce.armexidx.*)
+                [!provide]                PROVIDE (__exidx_end = .)
+                0x00000284                . = ALIGN (0x4)
+                0x00000284                _etext = .
+
+.bss            0x20000000      0x164
+                0x20000000                . = ALIGN (0x4)
+                0x20000000                __bss_start__ = .
+                0x20000000                _sbss = .
+                0x20000000                _szero = .
+ *(COMMON)
+ COMMON         0x20000000        0x6 MCHP_ADC0_RESRDY_Interrupt.o
+                0x20000000                MCHP_ADC0
+                0x20000004                MCHP_ADC1
+ *fill*         0x20000006        0x2 
+ COMMON         0x20000008      0x131 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                0x20000008                MCU_regionalPolePlacementLMI_SAME54_MCLV2_DW
+                0x20000138                MCU_regionalPolePlacementLMI_SAME54_MCLV2_PrevZCX
+ *fill*         0x20000139        0x7 
+ COMMON         0x20000140       0x24 rt_nonfinite.o
+                0x20000140                rtNaNF
+                0x20000144                rtInfF
+                0x20000148                rtInf
+                0x20000150                rtNaN
+                0x20000158                rtMinusInf
+                0x20000160                rtMinusInfF
+                0x20000164                . = ALIGN (0x4)
+                0x20000164                __bss_end__ = .
+                0x20000164                _ebss = .
+                0x20000164                _ezero = .
+                0x20000164                . = ALIGN (0x4)
+                0x20000164                _end = .
+                0x2003ffff                _ram_end_ = ((ORIGIN (ram) + LENGTH (ram)) - 0x1)
+
+.bkupram_bss
+ *(.bkupram_bss .bkupram_bss.*)
+ *(.pbss .pbss.*)
+OUTPUT(../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf elf32-littlearm)
+LOAD stack
+LOAD data_init
+
+.ARM.attributes
+                0x00000000       0x32
+ .ARM.attributes
+                0x00000000       0x1e /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+ .ARM.attributes
+                0x0000001e       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+ .ARM.attributes
+                0x00000052       0x34 MCHP_ADC0_RESRDY_Interrupt.o
+ .ARM.attributes
+                0x00000086       0x34 MCHP_USART2_Rx_Interrupt.o
+ .ARM.attributes
+                0x000000ba       0x34 MCHP_USART2_Tx_Interrupt.o
+ .ARM.attributes
+                0x000000ee       0x34 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .ARM.attributes
+                0x00000122       0x39 MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+ .ARM.attributes
+                0x0000015b       0x34 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .ARM.attributes
+                0x0000018f       0x34 rtGetInf.o
+ .ARM.attributes
+                0x000001c3       0x34 rtGetNaN.o
+ .ARM.attributes
+                0x000001f7       0x34 rt_nonfinite.o
+ .ARM.attributes
+                0x0000022b       0x34 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+ .ARM.attributes
+                0x0000025f       0x34 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+ .ARM.attributes
+                0x00000293       0x34 /tmp/cc52gyYM.o
+ .ARM.attributes
+                0x000002c7       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .ARM.attributes
+                0x000002fb       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+ .ARM.attributes
+                0x0000032f       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+ .ARM.attributes
+                0x00000363       0x20 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+ .ARM.attributes
+                0x00000383       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .ARM.attributes
+                0x000003b7       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+ .ARM.attributes
+                0x000003eb       0x36 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .ARM.attributes
+                0x00000421       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+ .ARM.attributes
+                0x00000455       0x36 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .ARM.attributes
+                0x0000048b       0x36 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .ARM.attributes
+                0x000004c1       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+ .ARM.attributes
+                0x000004f5       0x32 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtend.o
+ .ARM.attributes
+                0x00000527       0x1e /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+.comment        0x00000000       0xa4
+ .comment       0x00000000       0x2b /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                                 0x2c (size before relaxing)
+ .comment       0x0000002b       0x2c MCHP_ADC0_RESRDY_Interrupt.o
+ .comment       0x0000002b       0x2c MCHP_USART2_Rx_Interrupt.o
+ .comment       0x0000002b       0x2c MCHP_USART2_Tx_Interrupt.o
+ .comment       0x0000002b       0x2c MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .comment       0x0000002b       0x2c MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+ .comment       0x0000002b       0x2c MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .comment       0x0000002b       0x2c rtGetInf.o
+ .comment       0x0000002b       0x2c rtGetNaN.o
+ .comment       0x0000002b       0x2c rt_nonfinite.o
+ .comment       0x0000002b       0x79 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+                                 0x7a (size before relaxing)
+ .comment       0x000000a4       0x7a /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+ .comment       0x000000a4       0x2c /tmp/cc52gyYM.o
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+ .comment       0x000000a4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtend.o
+
+.debug_info     0x00000000    0x15037
+ .debug_info    0x00000000     0x135f MCHP_ADC0_RESRDY_Interrupt.o
+ .debug_info    0x0000135f      0xefc MCHP_USART2_Rx_Interrupt.o
+ .debug_info    0x0000225b      0xf68 MCHP_USART2_Tx_Interrupt.o
+ .debug_info    0x000031c3     0xb0a7 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .debug_info    0x0000e26a      0x90f MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+ .debug_info    0x0000eb79     0x263c MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .debug_info    0x000111b5      0x5de rtGetInf.o
+ .debug_info    0x00011793      0x50a rtGetNaN.o
+ .debug_info    0x00011c9d      0x73d rt_nonfinite.o
+ .debug_info    0x000123da      0xaf4 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+ .debug_info    0x00012ece      0xaf4 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+ .debug_info    0x000139c2      0x2ae /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .debug_info    0x00013c70      0x627 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .debug_info    0x00014297      0x539 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+ .debug_info    0x000147d0      0x2fb /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .debug_info    0x00014acb      0x2b9 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .debug_info    0x00014d84      0x2b3 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+
+.debug_abbrev   0x00000000     0x1a99
+ .debug_abbrev  0x00000000      0x188 MCHP_ADC0_RESRDY_Interrupt.o
+ .debug_abbrev  0x00000188      0x173 MCHP_USART2_Rx_Interrupt.o
+ .debug_abbrev  0x000002fb      0x145 MCHP_USART2_Tx_Interrupt.o
+ .debug_abbrev  0x00000440      0x6bf MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .debug_abbrev  0x00000aff       0x9d MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+ .debug_abbrev  0x00000b9c      0x3d0 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .debug_abbrev  0x00000f6c      0x10e rtGetInf.o
+ .debug_abbrev  0x0000107a       0xfc rtGetNaN.o
+ .debug_abbrev  0x00001176      0x1c6 rt_nonfinite.o
+ .debug_abbrev  0x0000133c      0x1eb /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+ .debug_abbrev  0x00001527      0x1eb /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+ .debug_abbrev  0x00001712       0x2e /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .debug_abbrev  0x00001740      0x117 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .debug_abbrev  0x00001857       0xb8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+ .debug_abbrev  0x0000190f       0x9c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .debug_abbrev  0x000019ab       0x97 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .debug_abbrev  0x00001a42       0x57 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+
+.debug_loc      0x00000000     0xea1e
+ .debug_loc     0x00000000       0x5b MCHP_ADC0_RESRDY_Interrupt.o
+ .debug_loc     0x0000005b       0xb5 MCHP_USART2_Rx_Interrupt.o
+ .debug_loc     0x00000110       0x80 MCHP_USART2_Tx_Interrupt.o
+ .debug_loc     0x00000190     0xd669 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .debug_loc     0x0000d7f9      0xa7b MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .debug_loc     0x0000e274       0x9e rtGetInf.o
+ .debug_loc     0x0000e312       0x5f rtGetNaN.o
+ .debug_loc     0x0000e371       0xf2 rt_nonfinite.o
+ .debug_loc     0x0000e463      0x223 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+ .debug_loc     0x0000e686      0x223 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+ .debug_loc     0x0000e8a9       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .debug_loc     0x0000e8bd       0x51 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .debug_loc     0x0000e90e       0xba /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .debug_loc     0x0000e9c8       0x56 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+
+.debug_aranges  0x00000000      0x228
+ .debug_aranges
+                0x00000000       0x20 MCHP_ADC0_RESRDY_Interrupt.o
+ .debug_aranges
+                0x00000020       0x20 MCHP_USART2_Rx_Interrupt.o
+ .debug_aranges
+                0x00000040       0x20 MCHP_USART2_Tx_Interrupt.o
+ .debug_aranges
+                0x00000060       0x20 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .debug_aranges
+                0x00000080       0x18 MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+ .debug_aranges
+                0x00000098       0x38 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .debug_aranges
+                0x000000d0       0x20 rtGetInf.o
+ .debug_aranges
+                0x000000f0       0x20 rtGetNaN.o
+ .debug_aranges
+                0x00000110       0x20 rt_nonfinite.o
+ .debug_aranges
+                0x00000130       0x20 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+ .debug_aranges
+                0x00000150       0x20 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+ .debug_aranges
+                0x00000170       0x20 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .debug_aranges
+                0x00000190       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .debug_aranges
+                0x000001b8       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+ .debug_aranges
+                0x000001d0       0x20 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .debug_aranges
+                0x000001f0       0x20 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .debug_aranges
+                0x00000210       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+
+.debug_ranges   0x00000000      0xbe8
+ .debug_ranges  0x00000000       0x50 MCHP_ADC0_RESRDY_Interrupt.o
+ .debug_ranges  0x00000050       0x30 MCHP_USART2_Rx_Interrupt.o
+ .debug_ranges  0x00000080      0x948 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .debug_ranges  0x000009c8      0x150 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .debug_ranges  0x00000b18       0x10 rtGetInf.o
+ .debug_ranges  0x00000b28       0x10 rtGetNaN.o
+ .debug_ranges  0x00000b38       0x20 rt_nonfinite.o
+ .debug_ranges  0x00000b58       0x10 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+ .debug_ranges  0x00000b68       0x10 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+ .debug_ranges  0x00000b78       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .debug_ranges  0x00000b88       0x40 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .debug_ranges  0x00000bc8       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .debug_ranges  0x00000bd8       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+
+.debug_line     0x00000000     0xb0ff
+ .debug_line    0x00000000      0x392 MCHP_ADC0_RESRDY_Interrupt.o
+ .debug_line    0x00000392      0x36a MCHP_USART2_Rx_Interrupt.o
+ .debug_line    0x000006fc      0x3ed MCHP_USART2_Tx_Interrupt.o
+ .debug_line    0x00000ae9     0x8899 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .debug_line    0x00009382      0x14b MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+ .debug_line    0x000094cd      0xba8 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .debug_line    0x0000a075      0x167 rtGetInf.o
+ .debug_line    0x0000a1dc      0x145 rtGetNaN.o
+ .debug_line    0x0000a321      0x21b rt_nonfinite.o
+ .debug_line    0x0000a53c      0x294 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+ .debug_line    0x0000a7d0      0x294 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+ .debug_line    0x0000aa64      0x112 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .debug_line    0x0000ab76      0x1db /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .debug_line    0x0000ad51       0xbf /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+ .debug_line    0x0000ae10       0xf4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .debug_line    0x0000af04       0xec /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .debug_line    0x0000aff0      0x10f /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+
+.debug_str      0x00000000      0xcda
+ .debug_str     0x00000000        0x0 MCHP_ADC0_RESRDY_Interrupt.o
+ .debug_str     0x00000000      0x129 MCHP_USART2_Rx_Interrupt.o
+ .debug_str     0x00000129      0x133 MCHP_USART2_Tx_Interrupt.o
+ .debug_str     0x0000025c      0x23a MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .debug_str     0x00000496        0x0 MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+ .debug_str     0x00000496      0x1aa MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .debug_str     0x00000640        0xc rtGetInf.o
+ .debug_str     0x0000064c        0x0 rtGetNaN.o
+ .debug_str     0x0000064c       0x49 rt_nonfinite.o
+ .debug_str     0x00000695      0x60b /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+                                0x673 (size before relaxing)
+ .debug_str     0x00000ca0       0x3a /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+                                0x673 (size before relaxing)
+ .debug_str     0x00000cda        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .debug_str     0x00000cda        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .debug_str     0x00000cda        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+ .debug_str     0x00000cda        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .debug_str     0x00000cda        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .debug_str     0x00000cda        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+
+.debug_frame    0x00000000      0xa70
+ .debug_frame   0x00000000       0x38 MCHP_ADC0_RESRDY_Interrupt.o
+ .debug_frame   0x00000038       0x30 MCHP_USART2_Rx_Interrupt.o
+ .debug_frame   0x00000068       0x30 MCHP_USART2_Tx_Interrupt.o
+ .debug_frame   0x00000098      0x748 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .debug_frame   0x000007e0       0x78 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+ .debug_frame   0x00000858       0x50 rtGetInf.o
+ .debug_frame   0x000008a8       0x30 rtGetNaN.o
+ .debug_frame   0x000008d8       0x74 rt_nonfinite.o
+ .debug_frame   0x0000094c       0x34 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+ .debug_frame   0x00000980       0x34 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+ .debug_frame   0x000009b4       0x38 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .debug_frame   0x000009ec       0x3c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .debug_frame   0x00000a28       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .debug_frame   0x00000a50       0x20 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+ .note.GNU-stack
+                0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+
+.stack          0x20000760      0x100
+ .stack         0x20000760      0x100 stack
+
+.bss%1          0x20000164      0x1c8
+ .bss           0x20000164       0x88 MCHP_USART2_Rx_Interrupt.o
+                0x20000164                MCHP_USART2_Rx
+ .bss           0x200001ec       0x88 MCHP_USART2_Tx_Interrupt.o
+                0x200001ec                MCHP_USART2_Tx
+ .bss           0x20000274       0x50 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+                0x20000274                program_invocation_name
+                0x20000274                __progname_full
+                0x20000278                __progname
+                0x20000278                program_invocation_short_name
+                0x2000027c                __sysinfo
+                0x20000280                __hwcap
+                0x20000284                __libc
+ .bss           0x200002c4       0x28 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ .bss           0x200002ec       0x24 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+                0x200002ec                BusyFlagRecursion
+ .bss           0x20000310       0x1c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.data%7         0x2000032c        0x4
+ .data          0x2000032c        0x4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+                0x2000032c                __dso_handle
+
+.bss%8          0x20000330        0xc
+ .bss           0x20000330        0x4 MCHP_ADC0_RESRDY_Interrupt.o
+ .bss           0x20000334        0x4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+ .bss           0x20000338        0x4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+                0x20000338                _environ
+                0x20000338                __environ
+                0x20000338                environ
+                0x20000338                ___environ
+
+.eh_frame%11    0x2000033c        0x4
+ .eh_frame      0x2000033c        0x4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtend.o
+
+.bss%12         0x20000340        0x1
+ .bss           0x20000340        0x1 /tmp/cc52gyYM.o
+
+.bss%z1         0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+.data%z2        0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+.bss%z3         0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtend.o
+
+.data%z4        0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtend.o
+
+.data%z5        0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+
+.bss%z6         0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+
+.data%z7        0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+
+.bss%z8         0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+
+.data%z9        0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+
+.data%z10       0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+
+.bss%z11        0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+
+.data%z12       0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+
+.bss%z13        0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.data%z14       0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.bss%z15        0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.data%z16       0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.bss%z17        0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+
+.data%z18       0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+
+.bss%z19        0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.data%z20       0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.bss%z21        0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+
+.data%z22       0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+
+.data%z23       0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+
+.data%z24       0x00000000        0x0
+ .data          0x00000000        0x0 /tmp/cc52gyYM.o
+
+.bss%z25        0x00000000        0x0
+ .bss           0x00000000        0x0 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+
+.data%z26       0x00000000        0x0
+ .data          0x00000000        0x0 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+
+.bss%z27        0x00000000        0x0
+ .bss           0x00000000        0x0 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+
+.data%z28       0x00000000        0x0
+ .data          0x00000000        0x0 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+
+.bss%z29        0x00000000        0x0
+ .bss           0x00000000        0x0 rt_nonfinite.o
+
+.data%z30       0x00000000        0x0
+ .data          0x00000000        0x0 rt_nonfinite.o
+
+.bss%z31        0x00000000        0x0
+ .bss           0x00000000        0x0 rtGetNaN.o
+
+.data%z32       0x00000000        0x0
+ .data          0x00000000        0x0 rtGetNaN.o
+
+.bss%z33        0x00000000        0x0
+ .bss           0x00000000        0x0 rtGetInf.o
+
+.data%z34       0x00000000        0x0
+ .data          0x00000000        0x0 rtGetInf.o
+
+.data%z35       0x00000000        0x0
+ .data          0x00000000        0x0 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+
+.bss%z36        0x00000000        0x0
+ .bss           0x00000000        0x0 MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+
+.data%z37       0x00000000        0x0
+ .data          0x00000000        0x0 MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+
+.data%z38       0x00000000        0x0
+ .data          0x00000000        0x0 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+
+.data%z39       0x00000000        0x0
+ .data          0x00000000        0x0 MCHP_USART2_Tx_Interrupt.o
+
+.data%z40       0x00000000        0x0
+ .data          0x00000000        0x0 MCHP_USART2_Rx_Interrupt.o
+
+.data%z41       0x00000000        0x0
+ .data          0x00000000        0x0 MCHP_ADC0_RESRDY_Interrupt.o
+
+.eh_frame%z42   0x00000000        0x0
+ .eh_frame      0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.bss%z43        0x00000000        0x0
+ .bss           0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+
+.data%z44       0x00000000        0x0
+ .data          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+
+.text%13        0x00000288     0x8408
+ .text          0x00000288     0x8408 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                0x00000a28                plook_u32u16u32n31_even2c_gf
+                0x00000a44                div_nde_s32_floor
+                0x00000a6c                mul_wide_su32
+                0x00000ae8                intrp1d_s16s32s32u32u32n31l_f
+                0x00000b14                mul_ssu32_loSR
+                0x00000b34                rt_hypotf_snf
+                0x00004c5c                MCU_regionalPolePlacementLMI_SAME54_MCLV2_step0
+                0x00004c60                MCU_regionalPolePlacementLMI_SAME54_MCLV2_step1
+                0x00005474                MCU_regionalPolePlacementLMI_SAME54_MCLV2_step2
+                0x000059c0                MCU_regionalPolePlacementLMI_SAME54_MCLV2_step3
+                0x000059f0                MCU_regionalPolePlacementLMI_SAME54_MCLV2_step4
+                0x00005b3c                MCU_regionalPolePlacementLMI_SAME54_MCLV2_step5
+                0x00005be8                MCU_regionalPolePlacementLMI_SAME54_MCLV2_initialize
+                0x00005e60                MCHP_IdleTask
+
+.rodata%14      0x00008690     0x2ca0
+ .rodata        0x00008690     0x2ca0 MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+                0x00008690                MCU_regionalPolePlacementLMI_SAME54_MCLV2_ConstP
+                0x0000b328                MCU_regionalPolePlacementLMI_SAME54_MCLV2_ConstB
+
+MCHP_MemSectionScheduler%15
+                0x0000b330      0x364
+ MCHP_MemSectionScheduler
+                0x0000b330      0x364 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+                0x0000b330                SVCall_Handler
+                0x0000b390                MCHP_Scheduler
+                0x0000b650                TC0_Handler
+
+.text.__SEGGER_RTL_float64_cdiv%16
+                0x0000b694      0xcd0
+ .text.__SEGGER_RTL_float64_cdiv
+                0x0000b694      0x334 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+ .text.__SEGGER_RTL_float64_cdiv
+                0x0000b9c8      0x334 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+ .text.__SEGGER_RTL_float64_cdiv
+                0x0000bcfc      0x334 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .text.__SEGGER_RTL_float64_cdiv
+                0x0000c030      0x334 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__mulsc3%20
+                0x0000c364      0xac0
+ .text.__mulsc3
+                0x0000c364      0x2b0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000c364                __mulsc3
+ .text.__mulsc3
+                0x0000c614      0x2b0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+ .text.__mulsc3
+                0x0000c8c4      0x2b0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .text.__mulsc3
+                0x0000cb74      0x2b0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__aeabi_dadd%24
+                0x0000ce24      0x240
+ .text.__aeabi_dadd
+                0x0000ce24      0x240 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ce24                __aeabi_dadd
+
+.text.__aeabi_ddiv%25
+                0x0000d064      0x1c4
+ .text.__aeabi_ddiv
+                0x0000d064      0x1c4 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000d064                __aeabi_ddiv
+
+.rodata.__aeabi_ddiv_reciprocal_table%26
+                0x0000d228      0x180
+ .rodata.__aeabi_ddiv_reciprocal_table
+                0x0000d228      0x180 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+
+.text.__aeabi_dmul%27
+                0x0000d3a8      0x130
+ .text.__aeabi_dmul
+                0x0000d3a8      0x130 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000d3a8                __aeabi_dmul
+
+.text%28        0x0000d4d8      0x220
+ .text          0x0000d4d8      0x114 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+                0x0000d4d8                main
+ .text          0x0000d5ec      0x10c rt_nonfinite.o
+                0x0000d5ec                rt_InitInfAndNaN
+                0x0000d644                rtIsInf
+                0x0000d680                rtIsInfF
+                0x0000d6b4                rtIsNaN
+                0x0000d6d8                rtIsNaNF
+
+.dinit%30       0x0000d6f8       0xd0
+ .dinit         0x0000d6f8       0xd0 data_init
+
+.text%31        0x0000d7c8       0xc0
+ .text          0x0000d7c8       0xc0 MCHP_USART2_Tx_Interrupt.o
+                0x0000d7c8                SERCOM2_0_Handler
+                0x0000d828                SERCOM2_1_Handler
+
+.text.arm_sub_f32%32
+                0x0000d888       0xb4
+ .text.arm_sub_f32
+                0x0000d888       0xb4 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+                0x0000d888                arm_sub_f32
+
+.text.arm_add_f32%33
+                0x0000d93c       0xb4
+ .text.arm_add_f32
+                0x0000d93c       0xb4 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+                0x0000d93c                arm_add_f32
+
+.text%34        0x0000d9f0       0x94
+ .text          0x0000d9f0       0x94 MCHP_ADC0_RESRDY_Interrupt.o
+                0x0000d9f0                ADC0_RESRDY_Handler
+
+.text.Reset_Handler%35
+                0x0000da84       0x90
+ .text.Reset_Handler
+                0x0000da84       0x90 /tmp/cc52gyYM.o
+                0x0000da84                Reset_Handler
+
+.text.__pic32c_data_initialization%36
+                0x0000db14       0x88
+ .text.__pic32c_data_initialization
+                0x0000db14       0x88 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+                0x0000db14                __pic32c_data_initialization
+
+.text.__aeabi_d2lz%37
+                0x0000db9c       0x80
+ .text.__aeabi_d2lz
+                0x0000db9c       0x80 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000db9c                __aeabi_d2lz
+
+.text%38        0x0000dc1c       0x78
+ .text          0x0000dc1c       0x78 MCHP_USART2_Rx_Interrupt.o
+                0x0000dc1c                SERCOM2_2_Handler
+
+.text.__aeabi_f2lz%39
+                0x0000dc94       0x74
+ .text.__aeabi_f2lz
+                0x0000dc94       0x74 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000dc94                __aeabi_f2lz
+
+.text.__SEGGER_RTL_float64_classify%40
+                0x0000dd08      0x1c0
+ .text.__SEGGER_RTL_float64_classify
+                0x0000dd08       0x70 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000dd08                __fpclassifyl
+                0x0000dd08                __SEGGER_RTL_float64_classify
+                0x0000dd08                __fpclassify
+ .text.__SEGGER_RTL_float64_classify
+                0x0000dd78       0x70 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+ .text.__SEGGER_RTL_float64_classify
+                0x0000dde8       0x70 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .text.__SEGGER_RTL_float64_classify
+                0x0000de58       0x70 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__aeabi_l2d%44
+                0x0000dec8       0x68
+ .text.__aeabi_l2d
+                0x0000dec8       0x68 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000dec8                __aeabi_l2d
+
+.text.__aeabi_cdcmp_impl%45
+                0x0000df30       0x64
+ .text.__aeabi_cdcmp_impl
+                0x0000df30       0x64 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+
+.text.__aeabi_l2f%46
+                0x0000df94       0x64
+ .text.__aeabi_l2f
+                0x0000df94       0x64 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000df94                __aeabi_l2f
+
+.text.__aeabi_ul2d%47
+                0x0000dff8       0x5c
+ .text.__aeabi_ul2d
+                0x0000dff8       0x5c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000dff8                __aeabi_ul2d
+
+.text.__libc_start_init%48
+                0x0000e054       0x5c
+ .text.__libc_start_init
+                0x0000e054       0x5c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+                0x0000e054                __libc_init_array
+
+.text.ilogb%49  0x0000e0b0       0x58
+ .text.ilogb    0x0000e0b0       0x58 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                0x0000e0b0                ilogb
+
+.text.__aeabi_ul2f%50
+                0x0000e108       0x54
+ .text.__aeabi_ul2f
+                0x0000e108       0x54 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e108                __aeabi_ul2f
+
+.text.ldexp%51  0x0000e15c       0x54
+ .text.ldexp    0x0000e15c       0x54 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                0x0000e15c                ldexp
+
+.text.__aeabi_d2iz%52
+                0x0000e1b0       0x4c
+ .text.__aeabi_d2iz
+                0x0000e1b0       0x4c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e1b0                __aeabi_d2iz
+
+.text.__aeabi_d2f%53
+                0x0000e1fc       0x4c
+ .text.__aeabi_d2f
+                0x0000e1fc       0x4c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e1fc                __aeabi_d2f
+
+.text%54        0x0000e248       0x40
+ .text          0x0000e248       0x40 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+
+.text.__aeabi_f2ulz%55
+                0x0000e288       0x40
+ .text.__aeabi_f2ulz
+                0x0000e288       0x40 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e288                __aeabi_f2ulz
+
+.text.__aeabi_d2ulz%56
+                0x0000e2c8       0x40
+ .text.__aeabi_d2ulz
+                0x0000e2c8       0x40 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e2c8                __aeabi_d2ulz
+
+.text%57        0x0000e308       0x3c
+ .text          0x0000e308       0x3c rtGetInf.o
+                0x0000e308                rtGetInf
+                0x0000e318                rtGetInfF
+                0x0000e324                rtGetMinusInf
+                0x0000e338                rtGetMinusInfF
+
+.text.__SEGGER_RTL_float32_classify%58
+                0x0000e344       0x78
+ .text.__SEGGER_RTL_float32_classify
+                0x0000e344       0x3c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000e344                __fpclassifyf
+                0x0000e344                __SEGGER_RTL_float32_classify
+ .text.__SEGGER_RTL_float32_classify
+                0x0000e380       0x3c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__aeabi_dcmple%60
+                0x0000e3bc       0x3c
+ .text.__aeabi_dcmple
+                0x0000e3bc       0x3c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e3bc                __aeabi_dcmple
+
+.text.__aeabi_dcmpge%61
+                0x0000e3f8       0x3c
+ .text.__aeabi_dcmpge
+                0x0000e3f8       0x3c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e3f8                __aeabi_dcmpge
+
+.text.__SEGGER_RTL_float32_classify%62
+                0x0000e434       0x78
+ .text.__SEGGER_RTL_float32_classify
+                0x0000e434       0x3c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .text.__SEGGER_RTL_float32_classify
+                0x0000e470       0x3c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__aeabi_dcmpgt%64
+                0x0000e4ac       0x38
+ .text.__aeabi_dcmpgt
+                0x0000e4ac       0x38 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e4ac                __aeabi_dcmpgt
+
+.text.__aeabi_dcmplt%65
+                0x0000e4e4       0x38
+ .text.__aeabi_dcmplt
+                0x0000e4e4       0x38 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e4e4                __aeabi_dcmplt
+
+.text.__SEGGER_RTL_float64_isnormal%66
+                0x0000e51c       0x68
+ .text.__SEGGER_RTL_float64_isnormal
+                0x0000e51c       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000e51c                __SEGGER_RTL_float64_isnormal
+ .text.__SEGGER_RTL_float64_isnormal
+                0x0000e550       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__aeabi_dcmpeq%68
+                0x0000e584       0x34
+ .text.__aeabi_dcmpeq
+                0x0000e584       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e584                __aeabi_dcmpeq
+
+.text.__aeabi_f2d%69
+                0x0000e5b8       0x34
+ .text.__aeabi_f2d
+                0x0000e5b8       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e5b8                __aeabi_f2d
+
+.text.__SEGGER_RTL_float64_isnormal%70
+                0x0000e5ec       0x68
+ .text.__SEGGER_RTL_float64_isnormal
+                0x0000e5ec       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .text.__SEGGER_RTL_float64_isnormal
+                0x0000e620       0x34 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.fminf%72  0x0000e654       0x30
+ .text.fminf    0x0000e654       0x30 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000e654                fminf
+
+.text.fmaxf%73  0x0000e684       0x30
+ .text.fmaxf    0x0000e684       0x30 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                0x0000e684                fmaxf
+
+.text.__divdc3%74
+                0x0000e6b4       0xb0
+ .text.__divdc3
+                0x0000e6b4       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000e6b4                __divdc3
+ .text.__divdc3
+                0x0000e6e0       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+ .text.__divdc3
+                0x0000e70c       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .text.__divdc3
+                0x0000e738       0x2c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__SEGGER_RTL_float64_cmplx%78
+                0x0000e764       0x28
+ .text.__SEGGER_RTL_float64_cmplx
+                0x0000e764       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000e764                __SEGGER_RTL_float64_cmplx
+
+.text.__SEGGER_RTL_float64_isnan%79
+                0x0000e78c       0x28
+ .text.__SEGGER_RTL_float64_isnan
+                0x0000e78c       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000e78c                __SEGGER_RTL_float64_isnan
+
+.text.__SEGGER_RTL_float64_cmplx%80
+                0x0000e7b4       0x28
+ .text.__SEGGER_RTL_float64_cmplx
+                0x0000e7b4       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__SEGGER_RTL_float64_isnan%81
+                0x0000e7dc       0x28
+ .text.__SEGGER_RTL_float64_isnan
+                0x0000e7dc       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__aeabi_dcmpun%82
+                0x0000e804       0x28
+ .text.__aeabi_dcmpun
+                0x0000e804       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e804                __aeabi_dcmpun
+
+.text.__aeabi_cfcmpeq%83
+                0x0000e82c       0x28
+ .text.__aeabi_cfcmpeq
+                0x0000e82c       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e82c                __aeabi_cfcmpeq
+
+.text.__aeabi_i2d%84
+                0x0000e854       0x28
+ .text.__aeabi_i2d
+                0x0000e854       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e854                __aeabi_i2d
+
+.text.__SEGGER_RTL_float64_cmplx%85
+                0x0000e87c       0x28
+ .text.__SEGGER_RTL_float64_cmplx
+                0x0000e87c       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.text.__SEGGER_RTL_float64_isnan%86
+                0x0000e8a4       0x28
+ .text.__SEGGER_RTL_float64_isnan
+                0x0000e8a4       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.text.__SEGGER_RTL_float64_cmplx%87
+                0x0000e8cc       0x28
+ .text.__SEGGER_RTL_float64_cmplx
+                0x0000e8cc       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__SEGGER_RTL_float64_isnan%88
+                0x0000e8f4       0x28
+ .text.__SEGGER_RTL_float64_isnan
+                0x0000e8f4       0x28 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__aeabi_d2uiz%89
+                0x0000e91c       0x24
+ .text.__aeabi_d2uiz
+                0x0000e91c       0x24 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000e91c                __aeabi_d2uiz
+
+.text.__aeabi_cfcmp_impl%90
+                0x0000e940       0x22
+ .text.__aeabi_cfcmp_impl
+                0x0000e940       0x22 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+
+.text.__SEGGER_RTL_float64_isinf%91
+                0x0000e964       0x80
+ .text.__SEGGER_RTL_float64_isinf
+                0x0000e964       0x20 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000e964                __SEGGER_RTL_float64_isinf
+ .text.__SEGGER_RTL_float64_isinf
+                0x0000e984       0x20 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+ .text.__SEGGER_RTL_float64_isinf
+                0x0000e9a4       0x20 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .text.__SEGGER_RTL_float64_isinf
+                0x0000e9c4       0x20 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text%95        0x0000e9e8       0x1c
+ .text          0x0000e9e8       0x1c rtGetNaN.o
+                0x0000e9e8                rtGetNaN
+                0x0000e9f8                rtGetNaNF
+
+.text.__aeabi_cdrcmple%96
+                0x0000ea04       0x1c
+ .text.__aeabi_cdrcmple
+                0x0000ea04       0x1c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ea04                __aeabi_cdrcmple
+
+.text.__aeabi_ui2d%97
+                0x0000ea20       0x1c
+ .text.__aeabi_ui2d
+                0x0000ea20       0x1c /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ea20                __aeabi_ui2d
+
+.text.__SEGGER_RTL_float32_isnormal%98
+                0x0000ea3c       0x30
+ .text.__SEGGER_RTL_float32_isnormal
+                0x0000ea3c       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000ea3c                __SEGGER_RTL_float32_isnormal
+ .text.__SEGGER_RTL_float32_isnormal
+                0x0000ea54       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__aeabi_fcmple%100
+                0x0000ea6c       0x18
+ .text.__aeabi_fcmple
+                0x0000ea6c       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ea6c                __aeabi_fcmple
+
+.text.__aeabi_fcmpeq%101
+                0x0000ea84       0x18
+ .text.__aeabi_fcmpeq
+                0x0000ea84       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ea84                __aeabi_fcmpeq
+
+.text.__aeabi_fcmpge%102
+                0x0000ea9c       0x18
+ .text.__aeabi_fcmpge
+                0x0000ea9c       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ea9c                __aeabi_fcmpge
+
+.text.__aeabi_fcmpgt%103
+                0x0000eab4       0x18
+ .text.__aeabi_fcmpgt
+                0x0000eab4       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000eab4                __aeabi_fcmpgt
+
+.text.__aeabi_fcmplt%104
+                0x0000eacc       0x18
+ .text.__aeabi_fcmplt
+                0x0000eacc       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000eacc                __aeabi_fcmplt
+
+.text.__aeabi_fcmpun%105
+                0x0000eae4       0x18
+ .text.__aeabi_fcmpun
+                0x0000eae4       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000eae4                __aeabi_fcmpun
+
+.text.__SEGGER_RTL_float32_isnormal%106
+                0x0000eafc       0x30
+ .text.__SEGGER_RTL_float32_isnormal
+                0x0000eafc       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .text.__SEGGER_RTL_float32_isnormal
+                0x0000eb14       0x18 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.memcpy%108
+                0x0000eb2c       0x16
+ .text.memcpy   0x0000eb2c       0x16 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+                0x0000eb2c                memcpy
+
+.text.__SEGGER_RTL_float32_isinf%109
+                0x0000eb44       0x14
+ .text.__SEGGER_RTL_float32_isinf
+                0x0000eb44       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000eb44                __SEGGER_RTL_float32_isinf
+
+.text.__SEGGER_RTL_float32_isfinite%110
+                0x0000eb58       0x14
+ .text.__SEGGER_RTL_float32_isfinite
+                0x0000eb58       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000eb58                __SEGGER_RTL_float32_isfinite
+
+.text.__SEGGER_RTL_float64_isfinite%111
+                0x0000eb6c       0x14
+ .text.__SEGGER_RTL_float64_isfinite
+                0x0000eb6c       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000eb6c                __SEGGER_RTL_float64_isfinite
+
+.text.__SEGGER_RTL_float32_isinf%112
+                0x0000eb80       0x14
+ .text.__SEGGER_RTL_float32_isinf
+                0x0000eb80       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__SEGGER_RTL_float32_isfinite%113
+                0x0000eb94       0x14
+ .text.__SEGGER_RTL_float32_isfinite
+                0x0000eb94       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__SEGGER_RTL_float64_isfinite%114
+                0x0000eba8       0x14
+ .text.__SEGGER_RTL_float64_isfinite
+                0x0000eba8       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__aeabi_fadd%115
+                0x0000ebbc       0x14
+ .text.__aeabi_fadd
+                0x0000ebbc       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ebbc                __aeabi_fadd
+
+.text.__aeabi_fsub%116
+                0x0000ebd0       0x14
+ .text.__aeabi_fsub
+                0x0000ebd0       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ebd0                __aeabi_fsub
+
+.text.__aeabi_frsub%117
+                0x0000ebe4       0x14
+ .text.__aeabi_frsub
+                0x0000ebe4       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ebe4                __aeabi_frsub
+
+.text.__aeabi_fmul%118
+                0x0000ebf8       0x14
+ .text.__aeabi_fmul
+                0x0000ebf8       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ebf8                __aeabi_fmul
+
+.text.__aeabi_fdiv%119
+                0x0000ec0c       0x14
+ .text.__aeabi_fdiv
+                0x0000ec0c       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ec0c                __aeabi_fdiv
+
+.text.__aeabi_cfcmple%120
+                0x0000ec20       0x14
+ .text.__aeabi_cfcmple
+                0x0000ec20       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ec20                __aeabi_cfcmple
+
+.text.__aeabi_cfrcmple%121
+                0x0000ec34       0x14
+ .text.__aeabi_cfrcmple
+                0x0000ec34       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ec34                __aeabi_cfrcmple
+
+.text.__SEGGER_RTL_float32_isinf%122
+                0x0000ec48       0x14
+ .text.__SEGGER_RTL_float32_isinf
+                0x0000ec48       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.text.__SEGGER_RTL_float32_isfinite%123
+                0x0000ec5c       0x14
+ .text.__SEGGER_RTL_float32_isfinite
+                0x0000ec5c       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.text.__SEGGER_RTL_float64_isfinite%124
+                0x0000ec70       0x14
+ .text.__SEGGER_RTL_float64_isfinite
+                0x0000ec70       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.text.__SEGGER_RTL_float32_isinf%125
+                0x0000ec84       0x14
+ .text.__SEGGER_RTL_float32_isinf
+                0x0000ec84       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__SEGGER_RTL_float32_isfinite%126
+                0x0000ec98       0x14
+ .text.__SEGGER_RTL_float32_isfinite
+                0x0000ec98       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__SEGGER_RTL_float64_isfinite%127
+                0x0000ecac       0x14
+ .text.__SEGGER_RTL_float64_isfinite
+                0x0000ecac       0x14 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__SEGGER_RTL_float32_isnan%128
+                0x0000ecc0       0x20
+ .text.__SEGGER_RTL_float32_isnan
+                0x0000ecc0       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000ecc0                __SEGGER_RTL_float32_isnan
+ .text.__SEGGER_RTL_float32_isnan
+                0x0000ecd0       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__aeabi_cdcmpeq%130
+                0x0000ece0       0x10
+ .text.__aeabi_cdcmpeq
+                0x0000ece0       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ece0                __aeabi_cdcmpeq
+
+.text.__aeabi_cdcmple%131
+                0x0000ecf0       0x10
+ .text.__aeabi_cdcmple
+                0x0000ecf0       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ecf0                __aeabi_cdcmple
+
+.text.__aeabi_f2iz%132
+                0x0000ed00       0x10
+ .text.__aeabi_f2iz
+                0x0000ed00       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ed00                __aeabi_f2iz
+
+.text.__aeabi_f2uiz%133
+                0x0000ed10       0x10
+ .text.__aeabi_f2uiz
+                0x0000ed10       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ed10                __aeabi_f2uiz
+
+.text.__aeabi_i2f%134
+                0x0000ed20       0x10
+ .text.__aeabi_i2f
+                0x0000ed20       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ed20                __aeabi_i2f
+
+.text.__aeabi_ui2f%135
+                0x0000ed30       0x10
+ .text.__aeabi_ui2f
+                0x0000ed30       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ed30                __aeabi_ui2f
+
+.text.__SEGGER_RTL_float32_isnan%136
+                0x0000ed40       0x20
+ .text.__SEGGER_RTL_float32_isnan
+                0x0000ed40       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+ .text.__SEGGER_RTL_float32_isnan
+                0x0000ed50       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.memset%138
+                0x0000ed60       0x10
+ .text.memset   0x0000ed60       0x10 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+                0x0000ed60                memset
+
+.text.__SEGGER_RTL_float32_signbit%139
+                0x0000ed70        0x8
+ .text.__SEGGER_RTL_float32_signbit
+                0x0000ed70        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000ed70                __SEGGER_RTL_float32_signbit
+                0x0000ed70                __signbitf
+
+.text.__SEGGER_RTL_float64_signbit%140
+                0x0000ed78        0x8
+ .text.__SEGGER_RTL_float64_signbit
+                0x0000ed78        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                0x0000ed78                __signbit
+                0x0000ed78                __SEGGER_RTL_float64_signbit
+                0x0000ed78                __signbitl
+
+.text.__SEGGER_RTL_float32_signbit%141
+                0x0000ed80        0x8
+ .text.__SEGGER_RTL_float32_signbit
+                0x0000ed80        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__SEGGER_RTL_float64_signbit%142
+                0x0000ed88        0x8
+ .text.__SEGGER_RTL_float64_signbit
+                0x0000ed88        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text.__aeabi_dsub%143
+                0x0000ed90        0x8
+ .text.__aeabi_dsub
+                0x0000ed90        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ed90                __aeabi_dsub
+
+.text.__aeabi_drsub%144
+                0x0000ed98        0x8
+ .text.__aeabi_drsub
+                0x0000ed98        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                0x0000ed98                __aeabi_drsub
+
+.text.__SEGGER_RTL_float32_signbit%145
+                0x0000eda0        0x8
+ .text.__SEGGER_RTL_float32_signbit
+                0x0000eda0        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.text.__SEGGER_RTL_float64_signbit%146
+                0x0000eda8        0x8
+ .text.__SEGGER_RTL_float64_signbit
+                0x0000eda8        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.text.ilogbl%147
+                0x0000edb0        0x8
+ .text.ilogbl   0x0000edb0        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                0x0000edb0                ilogbl
+
+.text.__SEGGER_RTL_float32_signbit%148
+                0x0000edb8        0x8
+ .text.__SEGGER_RTL_float32_signbit
+                0x0000edb8        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.__SEGGER_RTL_float64_signbit%149
+                0x0000edc0        0x8
+ .text.__SEGGER_RTL_float64_signbit
+                0x0000edc0        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text.ldexpl%150
+                0x0000edc8        0x8
+ .text.ldexpl   0x0000edc8        0x8 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                0x0000edc8                ldexpl
+
+.rodata%151     0x00000284        0x4
+ .rodata        0x00000284        0x4 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                0x00000284                MCU_regionalPolePlacementLMI_SAME54_MCLV2_M
+
+.text.Dummy_Handler%152
+                0x0000e962        0x2
+ .text.Dummy_Handler
+                0x0000e962        0x2 /tmp/cc52gyYM.o
+                0x0000e962                EIC_EXTINT_9_Handler
+                0x0000e962                TCC0_MC5_Handler
+                0x0000e962                USB_SOF_HSOF_Handler
+                0x0000e962                SERCOM0_2_Handler
+                0x0000e962                TCC4_OTHER_Handler
+                0x0000e962                TCC2_MC2_Handler
+                0x0000e962                EVSYS_0_Handler
+                0x0000e962                TRNG_Handler
+                0x0000e962                HardFault_Handler
+                0x0000e962                TC2_Handler
+                0x0000e962                USB_TRCPT0_Handler
+                0x0000e962                DAC_OTHER_Handler
+                0x0000e962                AC_Handler
+                0x0000e962                DAC_EMPTY_0_Handler
+                0x0000e962                DMAC_OTHER_Handler
+                0x0000e962                EIC_EXTINT_5_Handler
+                0x0000e962                SERCOM3_1_Handler
+                0x0000e962                SysTick_Handler
+                0x0000e962                SERCOM4_OTHER_Handler
+                0x0000e962                SERCOM3_2_Handler
+                0x0000e962                EIC_EXTINT_6_Handler
+                0x0000e962                PendSV_Handler
+                0x0000e962                TC7_Handler
+                0x0000e962                TCC4_MC0_Handler
+                0x0000e962                EVSYS_3_Handler
+                0x0000e962                QSPI_Handler
+                0x0000e962                NonMaskableInt_Handler
+                0x0000e962                TCC2_MC0_Handler
+                0x0000e962                PDEC_OTHER_Handler
+                0x0000e962                TCC3_MC0_Handler
+                0x0000e962                PDEC_MC1_Handler
+                0x0000e962                TCC2_MC1_Handler
+                0x0000e962                OSCCTRL_XOSC1_Handler
+                0x0000e962                PDEC_MC0_Handler
+                0x0000e962                EIC_EXTINT_4_Handler
+                0x0000e962                EIC_EXTINT_7_Handler
+                0x0000e962                SERCOM0_OTHER_Handler
+                0x0000e962                EVSYS_OTHER_Handler
+                0x0000e962                SERCOM0_0_Handler
+                0x0000e962                RTC_Handler
+                0x0000e962                UsageFault_Handler
+                0x0000e962                SERCOM4_0_Handler
+                0x0000e962                TCC1_MC0_Handler
+                0x0000e962                SERCOM1_OTHER_Handler
+                0x0000e962                TCC2_OTHER_Handler
+                0x0000e962                EIC_EXTINT_11_Handler
+                0x0000e962                SUPC_BODDET_Handler
+                0x0000e962                Reserved43_Handler
+                0x0000e962                EIC_EXTINT_14_Handler
+                0x0000e962                OSC32KCTRL_Handler
+                0x0000e962                SERCOM6_2_Handler
+                0x0000e962                EVSYS_1_Handler
+                0x0000e962                TC6_Handler
+                0x0000e962                TCC4_MC1_Handler
+                0x0000e962                DMAC_0_Handler
+                0x0000e962                SUPC_OTHER_Handler
+                0x0000e962                WDT_Handler
+                0x0000e962                CAN0_Handler
+                0x0000e962                EIC_EXTINT_15_Handler
+                0x0000e962                SERCOM6_0_Handler
+                0x0000e962                EIC_EXTINT_1_Handler
+                0x0000e962                TCC3_MC1_Handler
+                0x0000e962                SERCOM5_0_Handler
+                0x0000e962                TC4_Handler
+                0x0000e962                TC1_Handler
+                0x0000e962                TCC1_MC1_Handler
+                0x0000e962                EIC_EXTINT_0_Handler
+                0x0000e962                TCC1_OTHER_Handler
+                0x0000e962                PAC_Handler
+                0x0000e962                SERCOM4_1_Handler
+                0x0000e962                TC3_Handler
+                0x0000e962                Dummy_Handler
+                0x0000e962                DAC_RESRDY_0_Handler
+                0x0000e962                SERCOM5_1_Handler
+                0x0000e962                DMAC_2_Handler
+                0x0000e962                TCC0_MC4_Handler
+                0x0000e962                USB_TRCPT1_Handler
+                0x0000e962                SERCOM0_1_Handler
+                0x0000e962                TCC0_MC3_Handler
+                0x0000e962                EIC_EXTINT_12_Handler
+                0x0000e962                OSCCTRL_DPLL0_Handler
+                0x0000e962                SERCOM6_OTHER_Handler
+                0x0000e962                SERCOM7_1_Handler
+                0x0000e962                SERCOM5_OTHER_Handler
+                0x0000e962                PM_Handler
+                0x0000e962                OSCCTRL_DFLL_Handler
+                0x0000e962                SERCOM7_0_Handler
+                0x0000e962                DAC_RESRDY_1_Handler
+                0x0000e962                DMAC_1_Handler
+                0x0000e962                USB_OTHER_Handler
+                0x0000e962                GMAC_Handler
+                0x0000e962                SDHC1_Handler
+                0x0000e962                CAN1_Handler
+                0x0000e962                SERCOM7_2_Handler
+                0x0000e962                Reserved42_Handler
+                0x0000e962                TCC0_OTHER_Handler
+                0x0000e962                EIC_EXTINT_10_Handler
+                0x0000e962                TCC1_MC3_Handler
+                0x0000e962                OSCCTRL_XOSC0_Handler
+                0x0000e962                SERCOM6_1_Handler
+                0x0000e962                Reserved44_Handler
+                0x0000e962                TCC0_MC0_Handler
+                0x0000e962                EIC_EXTINT_2_Handler
+                0x0000e962                SDHC0_Handler
+                0x0000e962                SERCOM1_1_Handler
+                0x0000e962                I2S_Handler
+                0x0000e962                PCC_Handler
+                0x0000e962                TCC3_OTHER_Handler
+                0x0000e962                EIC_EXTINT_13_Handler
+                0x0000e962                SERCOM1_0_Handler
+                0x0000e962                PUKCC_Handler
+                0x0000e962                SERCOM1_2_Handler
+                0x0000e962                SERCOM3_0_Handler
+                0x0000e962                SERCOM4_2_Handler
+                0x0000e962                TCC1_MC2_Handler
+                0x0000e962                ADC1_RESRDY_Handler
+                0x0000e962                NVMCTRL_1_Handler
+                0x0000e962                SERCOM5_2_Handler
+                0x0000e962                DAC_EMPTY_1_Handler
+                0x0000e962                ADC1_OTHER_Handler
+                0x0000e962                EIC_EXTINT_3_Handler
+                0x0000e962                OSCCTRL_DPLL1_Handler
+                0x0000e962                SERCOM3_OTHER_Handler
+                0x0000e962                EIC_EXTINT_8_Handler
+                0x0000e962                NVMCTRL_0_Handler
+                0x0000e962                ADC0_OTHER_Handler
+                0x0000e962                SERCOM7_OTHER_Handler
+                0x0000e962                MCLK_Handler
+                0x0000e962                EVSYS_2_Handler
+                0x0000e962                SERCOM2_OTHER_Handler
+                0x0000e962                BusFault_Handler
+                0x0000e962                FREQM_Handler
+                0x0000e962                MemoryManagement_Handler
+                0x0000e962                TCC0_MC1_Handler
+                0x0000e962                DMAC_3_Handler
+                0x0000e962                DebugMonitor_Handler
+                0x0000e962                RAMECC_Handler
+                0x0000e962                TC5_Handler
+                0x0000e962                ICM_Handler
+                0x0000e962                AES_Handler
+                0x0000e962                TCC0_MC2_Handler
+
+.text.__dummy%153
+                0x0000eb42        0x2
+ .text.__dummy  0x0000eb42        0x2 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+                0x0000eb42                __init_host
+                0x0000eb42                __init_stdio
+
+.text%z45       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtn.o
+
+.text%z46       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtend.o
+
+.text%z47       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+
+.text%z48       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+
+.text%z49       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+
+.text%z50       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+
+.text%z51       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+
+.text%z52       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+
+.text%z53       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+
+.text%z54       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+
+.text%z55       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+
+.text%z56       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+
+.text%z57       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+
+.text%z58       0x00000000        0x0
+ .text          0x00000000        0x0 /tmp/cc52gyYM.o
+
+.text%z59       0x00000000        0x0
+ .text          0x00000000        0x0 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+
+.text%z60       0x00000000        0x0
+ .text          0x00000000        0x0 /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+
+.text%z61       0x00000000        0x0
+ .text          0x00000000        0x0 MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+
+.text%z62       0x00000000        0x0
+ .text          0x00000000        0x0 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+
+Cross Reference Table
+
+Symbol                                            File
+AC_Handler                                        /tmp/cc52gyYM.o
+ADC0_OTHER_Handler                                /tmp/cc52gyYM.o
+ADC0_RESRDY_Handler                               MCHP_ADC0_RESRDY_Interrupt.o
+ADC1_OTHER_Handler                                /tmp/cc52gyYM.o
+ADC1_RESRDY_Handler                               /tmp/cc52gyYM.o
+AES_Handler                                       /tmp/cc52gyYM.o
+BusFault_Handler                                  /tmp/cc52gyYM.o
+BusyFlagRecursion                                 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+CAN0_Handler                                      /tmp/cc52gyYM.o
+CAN1_Handler                                      /tmp/cc52gyYM.o
+DAC_EMPTY_0_Handler                               /tmp/cc52gyYM.o
+DAC_EMPTY_1_Handler                               /tmp/cc52gyYM.o
+DAC_OTHER_Handler                                 /tmp/cc52gyYM.o
+DAC_RESRDY_0_Handler                              /tmp/cc52gyYM.o
+DAC_RESRDY_1_Handler                              /tmp/cc52gyYM.o
+DMAC_0_Handler                                    /tmp/cc52gyYM.o
+DMAC_1_Handler                                    /tmp/cc52gyYM.o
+DMAC_2_Handler                                    /tmp/cc52gyYM.o
+DMAC_3_Handler                                    /tmp/cc52gyYM.o
+DMAC_OTHER_Handler                                /tmp/cc52gyYM.o
+DebugMonitor_Handler                              /tmp/cc52gyYM.o
+Dummy_Handler                                     /tmp/cc52gyYM.o
+EIC_EXTINT_0_Handler                              /tmp/cc52gyYM.o
+EIC_EXTINT_10_Handler                             /tmp/cc52gyYM.o
+EIC_EXTINT_11_Handler                             /tmp/cc52gyYM.o
+EIC_EXTINT_12_Handler                             /tmp/cc52gyYM.o
+EIC_EXTINT_13_Handler                             /tmp/cc52gyYM.o
+EIC_EXTINT_14_Handler                             /tmp/cc52gyYM.o
+EIC_EXTINT_15_Handler                             /tmp/cc52gyYM.o
+EIC_EXTINT_1_Handler                              /tmp/cc52gyYM.o
+EIC_EXTINT_2_Handler                              /tmp/cc52gyYM.o
+EIC_EXTINT_3_Handler                              /tmp/cc52gyYM.o
+EIC_EXTINT_4_Handler                              /tmp/cc52gyYM.o
+EIC_EXTINT_5_Handler                              /tmp/cc52gyYM.o
+EIC_EXTINT_6_Handler                              /tmp/cc52gyYM.o
+EIC_EXTINT_7_Handler                              /tmp/cc52gyYM.o
+EIC_EXTINT_8_Handler                              /tmp/cc52gyYM.o
+EIC_EXTINT_9_Handler                              /tmp/cc52gyYM.o
+EVSYS_0_Handler                                   /tmp/cc52gyYM.o
+EVSYS_1_Handler                                   /tmp/cc52gyYM.o
+EVSYS_2_Handler                                   /tmp/cc52gyYM.o
+EVSYS_3_Handler                                   /tmp/cc52gyYM.o
+EVSYS_OTHER_Handler                               /tmp/cc52gyYM.o
+FREQM_Handler                                     /tmp/cc52gyYM.o
+GMAC_Handler                                      /tmp/cc52gyYM.o
+HardFault_Handler                                 /tmp/cc52gyYM.o
+I2S_Handler                                       /tmp/cc52gyYM.o
+ICM_Handler                                       /tmp/cc52gyYM.o
+MCHP_ADC0                                         MCHP_ADC0_RESRDY_Interrupt.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+MCHP_ADC1                                         MCHP_ADC0_RESRDY_Interrupt.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+MCHP_IdleTask                                     MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+MCHP_Scheduler                                    MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+MCHP_USART2_Rx                                    MCHP_USART2_Rx_Interrupt.o
+MCHP_USART2_Tx                                    MCHP_USART2_Tx_Interrupt.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+MCLK_Handler                                      /tmp/cc52gyYM.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_ConstB  MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_ConstP  MCU_regionalPolePlacementLMI_SAME54_MCLV2_data.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_DW      MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_M       MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_PrevZCX MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_initialize MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_step0   MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_step1   MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_step2   MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_step3   MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_step4   MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+MCU_regionalPolePlacementLMI_SAME54_MCLV2_step5   MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+MemoryManagement_Handler                          /tmp/cc52gyYM.o
+NVMCTRL_0_Handler                                 /tmp/cc52gyYM.o
+NVMCTRL_1_Handler                                 /tmp/cc52gyYM.o
+NonMaskableInt_Handler                            /tmp/cc52gyYM.o
+OSC32KCTRL_Handler                                /tmp/cc52gyYM.o
+OSCCTRL_DFLL_Handler                              /tmp/cc52gyYM.o
+OSCCTRL_DPLL0_Handler                             /tmp/cc52gyYM.o
+OSCCTRL_DPLL1_Handler                             /tmp/cc52gyYM.o
+OSCCTRL_XOSC0_Handler                             /tmp/cc52gyYM.o
+OSCCTRL_XOSC1_Handler                             /tmp/cc52gyYM.o
+PAC_Handler                                       /tmp/cc52gyYM.o
+PCC_Handler                                       /tmp/cc52gyYM.o
+PDEC_MC0_Handler                                  /tmp/cc52gyYM.o
+PDEC_MC1_Handler                                  /tmp/cc52gyYM.o
+PDEC_OTHER_Handler                                /tmp/cc52gyYM.o
+PM_Handler                                        /tmp/cc52gyYM.o
+PUKCC_Handler                                     /tmp/cc52gyYM.o
+PendSV_Handler                                    /tmp/cc52gyYM.o
+QSPI_Handler                                      /tmp/cc52gyYM.o
+RAMECC_Handler                                    /tmp/cc52gyYM.o
+RTC_Handler                                       /tmp/cc52gyYM.o
+Reserved42_Handler                                /tmp/cc52gyYM.o
+Reserved43_Handler                                /tmp/cc52gyYM.o
+Reserved44_Handler                                /tmp/cc52gyYM.o
+Reset_Handler                                     /tmp/cc52gyYM.o
+SDHC0_Handler                                     /tmp/cc52gyYM.o
+SDHC1_Handler                                     /tmp/cc52gyYM.o
+SERCOM0_0_Handler                                 /tmp/cc52gyYM.o
+SERCOM0_1_Handler                                 /tmp/cc52gyYM.o
+SERCOM0_2_Handler                                 /tmp/cc52gyYM.o
+SERCOM0_OTHER_Handler                             /tmp/cc52gyYM.o
+SERCOM1_0_Handler                                 /tmp/cc52gyYM.o
+SERCOM1_1_Handler                                 /tmp/cc52gyYM.o
+SERCOM1_2_Handler                                 /tmp/cc52gyYM.o
+SERCOM1_OTHER_Handler                             /tmp/cc52gyYM.o
+SERCOM2_0_Handler                                 MCHP_USART2_Tx_Interrupt.o
+SERCOM2_1_Handler                                 MCHP_USART2_Tx_Interrupt.o
+SERCOM2_2_Handler                                 MCHP_USART2_Rx_Interrupt.o
+SERCOM2_OTHER_Handler                             /tmp/cc52gyYM.o
+SERCOM3_0_Handler                                 /tmp/cc52gyYM.o
+SERCOM3_1_Handler                                 /tmp/cc52gyYM.o
+SERCOM3_2_Handler                                 /tmp/cc52gyYM.o
+SERCOM3_OTHER_Handler                             /tmp/cc52gyYM.o
+SERCOM4_0_Handler                                 /tmp/cc52gyYM.o
+SERCOM4_1_Handler                                 /tmp/cc52gyYM.o
+SERCOM4_2_Handler                                 /tmp/cc52gyYM.o
+SERCOM4_OTHER_Handler                             /tmp/cc52gyYM.o
+SERCOM5_0_Handler                                 /tmp/cc52gyYM.o
+SERCOM5_1_Handler                                 /tmp/cc52gyYM.o
+SERCOM5_2_Handler                                 /tmp/cc52gyYM.o
+SERCOM5_OTHER_Handler                             /tmp/cc52gyYM.o
+SERCOM6_0_Handler                                 /tmp/cc52gyYM.o
+SERCOM6_1_Handler                                 /tmp/cc52gyYM.o
+SERCOM6_2_Handler                                 /tmp/cc52gyYM.o
+SERCOM6_OTHER_Handler                             /tmp/cc52gyYM.o
+SERCOM7_0_Handler                                 /tmp/cc52gyYM.o
+SERCOM7_1_Handler                                 /tmp/cc52gyYM.o
+SERCOM7_2_Handler                                 /tmp/cc52gyYM.o
+SERCOM7_OTHER_Handler                             /tmp/cc52gyYM.o
+SUPC_BODDET_Handler                               /tmp/cc52gyYM.o
+SUPC_OTHER_Handler                                /tmp/cc52gyYM.o
+SVCall_Handler                                    MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+SysTick_Handler                                   /tmp/cc52gyYM.o
+TC0_Handler                                       MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+TC1_Handler                                       /tmp/cc52gyYM.o
+TC2_Handler                                       /tmp/cc52gyYM.o
+TC3_Handler                                       /tmp/cc52gyYM.o
+TC4_Handler                                       /tmp/cc52gyYM.o
+TC5_Handler                                       /tmp/cc52gyYM.o
+TC6_Handler                                       /tmp/cc52gyYM.o
+TC7_Handler                                       /tmp/cc52gyYM.o
+TCC0_MC0_Handler                                  /tmp/cc52gyYM.o
+TCC0_MC1_Handler                                  /tmp/cc52gyYM.o
+TCC0_MC2_Handler                                  /tmp/cc52gyYM.o
+TCC0_MC3_Handler                                  /tmp/cc52gyYM.o
+TCC0_MC4_Handler                                  /tmp/cc52gyYM.o
+TCC0_MC5_Handler                                  /tmp/cc52gyYM.o
+TCC0_OTHER_Handler                                /tmp/cc52gyYM.o
+TCC1_MC0_Handler                                  /tmp/cc52gyYM.o
+TCC1_MC1_Handler                                  /tmp/cc52gyYM.o
+TCC1_MC2_Handler                                  /tmp/cc52gyYM.o
+TCC1_MC3_Handler                                  /tmp/cc52gyYM.o
+TCC1_OTHER_Handler                                /tmp/cc52gyYM.o
+TCC2_MC0_Handler                                  /tmp/cc52gyYM.o
+TCC2_MC1_Handler                                  /tmp/cc52gyYM.o
+TCC2_MC2_Handler                                  /tmp/cc52gyYM.o
+TCC2_OTHER_Handler                                /tmp/cc52gyYM.o
+TCC3_MC0_Handler                                  /tmp/cc52gyYM.o
+TCC3_MC1_Handler                                  /tmp/cc52gyYM.o
+TCC3_OTHER_Handler                                /tmp/cc52gyYM.o
+TCC4_MC0_Handler                                  /tmp/cc52gyYM.o
+TCC4_MC1_Handler                                  /tmp/cc52gyYM.o
+TCC4_OTHER_Handler                                /tmp/cc52gyYM.o
+TRNG_Handler                                      /tmp/cc52gyYM.o
+USB_OTHER_Handler                                 /tmp/cc52gyYM.o
+USB_SOF_HSOF_Handler                              /tmp/cc52gyYM.o
+USB_TRCPT0_Handler                                /tmp/cc52gyYM.o
+USB_TRCPT1_Handler                                /tmp/cc52gyYM.o
+UsageFault_Handler                                /tmp/cc52gyYM.o
+WDT_Handler                                       /tmp/cc52gyYM.o
+_SPLIM                                            ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+__MIN_HEAP_SIZE                                   ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+__MIN_STACK_SIZE                                  ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+__SEGGER_RTL_float32_classify                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float32_isfinite                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float32_isinf                        /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float32_isnan                        /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float32_isnormal                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float32_signbit                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float64_classify                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float64_cmplx                        /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float64_isfinite                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float64_isinf                        /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float64_isnan                        /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float64_isnormal                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__SEGGER_RTL_float64_signbit                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+___environ                                        /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+__aeabi_cdcmpeq                                   /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_cdcmple                                   /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_cdrcmple                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_cfcmpeq                                   /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_cfcmple                                   /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_cfrcmple                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_d2f                                       /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+__aeabi_d2iz                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_d2lz                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_d2uiz                                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+__aeabi_d2ulz                                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_dadd                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+__aeabi_dcmpeq                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                                                  rt_nonfinite.o
+__aeabi_dcmpge                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_dcmpgt                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+__aeabi_dcmple                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_dcmplt                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+__aeabi_dcmpun                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_ddiv                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__aeabi_dmul                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+__aeabi_drsub                                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_dsub                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__aeabi_f2d                                       /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+__aeabi_f2iz                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_f2lz                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_f2uiz                                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_f2ulz                                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fadd                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fcmpeq                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fcmpge                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fcmpgt                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fcmple                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fcmplt                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fcmpun                                    /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fdiv                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fmul                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_frsub                                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_fsub                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_i2d                                       /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_i2f                                       /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_l2d                                       /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_l2f                                       /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_ui2d                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_ui2f                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_ul2d                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__aeabi_ul2f                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(floatasmops_arm.o)
+__config_00804000                                 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+__config_00804004                                 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+__config_00804008                                 MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+__deregister_frame_info                           /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+__divdc3                                          /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__dso_handle                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+__environ                                         /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__fpclassify                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__fpclassifyf                                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__fpclassifyl                                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__hwcap                                           /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__init_array_end                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__init_array_start                                /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__init_host                                       /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__init_stdio                                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__libc                                            /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__libc_init_array                                 /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+                                                  /tmp/cc52gyYM.o
+__mulsc3                                          /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__pic32c_data_initialization                      /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+                                                  /tmp/cc52gyYM.o
+__progname                                        /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__progname_full                                   /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__register_frame_info                             /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crtbegin.o
+__signbit                                         /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__signbitf                                        /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__signbitl                                        /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+__svectors                                        ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+                                                  /tmp/cc52gyYM.o
+__svectors_nvm                                    ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+__sysinfo                                         /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__libc_start_main.o)
+__xc32_on_bootstrap                               /tmp/cc52gyYM.o
+__xc32_on_reset                                   /tmp/cc52gyYM.o
+_dinit_addr                                       ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+_dinit_size                                       ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+_ebss                                             /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+_eheap                                            ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+_environ                                          /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+_fini                                             /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+_heap                                             ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+_init                                             /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/thumb/v7e-m+fp/hard/crti.o
+_min_heap_size                                    ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+_min_stack_size                                   ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+_on_bootstrap                                     /tmp/cc52gyYM.o
+_on_reset                                         /tmp/cc52gyYM.o
+_sbss                                             /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libpic32c.a(data_init.o)
+_splim                                            ../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf
+_stack                                            stack
+                                                  /tmp/cc52gyYM.o
+arm_add_f32                                       /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_add_f32.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+arm_sub_f32                                       /home/rdelpoux/Documents/MATLAB/SupportPackages/R2021a/3P.instrset/cmsis.instrset/CMSIS/DSP/Lib/GCC/libarm_cortexM4lf_math.a(arm_sub_f32.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+div_nde_s32_floor                                 MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+environ                                           /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(__environ.o)
+exception_table                                   /tmp/cc52gyYM.o
+fmaxf                                             /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+fminf                                             /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ilogb                                             /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+ilogbl                                            /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+intrp1d_s16s32s32u32u32n31l_f                     MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+ldexp                                             /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_ILOGB.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMAXF.o)
+                                                  /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_FMINF.o)
+ldexpl                                            /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libm-emfloat.a(lib_a-_LDEXP.o)
+main                                              MCU_regionalPolePlacementLMI_SAME54_MCLV2_main.o
+                                                  /tmp/cc52gyYM.o
+memcpy                                            /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memcpy.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+memset                                            /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(memset.o)
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+mul_ssu32_loSR                                    MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+mul_wide_su32                                     MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+plook_u32u16u32n31_even2c_gf                      MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+program_invocation_name                           /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+program_invocation_short_name                     /opt/microchip/xc32/v4.10/bin/bin/../../lib/gcc/pic32c/8.3.1/../../../../pic32c/lib/thumb/v7e-m+fp/hard/libc-musl.a(libc.o)
+rtGetInf                                          rtGetInf.o
+                                                  rt_nonfinite.o
+rtGetInfF                                         rtGetInf.o
+                                                  rt_nonfinite.o
+rtGetMinusInf                                     rtGetInf.o
+                                                  rt_nonfinite.o
+rtGetMinusInfF                                    rtGetInf.o
+                                                  rt_nonfinite.o
+rtGetNaN                                          rtGetNaN.o
+                                                  rt_nonfinite.o
+rtGetNaNF                                         rtGetNaN.o
+                                                  rt_nonfinite.o
+rtInf                                             rt_nonfinite.o
+rtInfF                                            rt_nonfinite.o
+rtIsInf                                           rt_nonfinite.o
+rtIsInfF                                          rt_nonfinite.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+rtIsNaN                                           rt_nonfinite.o
+rtIsNaNF                                          rt_nonfinite.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+rtMinusInf                                        rt_nonfinite.o
+rtMinusInfF                                       rt_nonfinite.o
+rtNaN                                             rt_nonfinite.o
+rtNaNF                                            rt_nonfinite.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+rt_InitInfAndNaN                                  rt_nonfinite.o
+                                                  MCU_regionalPolePlacementLMI_SAME54_MCLV2.o
+rt_hypotf_snf                                     MCU_regionalPolePlacementLMI_SAME54_MCLV2.o

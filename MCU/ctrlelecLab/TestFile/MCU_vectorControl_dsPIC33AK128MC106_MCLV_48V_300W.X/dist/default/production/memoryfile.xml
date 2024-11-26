@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project>
+  <executable name="MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W.elf">
+    <memory name="data">
+      <units>bytes</units>
+      <length>16384</length>
+      <used>1124</used>
+      <free>15260</free>
+    </memory>
+    <memory name="program">
+      <units>bytes</units>
+      <length>126976</length>
+      <used>13628</used>
+      <free>113348</free>
+    </memory>
+  </executable>
+</project>

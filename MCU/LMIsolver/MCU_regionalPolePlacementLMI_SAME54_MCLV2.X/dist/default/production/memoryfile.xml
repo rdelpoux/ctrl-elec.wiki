@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project>
+  <executable name="../MCU_regionalPolePlacementLMI_SAME54_MCLV2.elf">
+    <memory name="program">
+      <units>bytes</units>
+      <length>1048576</length>
+      <used>60876</used>
+      <free>987700</free>
+    </memory>
+    <memory name="data">
+      <units>bytes</units>
+      <length>262144</length>
+      <used>833</used>
+      <free>261311</free>
+    </memory>
+  </executable>
+</project>

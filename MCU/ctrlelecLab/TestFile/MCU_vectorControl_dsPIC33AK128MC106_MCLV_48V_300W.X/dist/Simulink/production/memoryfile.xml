@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<project>
+  <executable name="dist/Simulink/production/MCU_vectorControl_dsPIC33AK128MC106_MCLV_48V_300W.X.production.elf">
+    <memory name="data">
+      <units>bytes</units>
+      <length>16384</length>
+      <used>984</used>
+      <free>15400</free>
+    </memory>
+    <memory name="program">
+      <units>bytes</units>
+      <length>126976</length>
+      <used>18452</used>
+      <free>108524</free>
+    </memory>
+  </executable>
+</project>
