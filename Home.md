@@ -1,6 +1,6 @@
 ![](./img/logo.png)
 
-# Welcome to the ctrl+elec wiki!
+# Welcome to the ctrl+elec wiki!
 
 The ctrl + elec project aims at developing embedded advanced control strategies for Synchronous motors from surface mounted motors to reluctance motors. For more informations on the project, visit [www.ctrl-elec.fr](https://www.ctrl-elec.fr/)
 
@@ -21,7 +21,7 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
 
 ### Getting started
 
-- [Supported Boards](./MCU/supportedBoard/SupportedBoards.md)
+- [Supported Boards](./MCU/supportedBoard/SupportedBoards)
 
 ### Basic vector control
 
