@@ -1,4 +1,4 @@
-[<img src="./../../img/logo.png"/>](https://www.ctrl-elec.fr/)
+[<img src="./img/logo.png"/>](https://www.ctrl-elec.fr/)
 
 # ctrl+elec Lab
 
@@ -30,13 +30,13 @@ Here, the goal is to guide users step by step towards the experimental implement
 
 - [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a)
 
-  ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec/img/supportedBoards/220920-mc16-photo-ev18h47a-angle-transparent.png)
+  ![](./img/supportedBoards/220920-mc16-photo-ev18h47a-angle-transparent.png)
 
   - The connections and use of the board for the various examples is given here: [MCLV_48V_300W_demoBoard.md](./../supportedBoard/MCLV_48V_300W_demoBoard.md)
   
 - [Teknic-2310P motor](https://www.digikey.fr/fr/products/detail/texas-instruments/LVSERVOMTR/5005342)
 
-<img src="/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/supportedBoards/hudson_03.jpg" />
+<img src="./img/supportedBoards/hudson_03.jpg" />
 
 ## Content
 
