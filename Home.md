@@ -21,12 +21,12 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
 
 ### Getting started
 
-- [Supported Boards](./MCU/supportedBoard/SupportedBoards)
+- [Supported Boards](./MCU/supportedBoard/SupportedBoards.md)
 
 ### Basic vector control
 
 - [Vector control tutorial](./MCU/vectorControl/README.md)
-- [ctrl+elec lab](lab.md)
+- [ctrl+elec lab](./MCU/ctrlelecLab/ctrlelecLab.md)
 
 ### Advanced control
 

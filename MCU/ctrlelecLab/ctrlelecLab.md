@@ -1,15 +1,8 @@
-# [<img src="./../../img/logo.png"/>](https://www.ctrl-elec.fr/)
+[<img src="./../../img/logo.png"/>](https://www.ctrl-elec.fr/)
 
 # ctrl+elec Lab
 
-
-
 [TOC]
-
-## Authors
-
-- Romain DELPOUX (Romain.Delpoux at insa-lyon.fr), Assistant Professor, INSA de Lyon, Laboratoire Ampère UMR CNRS 5005.
-- Lubin KERHUEL (Lubin.Kerhuel at microchip.com), PhD, Microchip Technology Inc.
 
 ## Objectives
 
@@ -29,7 +22,7 @@ This work is realized in collaboration between [ctrl+elec](http://www.ctrl-elec.
 
 
 
-Here, the goal is to guide users step by step towards the experimental implementation of a vector control law in rapid prototyping on Microchip [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a) using [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A) DSC.
+Here, the goal is to guide users step by step towards the experimental implementation of a vector control law in rapid prototyping on Microchip [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a) using [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A) DSC and the [Teknic-2310P motor](https://www.digikey.fr/fr/products/detail/texas-instruments/LVSERVOMTR/5005342).
 
 - [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A)
 
@@ -40,8 +33,28 @@ Here, the goal is to guide users step by step towards the experimental implement
   ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec/img/supportedBoards/220920-mc16-photo-ev18h47a-angle-transparent.png)
 
   - The connections and use of the board for the various examples is given here: [MCLV_48V_300W_demoBoard.md](./../supportedBoard/MCLV_48V_300W_demoBoard.md)
+  
+- [Teknic-2310P motor](https://www.digikey.fr/fr/products/detail/texas-instruments/LVSERVOMTR/5005342)
+
+<img src="/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/supportedBoards/hudson_03.jpg" />
 
 ## Content
 
+Here are described the steps in order to apply the filed oriented control solution proposed on the website [ctrl-elec.fr](https://ctrl-elec.fr/motor_control_university.html).
 
+## [Getting Started](./GettingStarted.md)
+
+It describes the the hardware and software requirement for this control strategy. The motor and its parameters are presented.
+
+## [Block configuration for Motor Control](/BlockconfigurationforMotorControl.md) 
+
+The Simulink model configuration is detailed in this page. The different inputs/outputs blocs used for motor control are described.
+
+## [Simulation Simulink models](/Simulation.md)
+
+For a successful experimental speed motor control, the control strategy was initially apllied in simulation. A simulation of the entire system is proposed in the section.
+
+## [Embedded Simulink models](/EmbeddedModels.md)
+
+Finally, the experimental files for this example can be found here! 
 
