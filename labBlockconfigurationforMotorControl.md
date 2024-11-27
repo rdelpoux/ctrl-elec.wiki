@@ -42,6 +42,12 @@ and configure the Microchip master. It allows the choice of the micro-controller
 - Quadrature Encoder (QEI)
 - Analog Digital Converters (ADC)
 
+### Inverter
+
+A schematics of the inverter from the [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a) datasheet is given below : 
+
+![](./img/ctrlelecLab/TowardMotorControl/Inverter.png)
+
 ### Pulse Width Modulation (PWM)
 
 The PWM bloc needs to be configured carrefully : 
@@ -50,25 +56,17 @@ The PWM bloc needs to be configured carrefully :
 - To synchronize the ADC measurement with the PWM. The PWM is generated **center aligned**. Indeed it allow the take ADC sample at the beginning of the period and measure an average current avoiding spikes caused by the switching. The ADC synchronization is represented on the figure below
 - The avoid short-circuits a **dead time** needs to be added between the switching of the High and Low switch. The dead time is chosen equal to **Td = 0.5e-6s** with respect to the switch datasheet.
 
-<img src="./img/ctrlelecLab/TowardMotorControl/CurrentSynchro.png" width="800">
+<img src="img/ctrlelecLab/TowardMotorControl/CurrentSynchro.png" width="800">
 
 The bloc configuration is the following :
 
-<img src="./img/ctrlelecLab/TowardMotorControl/PWM_Main.PNG" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Initial_Values.PNG" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Inputs.PNG" width="400">
-
-### Encoder 
-
-The quadrature encoder encoder peripheral blocks for the SAM E5x is PDEC. It allows to provide position which can be reseted  with using encoder index. 
-
-For the index to work, in the options tab, The Enable Auto-correction must be unchecked.
-
-The block configuration is the following : 
-
-<img src="./img/ctrlelecLab/TowardMotorControl/PDECmain.PNG" width="400"><img src="../img/TowardMotorControl/PDECoptions.PNG" width="400">
+<img src="./img/ctrlelecLab/TowardMotorControl/PWM_Main.PNG" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_channel.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Triggers.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Block.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Protect.png" width="400">
 
 ### ADC
 
 **Currents measurements:**
+
+test $A = 1$ 
 
 All Shunt resistances are **0.025 Ohms**.
 
@@ -92,7 +90,18 @@ The maximum measurable current is +-4.4 A which provides values within [0 4096] 
 
 And must be configured as follow : 
 
-<img src="./img/ctrlelecLab/TowardMotorControl/ADCMain.PNG" width="250"><img src="./img/ctrlelecLab/TowardMotorControl/ADCSeq0.PNG" width="250">
+<img src="./img/ctrlelecLab/TowardMotorControl/ADC1main.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/ADC1Seq0.png" width="400">
 
 
 
+<img src="./img/ctrlelecLab/TowardMotorControl/ADC2main.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/ADC2Seq0.png" width="400">
+
+
+
+### Encoder 
+
+The quadrature encoder peripheral block provide position which can be reseted  with using encoder index. The block configuration is the following: 
+
+<img src="./img/ctrlelecLab/TowardMotorControl/QEI_main.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/QEI_Pos.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/QEI_Speed.png" width="400">
+
+### 
