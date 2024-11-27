@@ -4,11 +4,11 @@
 
 The Mplab Solution do not support continuous time. Indeed micro-controllers are themselves discrete. 
 
-- The first step is to define the Simulink motel settings as follow : 
+- The first step is to define the Simulink model settings as follow : 
 
 <img src="./img/ctrlelecLab/TowardMotorControl/ConfigParam.png">
 
-The Mplab Solution for Simulink adds to the Simulink Library Browser a library including all the available blocks for the micro-controller. 
+The Mplab Solution for Simulink adds to the Simulink Library Browser a library including all the available blocks for the microcontroller. 
 
 <img src="./img/ctrlelecLab/TowardMotorControl/LibraryBrowser.PNG">
 
@@ -20,28 +20,26 @@ Add the following blocks :
 
 
 
-And configure the Microchip master. It allows the choice of the micro-controller,  and the oscillator. For this project, the block must be configured as follow : 
+and configure the Microchip master. It allows the choice of the micro-controller and the oscillator. For this project, the block must be configured as follow: 
 
 <img src="./img/ctrlelecLab/TowardMotorControl/MicrochipMasterGeneral.PNG" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/MicrochipMasterOscillator.PNG" width="400">
 
-- Compiler Options 
+- Compiler Options **check that de DFP v1.1.76** is selected.
 
 <img src="./img/ctrlelecLab/TowardMotorControl/Compiler.PNG" width="400">
 
-- Debug LED
-
-The first step to verify the configuration is to blink a LED for example with a frequency of 5Hz.
+- Debug LED : to verify the configuration let's blink 3 LED at different sampling frequencies
 
 <img src="./img/ctrlelecLab/TowardMotorControl/DBG_LED.PNG">
 
 ## Motor interface
 
- For motor vector control, three blocks need to be inserted and configured :
+ For motor vector control, three main blocks need to be inserted and configured :
 
 <img src="./img/ctrlelecLab/TowardMotorControl/Motor_Config.PNG">
 
 - Pulse Width Modilation (PWM)
-- Quadrature Encoder (PDEC)
+- Quadrature Encoder (QEI)
 - Analog Digital Converters (ADC)
 
 ### Pulse Width Modulation (PWM)
@@ -52,11 +50,11 @@ The PWM bloc needs to be configured carrefully :
 - To synchronize the ADC measurement with the PWM. The PWM is generated **center aligned**. Indeed it allow the take ADC sample at the beginning of the period and measure an average current avoiding spikes caused by the switching. The ADC synchronization is represented on the figure below
 - The avoid short-circuits a **dead time** needs to be added between the switching of the High and Low switch. The dead time is chosen equal to **Td = 0.5e-6s** with respect to the switch datasheet.
 
-<img src="../img/TowardMotorControl/CurrentSynchro.png" width="800">
+<img src="./img/ctrlelecLab/TowardMotorControl/CurrentSynchro.png" width="800">
 
 The bloc configuration is the following :
 
-<img src="../img/TowardMotorControl/PWM_Main.PNG" width="300"><img src="../img/TowardMotorControl/PWM_Initial_Values.PNG" width="300"><img src="../img/TowardMotorControl/PWM_Inputs.PNG" width="300">
+<img src="./img/ctrlelecLab/TowardMotorControl/PWM_Main.PNG" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Initial_Values.PNG" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Inputs.PNG" width="400">
 
 ### Encoder 
 
@@ -66,7 +64,7 @@ For the index to work, in the options tab, The Enable Auto-correction must be un
 
 The block configuration is the following : 
 
-<img src="../img/TowardMotorControl/PDECmain.PNG" width="300"><img src="../img/TowardMotorControl/PDECoptions.PNG" width="300">
+<img src="./img/ctrlelecLab/TowardMotorControl/PDECmain.PNG" width="400"><img src="../img/TowardMotorControl/PDECoptions.PNG" width="400">
 
 ### ADC
 
@@ -74,7 +72,7 @@ The block configuration is the following :
 
 All Shunt resistances are **0.025 Ohms**.
 
-<img src="../img/TowardMotorControl/Shunt.PNG" height="250"><img src="../img/TowardMotorControl/GainADC.PNG" height="150">
+<img src="./img/ctrlelecLab/TowardMotorControl/Shunt.PNG" height="250"><img src="./img/ctrlelecLab/TowardMotorControl/GainADC.PNG" height="150">
 
 
 
@@ -82,7 +80,7 @@ Two shunts measures Ia and Ib on PWM1 and PWM2 (low side). The third shunt measu
 
 Op-Amps (Internal or External) with a **gain of 15** boost low voltage measured to higher voltage converted by the dsPIC ADC for signals Ia, Ib and Ibus. 
 
-<img src="../img/TowardMotorControl/DifferentialGain.PNG" width="300">
+<img src="./img/ctrlelecLab/TowardMotorControl/DifferentialGain.PNG" width="300">
 
 Vadc=0.025∗15∗Ishunt
 
@@ -94,14 +92,7 @@ The maximum measurable current is +-4.4 A which provides values within [0 4096] 
 
 And must be configured as follow : 
 
-<img src="../img/TowardMotorControl/ADCMain.PNG" width="250"><img src="../img/TowardMotorControl/ADCSeq0.PNG" width="250">
+<img src="./img/ctrlelecLab/TowardMotorControl/ADCMain.PNG" width="250"><img src="./img/ctrlelecLab/TowardMotorControl/ADCSeq0.PNG" width="250">
 
 
-
-## Site Map
-
-- [PMSM Description](../MotorModeling/PMSM.html) / [PMSM Modeling](../MotorModeling/PMSMModeling.html) - [PMSM Control](../MotorModeling/PMSMControl.html)
-- [Mplab Device Block For Simulink](../MplabForSimulink/MplabForSimulink.html)
-- [Embedded Motor Control](../RCP/PMSMRCP.html) / [Getting Started](../RCP/GettingStarted.html) - [Block configuration for Motor Control](../RCP/BlockconfigurationforMotorControl.html) - [Simulation Simulink models](../RCP/Simulation.html) - [Embedded Simulink models](../RCP/EmbeddedModels.html)
-- [GUI (Graphical User Interface)](../GUI/GUI.html)
 
