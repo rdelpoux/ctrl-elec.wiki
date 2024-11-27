@@ -43,7 +43,7 @@ Here, the goal is to guide users step by step towards the experimental implement
 
 Here are described the steps in order to apply the filed oriented control solution proposed on the website [ctrl-elec.fr](https://ctrl-elec.fr/motor_control_university.html).
 
-### [Getting Started](./GettingStarted.md)
+### [Getting Started](labGettingStarted)
 
 It describes the the hardware and software requirement for this control strategy. The motor and its parameters are presented.
 
