@@ -66,37 +66,29 @@ The bloc configuration is the following :
 
 **Currents measurements:**
 
-test $A = \sqrt 1$ 
+The shunt resistances on the inverter are placed on the lower legs and the values are  **0.003 Ohms**. For the control, it is necessary the measure the current of two phases only, for instance $i_a$ and $i_b$. 
 
-All Shunt resistances are **0.025 Ohms**.
+The voltage measured across the shunt resistor is amplified with the following Op-Amp schematics :
 
-<img src="./img/ctrlelecLab/TowardMotorControl/Shunt.PNG" height="250"><img src="./img/ctrlelecLab/TowardMotorControl/GainADC.PNG" height="150">
+![](./img/ctrlelecLab/TowardMotorControl/AmpliCurrents.png)
+
+which leads to a gain: 
+$$
+G_{ADC} = \frac{4.99\times10^3}{2\times100} = 24.95
+$$
+so, the current that can be measured for a voltage range in $\begin{bmatrix} 0 & 3.3\end{bmatrix}$V, ranges in $\begin{bmatrix} -22.04 & 22.04\end{bmatrix}$ A.
 
 
 
-Two shunts measures Ia and Ib on PWM1 and PWM2 (low side). The third shunt measure Ibus which is the current sum of the three PWM (low side) currents.
 
-Op-Amps (Internal or External) with a **gain of 15** boost low voltage measured to higher voltage converted by the dsPIC ADC for signals Ia, Ib and Ibus. 
 
-<img src="./img/ctrlelecLab/TowardMotorControl/DifferentialGain.PNG" width="300">
-
-Vadc=0.025∗15∗Ishunt
-
-For the ADC configured for 12 bits right aligned conversion, the raw output represents:
-
-ADCout=0.025∗15∗4096/3.3∗Ishunt=465.45∗Ishunt
-
-The maximum measurable current is +-4.4 A which provides values within [0 4096] range.
-
-And must be configured as follow : 
+On the simulink file, one ADC blocks configured the $i_a$ and $i_b$ measurement, synchronized with the PWM. The end of the conversion trig the time step. The configuration is shown below:
 
 <img src="./img/ctrlelecLab/TowardMotorControl/ADC1main.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/ADC1Seq0.png" width="400">
 
-
+In a same way a second block is used for lower priorities measurements, such as $V_{BUS}$ voltage or potentiometer. 
 
 <img src="./img/ctrlelecLab/TowardMotorControl/ADC2main.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/ADC2Seq0.png" width="400">
-
-
 
 ### Encoder 
 
