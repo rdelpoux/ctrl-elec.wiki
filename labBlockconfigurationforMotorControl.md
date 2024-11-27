@@ -66,7 +66,7 @@ The bloc configuration is the following :
 
 **Currents measurements:**
 
-test $A = 1$ 
+test $A = \sqrt 1$ 
 
 All Shunt resistances are **0.025 Ohms**.
 
