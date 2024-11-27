@@ -21,7 +21,7 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
 
 ### Getting started
 
-- [Supported Boards](./MCU/supportedBoard/SupportedBoards.md)
+- [Supported Boards](./MCU/supportedBoard/SupportedBoards)
 
 ### Basic vector control
 
