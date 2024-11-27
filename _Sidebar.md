@@ -7,6 +7,9 @@
 ## Basic vector control
 - [Vector control tutorial](./MCU/vectorControl/README.md)
 - [ctrl+elec lab](lab.md)
+  - [Getting Started](labGettingStarted)
+  - 
+
 
 ## Advanced control
 - [Vector control with Field Weakening](./MCU/fieldWeakening/README.md) 
