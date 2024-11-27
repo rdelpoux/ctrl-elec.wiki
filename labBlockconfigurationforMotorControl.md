@@ -76,17 +76,11 @@ which leads to a gain:
 
 $G_{ADC} = \frac{4.99\times10^3}{2\times100} = 24.95$
 
-so, the current that can be measured for a voltage range in $[0 \quad 3.3]$ V, ranges in $[-22.04 \quad 22.04]$ A.
-
-
-
-
-
-On the simulink file, one ADC blocks configured the $i_a$ and $i_b$ measurement, synchronized with the PWM. The end of the conversion trig the time step. The configuration is shown below:
+so, the current that can be measured for a voltage range in $[0 \quad 3.3]$ V, ranges in $[-22.04 \quad 22.04]$ A. On the simulink file, one ADC blocks configured the $i_a$ and $i_b$ measurement, synchronized with the PWM. The end of the conversion trig the time step. The configuration is shown below:
 
 <img src="./img/ctrlelecLab/TowardMotorControl/ADC1main.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/ADC1Seq0.png" width="400">
 
-In a same way a second block is used for lower priorities measurements, such as $V_{BUS}$ voltage or potentiometer. 
+In a same way a second block is used for lower priority measurements, such as $V_{BUS}$ voltage or potentiometer. 
 
 <img src="./img/ctrlelecLab/TowardMotorControl/ADC2main.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/ADC2Seq0.png" width="400">
 
