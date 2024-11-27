@@ -14,7 +14,7 @@ This observation is also confirmed by the increasing desire of students in contr
 
 The objective is not to hide and make totally transparent the code generation but on the contrary to make it accessible in order to tackle the problems that arise from this implementation. In addition to the teaching benefit, the second objective is to fill the gap between convenient but expensive RCP platforms and complex but cheaper microcontroller tools. The developed methodology will speed up the implementation of advanced control algorithms on real hardware by removing the phase of coding on the target :
 
-<img src="./../../img/ctrlelecLab/design_process.png" width="500">
+<img src="./img/ctrlelecLab/design_process.png" width="500">
 
 
 
@@ -26,7 +26,7 @@ Here, the goal is to guide users step by step towards the experimental implement
 
 - [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A)
 
-  ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec/img/supportedBoards/240711-mc16-photo-ev68m17a-front-transparent.png)
+  ![](./img/supportedBoards/240711-mc16-photo-ev68m17a-front-transparent.png)
 
 - [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a)
 
