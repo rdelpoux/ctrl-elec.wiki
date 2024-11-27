@@ -8,7 +8,7 @@
 
 ## Presentation Slides<a name="slides"></a>
 
-[Click here do Download](00_TutorialSlides)
+[Click here do Download](00_TutorialSlides.pdf)
 
 ![](./img/ctrlelecLab/Slides.png)
 
