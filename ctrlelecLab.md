@@ -2,9 +2,10 @@
 
 # ctrl+elec Lab
 
-[TOC]
+1. [Objectives](#Objectives)
+2. [Content](#content)
 
-## Objectives
+## Objectives <a name="Objectives"></a>
 
 This section provides a Lab to understand the keys for Rapid Control Prototyping of synchronous motor. Originally intended to 5th year students in the [electrical engineering department](http://ge.insa-lyon.fr/) of [INSA Lyon](http://www.insa-lyon.fr/) for the [CCSA](http://ge-option5a.insa-lyon.fr/content/ccsa-commande-de-convertisseurs-et-de-systemes-dactionnement) option, the objective of these pages is to propose an initiation to the programming environment toolbox [MPLAB Device Blocks for Simulink](https://www.mathworks.com/matlabcentral/fileexchange/71892). It allows targeting Microchip Microcontrollers directly from the Matlab-Simulink environment. 
 
@@ -38,23 +39,23 @@ Here, the goal is to guide users step by step towards the experimental implement
 
 <img src="./img/supportedBoards/hudson_03.jpg" />
 
-## Content
+## Content <a name="content"></a>
 
 Here are described the steps in order to apply the filed oriented control solution proposed on the website [ctrl-elec.fr](https://ctrl-elec.fr/motor_control_university.html).
 
-## [Getting Started](./GettingStarted.md)
+### [Getting Started](./GettingStarted.md)
 
 It describes the the hardware and software requirement for this control strategy. The motor and its parameters are presented.
 
-## [Block configuration for Motor Control](/BlockconfigurationforMotorControl.md) 
+### [Block configuration for Motor Control](/BlockconfigurationforMotorControl.md) 
 
 The Simulink model configuration is detailed in this page. The different inputs/outputs blocs used for motor control are described.
 
-## [Simulation Simulink models](/Simulation.md)
+### [Simulation Simulink models](/Simulation.md)
 
 For a successful experimental speed motor control, the control strategy was initially apllied in simulation. A simulation of the entire system is proposed in the section.
 
-## [Embedded Simulink models](/EmbeddedModels.md)
+### [Embedded Simulink models](/EmbeddedModels.md)
 
 Finally, the experimental files for this example can be found here! 
 
