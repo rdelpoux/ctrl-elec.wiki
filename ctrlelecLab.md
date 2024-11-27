@@ -2,8 +2,15 @@
 
 # ctrl+elec Lab
 
-1. [Objectives](#Objectives)
-2. [Content](#content)
+1. [Presentation Slides](slides)
+2. [Objectives](#Objectives)
+3. [Content](#content)
+
+## Presentation Slides<a name="slides"></a>
+
+[Click here do Download](00_TutorialSlides)
+
+![](./img/ctrlelecLab/Slides.png)
 
 ## Objectives <a name="Objectives"></a>
 
