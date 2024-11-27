@@ -22,7 +22,7 @@ Add the following blocks :
 
 And configure the Microchip master. It allows the choice of the micro-controller,  and the oscillator. For this project, the block must be configured as follow : 
 
-<img src="./img/TowardMotorControl/MicrochipMasterGeneral.PNG" width="300"><img src="../img/TowardMotorControl/MicrochipMasterOscillator.PNG" width="300">
+<img src="./img/ctrlelecLab/TowardMotorControl/MicrochipMasterGeneral.PNG" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/MicrochipMasterOscillator.PNG" width="400">
 
 - Compiler Options 
 
