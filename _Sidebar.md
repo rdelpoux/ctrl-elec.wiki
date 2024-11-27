@@ -8,7 +8,7 @@
 - [Vector control tutorial](./MCU/vectorControl/README.md)
 - [ctrl+elec lab](lab.md)
   - [Getting Started](labGettingStarted)
-  - 
+  - [Block configuration for Motor Control](labBlockconfigurationforMotorControl)
 
 
 ## Advanced control

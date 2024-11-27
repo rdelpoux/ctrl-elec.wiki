@@ -47,7 +47,7 @@ Here are described the steps in order to apply the filed oriented control soluti
 
 It describes the the hardware and software requirement for this control strategy. The motor and its parameters are presented.
 
-### [Block configuration for Motor Control](/BlockconfigurationforMotorControl.md) 
+### [Block configuration for Motor Control](labBlockconfigurationforMotorControl.md) 
 
 The Simulink model configuration is detailed in this page. The different inputs/outputs blocs used for motor control are described.
 
