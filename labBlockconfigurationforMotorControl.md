@@ -73,8 +73,10 @@ The voltage measured across the shunt resistor is amplified with the following O
 ![](./img/ctrlelecLab/TowardMotorControl/AmpliCurrents.png)
 
 which leads to a gain: 
+
 $G_{ADC} = \frac{4.99\times10^3}{2\times100} = 24.95$
-so, the current that can be measured for a voltage range in $\begin{bmatrix} 0 & 3.3\end{bmatrix}$V, ranges in $\begin{bmatrix} -22.04 & 22.04\end{bmatrix}$ A.
+
+so, the current that can be measured for a voltage range in $\begin{matrix} 0 & 3.3\end{matrix}$V, ranges in $\begin{bmatrix} -22.04 & 22.04\end{bmatrix}$ A.
 
 
 
@@ -94,4 +96,3 @@ The quadrature encoder peripheral block provide position which can be reseted  w
 
 <img src="./img/ctrlelecLab/TowardMotorControl/QEI_main.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/QEI_Pos.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/QEI_Speed.png" width="400">
 
-### 
