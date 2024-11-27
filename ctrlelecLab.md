@@ -47,15 +47,11 @@ Here are described the steps in order to apply the filed oriented control soluti
 
 It describes the the hardware and software requirement for this control strategy. The motor and its parameters are presented.
 
-### [Block configuration for Motor Control](labBlockconfigurationforMotorControl.md) 
+### [Block configuration for Motor Control](labBlockconfigurationforMotorControl) 
 
 The Simulink model configuration is detailed in this page. The different inputs/outputs blocs used for motor control are described.
 
-### [Simulation Simulink models](/Simulation.md)
+### [Embedded Simulink model](labEmbeddedModel)
 
-For a successful experimental speed motor control, the control strategy was initially apllied in simulation. A simulation of the entire system is proposed in the section.
-
-### [Embedded Simulink models](/EmbeddedModels.md)
-
-Finally, the experimental files for this example can be found here! 
+For a successful experimental velocity vector control, the control strategy needs to be initially applied in simulation. A simulation of the motor and it's control is proposed in the section. The simulation permits to develop the embedded Simulink file.
 

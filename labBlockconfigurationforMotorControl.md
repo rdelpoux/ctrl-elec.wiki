@@ -28,7 +28,7 @@ and configure the Microchip master. It allows the choice of the micro-controller
 
 <img src="./img/ctrlelecLab/TowardMotorControl/Compiler.PNG" width="400">
 
-- Debug LED : to verify the configuration let's blink 3 LED at different sampling frequencies
+- Debug LED : to verify the configuration let's blink 3 LED at different sampling frequencies. The LED are linked to outputs PINs D5 C9 and C0.
 
 <img src="./img/ctrlelecLab/TowardMotorControl/DBG_LED.PNG">
 

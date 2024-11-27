@@ -17,22 +17,25 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
 
 [Getting started](https://youtu.be/fAhIvsgS1aM?si=hjhc9MEHJ1EK3xQb)
 
-## Content
+## Wiki Content
+
 
 ### Getting started
 
-- [Supported Boards](./MCU/supportedBoard/SupportedBoards)
+- [Supported Boards](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/supportedBoard/SupportedBoards.md)
 
 ### Basic vector control
 
-- [Vector control tutorial](./MCU/vectorControl/README.md)
+- [Vector control tutorial](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)
 - [ctrl+elec lab](ctrlelecLab)
   - [Getting Started](labGettingStarted)
-  - [Block configuration for Motor Control](labBlockconfigurationforMotorControl) 
+  - [Block configuration for Motor Control](labBlockconfigurationforMotorControl)
+  - [Embedded Simulink model](labEmbeddedModel)
 
 
 ### Advanced control
 
-- [Vector control with Field Weakening](./MCU/fieldWeakening/README.md) 
-- [Regional Pole Placement embedded LMI solver](./MCU/LMIsolver/README.md)
-- [Offline real-time high frequency data logging based methodology](./MCU/dataLogging/readme.md)
+- [Vector control with Field Weakening](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/fieldWeakening) 
+- [Regional Pole Placement embedded LMI solver](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/LMIsolver)
+- [Offline real-time high frequency data logging based methodology](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/dataLogging)
+
