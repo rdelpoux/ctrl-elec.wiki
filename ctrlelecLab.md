@@ -10,7 +10,7 @@
 
 [Click here do Download](00_TutorialSlides.pdf)
 
-![](./img/ctrlelecLab/Slides.png)
+[![](./img/ctrlelecLab/Slides.png)](00_TutorialSlides.pdf)
 
 ## Objectives <a name="Objectives"></a>
 
