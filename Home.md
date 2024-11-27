@@ -26,7 +26,7 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
 ### Basic vector control
 
 - [Vector control tutorial](./MCU/vectorControl/README.md)
-- [ctrl+elec lab](./MCU/ctrlelecLab/ctrlelecLab.md)
+- [ctrl+elec lab](ctrlelecLab)
 - [lab](./MCU/ctrlelecLab/lab)
 
 ### Advanced control
