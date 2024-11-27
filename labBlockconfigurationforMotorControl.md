@@ -76,7 +76,7 @@ which leads to a gain:
 
 $G_{ADC} = \frac{4.99\times10^3}{2\times100} = 24.95$
 
-so, the current that can be measured for a voltage range in $[0 \quad 3.3]$V, ranges in $[-22.04 \quad 22.04]$ A.
+so, the current that can be measured for a voltage range in $[0 \quad 3.3]$ V, ranges in $[-22.04 \quad 22.04]$ A.
 
 
 
