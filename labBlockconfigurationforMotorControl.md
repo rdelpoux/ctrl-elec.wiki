@@ -62,11 +62,11 @@ The objective of this section is to read the potentiometer value and read it on 
 
   - In the other sequences **Seq 1 to 5** select **not Used** in the **AD1** menu 
 
-  ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/ctrlelecLab/ADC/ADCSeq1.png)
+  ![](./img/ctrlelecLab/ADC/ADCSeq1.png)
 
   - The block should look like this:
 
-  ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/ctrlelecLab/ADC/BlockFinal.png)
+  ![](./img/ctrlelecLab/ADC/BlockFinal.png)
 
 - Configure the UART 
 
