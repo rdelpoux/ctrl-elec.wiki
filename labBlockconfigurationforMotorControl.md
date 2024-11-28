@@ -1,6 +1,11 @@
 # Block configuration for Motor Control
 
-## System Configuration
+- [System Configuration](#config)
+- [Blink a LED](#led)
+- [Read Potentiometer on UART](#pot)
+- [Motor interface](#motor)
+
+## System Configuration <a name="config"></a>
 
 The Mplab Solution do not support continuous time. Indeed micro-controllers are themselves discrete. 
 
@@ -28,11 +33,90 @@ and configure the Microchip master. It allows the choice of the micro-controller
 
 <img src="./img/ctrlelecLab/TowardMotorControl/Compiler.PNG" width="400">
 
+## Blink a LED<a name="led"></a>
+
 - Debug LED : to verify the configuration let's blink 3 LED at different sampling frequencies. The LED are linked to outputs PINs D5 C9 and C0.
 
 <img src="./img/ctrlelecLab/TowardMotorControl/DBG_LED.PNG">
 
-## Motor interface
+## Read Potentiometer on UART<a name="pot"></a>
+
+The objective of this section is to read the potentiometer value and read it on matlab using a serial link.
+
+- ADC configuration
+
+  - Add an ADC block on the model
+
+  ![](./img/ctrlelecLab/ADC/blockINIT.png)
+
+  - In the main menu configure the ADC1 channel only, with priority $5$
+
+  ![](./img/ctrlelecLab/ADC/ADCmain.png)
+
+  - In the Seq 0 tab : 
+
+    - Select as trigger starting seq : **at end of previous time step** 
+    - Select the correct ADC channel for the potentiometer : **AN10**
+
+    ![](./img/ctrlelecLab/ADC/ADCSeq0.png)
+
+  - In the other sequences **Seq 1 to 5** select **not Used** in the **AD1** menu 
+
+  ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/ctrlelecLab/ADC/ADCSeq1.png)
+
+  - The block should look like this:
+
+  ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/ctrlelecLab/ADC/BlockFinal.png)
+
+- Configure the UART 
+
+  - Add a **UART configuration** block
+
+  ![](./img/ctrlelecLab/ADC/UARTConfig.png)
+
+  - In the Main menu of the UART configuration
+
+    - Select a baudrate of 460800 baud/s
+    - Select Rx Pin to: **C11**
+    - Select Tx Pin to: **C10** 
+
+    ![](./img/ctrlelecLab/ADC/UARTMAIN.png)
+
+  - Add a **UART Tx-Matlab**
+
+    - Select only one channel
+    - Set the sampling time to $5e-5$
+
+    ![](./img/ctrlelecLab/ADC/UARTtx.png)
+
+  - The block should look like this
+
+  ![](./img/ctrlelecLab/ADC/UARTTXfinal.png)
+
+- Add a rate transition between the two blocks and link the blocks.
+
+- The final schematics should be as follow
+
+![](.img/ctrlelecLab/ADC/ADCScheme.png)
+
+- Compile the code with **ctrl+b**
+- In the microchip banner open the PICGUI app
+
+![](./img/ctrlelecLab/ADC/Banner.png)
+
+- In the PICGUI window configure
+
+  - The COM port to **COM4**
+  - The Baudrate to **460800**
+  - Click on **Connexion**
+
+  ![](./img/ctrlelecLab/ADC/picgui.png)
+
+  - Click on **Start**, it should open a Matlab plot 
+
+  ![](./img/ctrlelecLab/ADC/Plot.png)
+
+## Motor interface<a name="motor"></a>
 
  For motor vector control, three main blocks need to be inserted and configured :
 
