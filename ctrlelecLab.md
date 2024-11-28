@@ -50,6 +50,10 @@ Here, the goal is to guide users step by step towards the experimental implement
 
 Here are described the steps in order to apply the filed oriented control solution proposed on the website [ctrl-elec.fr](https://ctrl-elec.fr/motor_control_university.html).
 
+### [PC configuration](config)
+
+Here are the steps to configure Mplab IDE et Matlab/Simulink to use the [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A) with ***Mplab Device Block for simulink**e
+
 ### [Getting Started](labGettingStarted)
 
 It describes the the hardware and software requirement for this control strategy. The motor and its parameters are presented.
