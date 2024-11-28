@@ -97,7 +97,7 @@ The objective of this section is to read the potentiometer value and read it on 
 
 - The final schematics should be as follow
 
-![](.img/ctrlelecLab/ADC/ADCScheme.png)
+![](./img/ctrlelecLab/ADC/ADCScheme.png)
 
 - Compile the code with **ctrl+b**
 - In the microchip banner open the PICGUI app
