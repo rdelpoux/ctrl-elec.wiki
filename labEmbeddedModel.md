@@ -4,7 +4,7 @@ For a successful experimental velocity vector control, the control strategy need
 
 ## Simulation file
 
-The simulation file with it's initialization mfile can be found the the [github repository of the Lab](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/ctrlelecLab).
+The simulation file with it's initialization mfile can be found the the [github repository of the Lab](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/MCU_vectorControl_Simulation_2022a.slx).
 
 ![](./img/ctrlelecLab/Simulation/simulinkSimulation.png)
 
