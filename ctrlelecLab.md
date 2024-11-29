@@ -2,7 +2,7 @@
 
 # ctrl+elec Lab
 
-1. [Presentation Slides](slides)
+1. [Presentation Slides](#slides)
 2. [Objectives](#Objectives)
 3. [Content](#content)
 
