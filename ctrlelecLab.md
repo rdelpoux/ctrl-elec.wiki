@@ -52,7 +52,7 @@ Here are described the steps in order to apply the filed oriented control soluti
 
 ### [PC configuration](config)
 
-Here are the steps to configure Mplab IDE et Matlab/Simulink to use the [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A) with ***Mplab Device Block for simulink**e
+Here are the steps to configure Mplab IDE et Matlab/Simulink to use the [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A) with **Mplab Device Block for simulink**
 
 ### [Getting Started](labGettingStarted)
 
