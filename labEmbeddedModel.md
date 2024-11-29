@@ -18,9 +18,13 @@ For a successful experimental velocity vector control, the control strategy need
 - On the PWM input of the template, add three sinusoidal functions
 
 $$
-\rho_a = 0.05\sin(10\times 2\pi) + 0.5\\
-\rho_c = 0.05\sin(10\times 2\pi-2\pi/3) + 0.5\\
-\rho_c = 0.05\sin(10\times 2\pi+2\pi/3) + 0.5\\
+\rho_a = 0.05\sin(10\times 2\pi t) + 0.5
+$$
+$$
+\rho_b = 0.05\sin(10\times 2\pi t-2\pi/3) + 0.5
+$$
+$$
+\rho_c = 0.05\sin(10\times 2\pi t+2\pi/3) + 0.5
 $$
 
 - Visualize the signal with **picgui**, add the **DataVisu.m** script in in the main window:
