@@ -49,6 +49,6 @@ To run this file first run the mfile and then run the simulink file.
 
   ![](./img/ctrlelecLab/Embedded/ParkClosedLoop.png)
 
-  - Then go to speed control
+  - Then go for speed control
 
   
