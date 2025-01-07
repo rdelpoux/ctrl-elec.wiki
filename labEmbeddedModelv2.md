@@ -20,11 +20,11 @@ To run this simulink model, first run the mfile and then run the simulink file. 
 
 - In the Simulink Start Page, create a model from the template : MCLV 48V 300W - dsPIC33AK128MV106 DIM
 
-  ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/ctrlelecLab/Embedded/template.png)
+  ![](./img/ctrlelecLab/Embedded/template.png)
 
 - A Simulink model opens :
 
-  ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/ctrlelecLab/Embedded/ModelFromTemplate.png)
+  ![](./img/ctrlelecLab/Embedded/ModelFromTemplate.png)
 
   - This model requires some configurations to be adapted to the motor parameters. Double click on the Board Subsystem and configure following parameters : 
 
@@ -40,11 +40,11 @@ To run this simulink model, first run the mfile and then run the simulink file. 
 
     - A the end the block should looks like : 
 
-      <img src="/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/ctrlelecLab/Embedded/BoardConfig.png" style="zoom:75%;" />
+      <img src="./img/ctrlelecLab/Embedded/BoardConfig.png" style="zoom:75%;" />
 
     - To not hesitate to click on the gray arrow in the left bottom conner of the block to open the template and feel free to explore the Simulink model. 
 
-  ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/ctrlelecLab/Embedded/TemplateMod.png)
+  ![](./img/ctrlelecLab/Embedded/TemplateMod.png)
 
 ## Open loop control<a name="openloop"></a>
 
