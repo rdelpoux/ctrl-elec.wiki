@@ -43,10 +43,6 @@ and configure the Microchip master. It allows the choice of the micro-controller
 
 <img src="./img/ctrlelecLab/TowardMotorControl/MicrochipMasterGeneral.PNG" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/MicrochipMasterOscillator.PNG" width="400">
 
-- Compiler Options **check that de DFP v1.1.76** is selected.
-
-<img src="./img/ctrlelecLab/TowardMotorControl/Compiler.PNG" width="400">
-
 ## Blink a LED<a name="led"></a>
 
 - Debug LED : to verify the configuration let's blink 3 LED at different sampling frequencies. The LED are linked to outputs PINs D5 C9 and C0.
