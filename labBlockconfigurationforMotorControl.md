@@ -8,6 +8,22 @@
 
 ## Install Device Block for Simulink toolbox <a name="toolbox"></a>
 
+- # PC Configuration
+
+  - Add the DFP pack to MPLABX
+
+    - Open MPLAB X IDE
+
+     ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/general/mplab-xide.png)
+
+    - Download the [DFP packs here](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/DFP/Microchip.dsPIC33AK-MC_DFP-1.1.76.atpack)
+    - Open the Packs window in **Tools>Packs**
+    - Click on install **Install or Uninstall Packs>Install Pack From Local Source** 
+
+    ![](/home/rdelpoux/Documents/Travail/Recherche/Moteurs/ctrl-elec/github/ctrl-elec.wiki/img/ctrlelecLab/Congif/LocalSource.png)
+
+    
+
 - Install Mplab Device Block for Simulink toolbox
 
   - Start Matlab
