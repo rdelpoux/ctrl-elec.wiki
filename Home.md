@@ -30,7 +30,7 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
 - [ctrl+elec lab](ctrlelecLab)
   - [Getting Started](labGettingStarted)
   - [Block configuration for Motor Control](labBlockconfigurationforMotorControl)
-  - [Embedded Simulink model](labEmbeddedModel)
+  - [Embedded Simulink model](labEmbeddedModelv2)
 
 
 ### Advanced control

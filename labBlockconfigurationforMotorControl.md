@@ -1,9 +1,23 @@
 # Block configuration for Motor Control
 
+- [Install Device Block for Simulink toolbox](toolbox)
 - [System Configuration](#config)
 - [Blink a LED](#led)
 - [Read Potentiometer on UART](#pot)
 - [Motor interface](#motor)
+
+## Install Device Block for Simulink toolbox <a name="toolbox"></a>
+
+- Install Mplab Device Block for Simulink toolbox
+
+  - Start Matlab
+
+  ![](./img/general/Matlab_Logo.png)
+
+  - Download the toolbox [**Mplab Device Block for Simulink**](https://github.com/LubinKerhuel/MPLAB-Device-Blocks-for-Simulink/raw/refs/heads/master/MCHP_Install_Blockset_3_59_2024_12_20_1420.mltbx)
+  - Run  the toolbox **MCHP_Install_Blockset_3_*.mltbx**
+
+- You may start to play with the toolboxe!
 
 ## System Configuration <a name="config"></a>
 
@@ -145,6 +159,22 @@ The PWM bloc needs to be configured carrefully :
 The bloc configuration is the following :
 
 <img src="./img/ctrlelecLab/TowardMotorControl/PWM_Main.PNG" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_channel.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Triggers.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Block.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/PWM_Protect.png" width="400">
+
+**Open loop control**
+
+- On the PWM input add three sinusoidal functions
+
+$$
+\rho_a = 0.05\sin(10\times 2\pi t) + 0.5
+$$
+
+$$
+\rho_b = 0.05\sin(10\times 2\pi t-2\pi/3) + 0.5
+$$
+
+$$
+\rho_c = 0.05\sin(10\times 2\pi t+2\pi/3) + 0.5
+$$
 
 ### ADC
 

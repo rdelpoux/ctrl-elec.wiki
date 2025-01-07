@@ -50,10 +50,6 @@ Here, the goal is to guide users step by step towards the experimental implement
 
 Here are described the steps in order to apply the filed oriented control solution proposed on the website [ctrl-elec.fr](https://ctrl-elec.fr/motor_control_university.html).
 
-### [PC configuration](config)
-
-Here are the steps to configure Mplab IDE et Matlab/Simulink to use the [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A) with **Mplab Device Block for simulink**
-
 ### [Getting Started](labGettingStarted)
 
 It describes the the hardware and software requirement for this control strategy. The motor and its parameters are presented.
@@ -62,7 +58,7 @@ It describes the the hardware and software requirement for this control strategy
 
 The Simulink model configuration is detailed in this page. The different inputs/outputs blocs used for motor control are described.
 
-### [Embedded Simulink model](labEmbeddedModel)
+### [Embedded Simulink model](labEmbeddedModelv2)
 
 For a successful experimental velocity vector control, the control strategy needs to be initially applied in simulation. A simulation of the motor and it's control is proposed in the section. The simulation permits to develop the embedded Simulink file.
 

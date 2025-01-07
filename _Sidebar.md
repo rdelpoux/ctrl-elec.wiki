@@ -8,10 +8,9 @@
 ## Basic vector control
 - [Vector control tutorial](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)
 - [ctrl+elec lab](ctrlelecLab)
-  - [PC configuration](config)
   - [Getting Started](labGettingStarted)
   - [Block configuration for Motor Control](labBlockconfigurationforMotorControl)
-  - [Embedded Simulink model](labEmbeddedModel)
+  - [Embedded Simulink model](labEmbeddedModelv2)
 
 
 ## Advanced control
