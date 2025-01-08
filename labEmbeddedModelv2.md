@@ -67,7 +67,7 @@ $$
 
 
 
-- To visualize the signals with **picgui**, download the [**DataVisu.m**]() script, and write **DataVisu** in the main window as follows. This will allow you the visualize the different signals properly.
+- To visualize the signals with **picgui**, download the [**DataVisu.m**](https://raw.githubusercontent.com/rdelpoux/ctrl-elec/refs/heads/main/MCU/ctrlelecLab/DataVisu.m) script, and write **DataVisu** in the main window as follows. This will allow you the visualize the different signals properly.
 
 ![](./img/ctrlelecLab/Embedded/PuiguiOL.png)
 
