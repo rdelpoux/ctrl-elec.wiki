@@ -10,7 +10,7 @@ The aim of this page is to propose a tutorial to implement load observers and re
 
 - [Validate Observer Experimentally](Expe)
 
-- [Compensate the observer load torque in the control](ExpeControl)
+- [Compensate the observed load torque in the control](ExpeControl)
 
 ## Data log from experimental data <a name="DataLog"></a>
 
@@ -91,6 +91,6 @@ Build the file using external mode. The results should looks like :
 
 ![](./img/ctrlelecLab/Embedded/Sliding/ObserverInspector.png)
 
-## Compensate the observer load torque in the control<a name="ExpeControl"></a>
+## Compensate the observed load torque in the control<a name="ExpeControl"></a>
 
 Inject the observed torque in the control law
