@@ -31,6 +31,7 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
   - [Getting Started](labGettingStarted)
   - [Block configuration for Motor Control](labBlockconfigurationforMotorControl)
   - [Embedded Simulink model](labEmbeddedModelv2)
+  - [Observer design](Observerdesign)
 
 
 ### Advanced control

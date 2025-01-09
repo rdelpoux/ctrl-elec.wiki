@@ -12,11 +12,9 @@ The aim of this page is to propose a tutorial to implement load observers and re
 
 - [Compensate the observer load torque in the control](ExpeControl)
 
-  
-
 ## Data log from experimental data <a name="DataLog"></a>
 
-To generate a data log, an experimental file which spin the motor is used ([Download]())
+To generate a data log, an experimental file which spin the motor is used. Download the Simulink file [MCU_ExternalModeDataLog_dsPIC33AK128MC106.slx](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/ObserverDesign/MCU_ExternalModeDataLog_dsPIC33AK128MC106.slx) with the mfile [MCU_initVectorControlParameters.m](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/ObserverDesign/MCU_initVectorControlParameters.m)
 
 ![](./img/ctrlelecLab/Embedded/Sliding/DataLog.png)
 
