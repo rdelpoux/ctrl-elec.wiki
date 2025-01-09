@@ -62,3 +62,6 @@ The Simulink model configuration is detailed in this page. The different inputs/
 
 For a successful experimental velocity vector control, the control strategy needs to be initially applied in simulation. A simulation of the motor and it's control is proposed in the section. The simulation permits to develop the embedded Simulink file.
 
+### [Observer design](Observerdesign)
+
+This page describes the steps for designing an observer using MATLAB/Simulink's External Mode, by using experimental datasets replayed offline in a Simulink model, before validating it experimentally.
