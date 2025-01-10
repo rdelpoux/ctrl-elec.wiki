@@ -38,6 +38,8 @@ To run the model using external mode use the Monitor and tune Menu
 
 ## Run Data from data log<a name="RunData"></a>
 
+- A MAT-file can be downloaded on-line :  [dataLog.mat](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/ObserverDesign/dataLog.mat)
+
 - Data can now be simulated from Simulink. For this purpose
 
   - Open a new Simulink model and set the settings as
