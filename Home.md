@@ -1,48 +1,50 @@
 ![](./img/logo.png)
 
-# Welcome to the ctrl+elec wiki!
+# Welcome to the ctrl+elec Wiki!
 
 [![View ctrl-elec on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://fr.mathworks.com/matlabcentral/fileexchange/135637-ctrl-elec)
 
-The ctrl + elec project aims at developing embedded advanced control strategies for Synchronous motors from surface mounted motors to reluctance motors. For more informations on the project, visit [www.ctrl-elec.fr](https://www.ctrl-elec.fr/)
+The **ctrl+elec** project focuses on the development of **embedded advanced control strategies for synchronous motors**, ranging from surface-mounted permanent magnet motors to reluctance motors. For more information, visit [www.ctrl-elec.fr](https://www.ctrl-elec.fr/).
+
+---
 
 ## Authors
 
-- Romain DELPOUX (Romain.Delpoux at insa-lyon.fr), Associate Professor, INSA de Lyon, Laboratoire Ampère UMR CNRS 5005.
-- Lubin KERHUEL (Lubin.Kerhuel at microchip.com), PhD, Microchip Technology Inc.
+- **Romain DELPOUX** – Associate Professor, INSA de Lyon, Laboratoire Ampère UMR CNRS 5005  
+  *(Romain.Delpoux@insa-lyon.fr)*  
+- **Lubin KERHUEL** – PhD, Microchip Technology Inc.  
+  *(Lubin.Kerhuel@microchip.com)*
+
+---
 
 ## Objectives
 
-This repository contains the different source files (mainly Simulink files) to experiment the embedded motor control example proposed in the framework of the ctrl+elec project. A part of the project is called [**Motor Control University (MCU)**](www.ctrl-elec.fr/motor_control_university.html). It is dedicated to tutorials about embedded motor control. The aim is to provide a step-by-step guidance for engineers wishing to train and/or specialize in embedded advanced control for  electric motor.
+This repository contains source files (mainly Simulink models) to experiment with embedded motor control examples proposed within the ctrl+elec project.  
 
-This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@ctrl_elec)
+Part of the project is dedicated to the **[Motor Control University (MCU)](https://www.ctrl-elec.fr/motor_control_university.html)**, which provides **step-by-step tutorials** for engineers wishing to train or specialize in embedded advanced control of electric motors.  
 
-[Getting started](https://youtu.be/fAhIvsgS1aM?si=hjhc9MEHJ1EK3xQb)
+Additional resources, including tutorials and demonstrations, are available on our **[YouTube page @ctrl_elec](https://www.youtube.com/@ctrl_elec)**:  
+[Getting started video](https://youtu.be/fAhIvsgS1aM?si=hjhc9MEHJ1EK3xQb)
+
+---
 
 ## Wiki Content
 
-
 ### Supported Boards
+- [Supported Boards Overview](01_supportedBoard_SupportedBoards)
+  - [MCLV 48V 300W Demo Board](01_supportedBoard_MCLV_48V_300W_demoBoard)
+  - [LVMC Demo Board](01_supportedBoard_LVMC_demoBoard)
+  - [MCLV2 Demo Board](01_supportedBoard_MCLV2_demoBoard)
 
-- [Supported Boards](01_supportedBoard_SupportedBoards)
-  - [MCLV_48V_300W_demoBoard](01_supportedBoard_MCLV_48V_300W_demoBoard)
-  - [LVMC_demoBoard](01_supportedBoard_LVMC_demoBoard)
-  - [MCLV2_demoBoard](01_supportedBoard_MCLV2_demoBoard)
-
-
-### Basic vector control
-
-- [Vector control tutorial](02_basicVectorControl)
-- [ctrl+elec lab](ctrlelecLab)
+### Basic Vector Control
+- [Vector Control Tutorial](02_basicVectorControl)
+- [ctrl+elec Lab](ctrlelecLab)
   - [Getting Started](labGettingStarted)
-  - [Block configuration for Motor Control](labBlockconfigurationforMotorControl)
-  - [Embedded Simulink model](labEmbeddedModelv2)
-  - [Observer design](Observerdesign)
+  - [Block Configuration for Motor Control](labBlockconfigurationforMotorControl)
+  - [Embedded Simulink Model](labEmbeddedModelv2)
+  - [Observer Design](Observerdesign)
 
-
-### Advanced control
-
-- [Vector control with Field Weakening](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/fieldWeakening) 
-- [Regional Pole Placement embedded LMI solver](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/LMIsolver)
-- [Offline real-time high frequency data logging based methodology](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/dataLogging)
-
+### Advanced Control
+- [Vector Control with Field Weakening](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/fieldWeakening)
+- [Regional Pole Placement Embedded LMI Solver](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/LMIsolver)
+- [Offline Real-Time High-Frequency Data Logging Methodology](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/dataLogging)
