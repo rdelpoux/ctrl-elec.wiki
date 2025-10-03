@@ -100,17 +100,17 @@ Note that the Hurst Long do not provides encoder index and require an algorithm 
 
   ![](./img/supportedBoards/220920-mc16-photo-ev18h47a-angle-transparent.png)
 
-  - The connections and use of the board for the various examples is given here: [MCLV_48V_300W_demoBoard.md](./MCLV_48V_300W_demoBoard.md)
+  - The connections and use of the board for the various examples is given here: [MCLV_48V_300W_demoBoard.md](01_supportedBoard_MCLV_48V_300W_demoBoard)
 
 - [DSPIC33CK LOW VOLTAGE MOTOR CONTROL (LVMC) DEVELOPMENT BOARD](https://www.microchip.com/en-us/development-tool/DM330031)
 
   ![](./img/supportedBoards/3182-dm330031.jpg)
 
-  - The connections and use of the board for the various examples is given here: [LVMC_demoBoard.md](./01_supportedBoard_LVMC_demoBoard.md)
+  - The connections and use of the board for the various examples is given here: [LVMC_demoBoard.md](01_supportedBoard_LVMC_demoBoard)
 
 - [DSPICDEM™ MCLV-2 DEVELOPMENT BOARD ](https://www.microchip.com/en-us/development-tool/dm330021-2)
 
   ![](./img/supportedBoards/F7989578-01.png)
 
-  - The connections and use of the board for the various examples is given here: [MCLV2_demoBoard.md](./MCLV2_demoBoard.md)
+  - The connections and use of the board for the various examples is given here: [MCLV2_demoBoard.md](01_supportedBoard_MCLV2_demoBoard)
 

@@ -1,4 +1,4 @@
-![](./../../img/logo.png)
+![](./img/logo.png)
 
 # [DSPICDEM™ MCLV-2 DEVELOPMENT BOARD ](https://www.microchip.com/en-us/development-tool/dm330021-2)
 
@@ -16,7 +16,7 @@ This section describes hardware setup required for the demonstration.
 
 - Connect the 3-phase wires from the motor to M1, M2, and M3 of the J7 connector, provided on the board. For both motors:
 
-  <img src="./../../img/supportedBoards/MCLV2/phases.jpg" alt="phases" style="zoom:10%;" />
+  <img src="./img/supportedBoards/MCLV2/phases.jpg" alt="phases" style="zoom:10%;" />
 
   | G     | M1    | M2   | M3    |
   | ----- | ----- | ---- | ----- |
@@ -26,7 +26,7 @@ This section describes hardware setup required for the demonstration.
 
   - For Teknic-2310P motor:
 
-  <img src="./../../img/supportedBoards/MCLV2/motor_connection.jpg" alt="motor_connection" style="zoom:15%;" />
+  <img src="./img/supportedBoards/MCLV2/motor_connection.jpg" alt="motor_connection" style="zoom:15%;" />
 
   | HC    | HB     | HA   | GND   | +5V  |
   | ----- | ------ | ---- | ----- | ---- |
@@ -34,7 +34,7 @@ This section describes hardware setup required for the demonstration.
 
   - For Hurst Long - AC300022
 
-  <img src="./../../img/supportedBoards/MCLV2/encoder long hurst 1.jpg" alt="encoder long hurst 1" style="zoom:15%;" />
+  <img src="./img/supportedBoards/MCLV2/encoderlonghurst1.jpg" alt="encoder long hurst 1" style="zoom:15%;" />
   
   | HC   | HB   | HA    | GND   | +5V  |
   | ---- | ---- | ----- | ----- | ---- |
@@ -44,7 +44,7 @@ This section describes hardware setup required for the demonstration.
 
 - The board does not have an onboard programmer, which means an external programmer is required, such as [MPLAB PICkit4](https://www.microchip.com/en-us/development-tool/pg164140) or [MPLAB ICD4](https://www.microchip.com/en-us/development-tool/dv164045). Following pictures show how to connect these programmers to the board.
 
-  <img src="./../../img/supportedBoards/MCLV2/picKIT_connection.jpg" alt="picKIT_connection" style="zoom:7%;" /> <img src="./../../img/supportedBoards/MCLV2/PK4_Debugger_Connector_Pinout.png" alt="PK4_Debugger_Connector_Pinout" style="zoom:50%;" /> <img src="./../../img/supportedBoards/MCLV2/ICD4_connection.jpg" alt="ICD4_connection" style="zoom:8%;" />
+  <img src="./img/supportedBoards/MCLV2/picKIT_connection.jpg" alt="picKIT_connection" style="zoom:7%;" /> <img src="./img/supportedBoards/MCLV2/PK4_Debugger_Connector_Pinout.png" alt="PK4_Debugger_Connector_Pinout" style="zoom:50%;" /> <img src="./img/supportedBoards/MCLV2/ICD4_connection.jpg" alt="ICD4_connection" style="zoom:8%;" />
   
   
 
@@ -56,11 +56,11 @@ Follow the below instructions step-by-step, to set up and run the motor control 
 
 2. Open the MCU_vectorControl_MCLV2_dsPIC33EP.slx Simulink model
 
-   ![current_folder](img\current_folder.png)
+   <img src="img/vectorControl/currentFolder.png" />
 
 3. This opens the FOC Simulink model as shown below.
 
-   ![simulink_view](img\simulink_view.png)
+   <img src="img/vectorControl/simulinkModel.png" />
 
 4. Define the motor used:
 
@@ -72,7 +72,7 @@ Follow the below instructions step-by-step, to set up and run the motor control 
 
       - For motor choice, predefined motor have been registered, to use another motor, select Custom and enter the parameter directly:
 
-      <img src="./../../img/supportedBoards/MCLV2/MotorSelection.png" alt="MotorSelection" style="zoom: 80%;" />
+      <img src="./img/supportedBoards/MCLV2/MotorSelection.png" alt="MotorSelection" style="zoom: 80%;" />
 
       WARNING : The MCLV2 board can not support current greater than 4.5 A. After predefined motor selection to set the correct motor parameters, you should select a custom predefined motor to be able to set the maximum current iMax to 4.5 A instead of 10 A.
 
@@ -101,7 +101,7 @@ Follow the below instructions step-by-step, to set up and run the motor control 
 
 9. If the device is successfully programmed, **LED-D2** will be blinking.
 
-   <img src="./../../img/supportedBoards/MCLV2/switches 2.jpg" alt="switches 2" style="zoom:15%;" />
+   <img src="./img/supportedBoards/MCLV2/switches 2.jpg" alt="switches 2" style="zoom:15%;" />
 
 10. Keep the potentiometer (**POT1**) position at the left. Then, to start the demo, press the reset push button **SW1**. Wait 1s, an alignement strategy find the encoder initial position for the case where no index is present. 
 
@@ -126,15 +126,15 @@ The proposed algorithm comes with the possibility to vizualize data using PICGUI
 
    The pin connection is represented below:
 
-   <img src="./../../img/supportedBoards/MCLV2/UART_connection.jpg" alt="UART_connection" style="zoom:15%;" />
+   <img src="./img/supportedBoards/MCLV2/UART_connection.jpg" alt="UART_connection" style="zoom:15%;" />
 
 2. On the computer side, once the code has been program on the chip. The **PicGui** interface allows the data visualization. **PicGui** is directly accessible from the microchip banner:
 
-   ![](./../../img/vectorControl/banner.png)
+   ![](./img/vectorControl/banner.png)
 
 3. It opens the following window:
 
-   ![picgui_view](./../../img/vectorControl/picgui.PNG)
+   ![picgui_view](./img/vectorControl/picgui.PNG)
 
    4. Select the correct port, and the correct baudrate. Then click on **Connexion**.
 
@@ -144,7 +144,7 @@ The proposed algorithm comes with the possibility to vizualize data using PICGUI
 
       Results should looks like on the figure below:
 
-      ![](./../../img/vectorControl/DataVisu.png)
+      ![](./img/vectorControl/DataVisu.png)
 
       The window highlight the mode (Voltage/Speed), the measured DC voltage, The Max Voltage according to the chosen SVM and the CPU load.
 
