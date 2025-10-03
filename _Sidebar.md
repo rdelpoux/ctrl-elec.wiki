@@ -3,7 +3,7 @@
 [Home](https://github.com/rdelpoux/ctrl-elec/wiki) 
 
 ## Getting started
-- [Supported Boards](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/supportedBoard/SupportedBoards.md)
+- [Supported Boards](01_supportedBoard_SupportedBoards)
 
 ## Basic vector control
 - [Vector control tutorial](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)
