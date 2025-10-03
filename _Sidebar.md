@@ -4,6 +4,10 @@
 
 ## Getting started
 - [Supported Boards](01_supportedBoard_SupportedBoards)
+  - [MCLV_48V_300W_demoBoard](01_supportedBoard_MCLV_48V_300W_demoBoard)
+  - [LVMC_demoBoard](01_supportedBoard_LVMC_demoBoard)
+  - [MCLV2_demoBoard](01_supportedBoard_MCLV2_demoBoard)
+
 
 ## Basic vector control
 - [Vector control tutorial](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)
