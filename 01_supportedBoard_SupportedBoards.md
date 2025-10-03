@@ -2,7 +2,13 @@
 
 # Supported Boards
 
-[TOC]
+- [1. Introduction](#1.-introduction)
+- [2. SUGGESTED DEMONSTRATION REQUIREMENTS](#2. SUGGESTED DEMONSTRATION REQUIREMENTS)
+  - [2.1 MATLAB Model Required for the Demonstration](#2.1 MATLAB Model Required for the Demonstration)
+  - [2.2 Software Tools Used for Testing the MATLAB/Simulink Model](#2.2 Software Tools Used for Testing the MATLAB/Simulink Model)
+  - [2.3 Motor used](#2.3 Motor used )
+  - [2.4 DSC](#2.4 DSC)
+  - [2.5 Demonstration board](#2.5 Demonstration board)
 
 ## 1. Introduction 
 
