@@ -2,15 +2,15 @@
 
 # Supported Boards
 
-- [1. Introduction](#1.-introduction)
-- [2. SUGGESTED DEMONSTRATION REQUIREMENTS](#2. SUGGESTED DEMONSTRATION REQUIREMENTS)
-  - [2.1 MATLAB Model Required for the Demonstration](#2.1 MATLAB Model Required for the Demonstration)
-  - [2.2 Software Tools Used for Testing the MATLAB/Simulink Model](#2.2 Software Tools Used for Testing the MATLAB/Simulink Model)
-  - [2.3 Motor used](#2.3 Motor used )
-  - [2.4 DSC](#2.4 DSC)
-  - [2.5 Demonstration board](#2.5 Demonstration board)
+1. [Introduction](#introduction)
+2. [SUGGESTED DEMONSTRATION REQUIREMENTS](#suggested)
+   1. [MATLAB Model Required for the Demonstration](#matlab)
+   2. [Software Tools Used for Testing the MATLAB/Simulink Model](#software)
+   3. [Motor used](#motor )
+   4. [DSC](#dsc)
+   5. [Demonstration board](#demonstration)
 
-## 1. Introduction 
+## 1. Introduction  <a name="introduction"></a>
 
 This document describes software and hardware required to use the proposed examples in the repository. 
 
@@ -36,13 +36,13 @@ where
   - [DSPIC33CK LOW VOLTAGE MOTOR CONTROL (LVMC) DEVELOPMENT BOARD](https://www.microchip.com/en-us/development-tool/DM330031)
   - [DSPICDEM™ MCLV-2 DEVELOPMENT BOARD ](https://www.microchip.com/en-us/development-tool/dm330021-2)
 
-## 2. SUGGESTED DEMONSTRATION REQUIREMENTS
+## 2. SUGGESTED DEMONSTRATION REQUIREMENTS<a name="suggested"></a>
 
-### 2.1 MATLAB Model Required for the Demonstration
+### 2.1 MATLAB Model Required for the Demonstration<a name="matlab"></a>
 
 - MATLAB model can be cloned or downloaded as zip file from the Github repository ([link](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)).
 
-### 2.2 Software Tools Used for Testing the MATLAB/Simulink Model
+### 2.2 Software Tools Used for Testing the MATLAB/Simulink Model<a name="software"></a>
 
 - [MPLAB X IDE and IPE](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide) and [XC16 compiler](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers)
 
@@ -64,7 +64,7 @@ where
 > **_NOTE:_**
 > The software used for testing the model during release is listed above. It is recommended to use the version listed above or later versions for building the model.
 
-### 2.3 Motor used 
+### 2.3 Motor used<a name="motor"></a> 
 
 The proposed examples can be used with different motors, including
 
@@ -78,7 +78,7 @@ The proposed examples can be used with different motors, including
 
 Note that the Hurst Long do not provides encoder index and require an algorithm for initialization of the encoder. 
 
-## 2.4 DSC
+## 2.4 DSC<a name="dsc"></a>
 
 - The examples in this repository uses alternatively
 
@@ -94,7 +94,7 @@ Note that the Hurst Long do not provides encoder index and require an algorithm 
   
     ![](./img/supportedBoards/2789-181016-mcu32-ma320207.png)
 
-## 2.5 Demonstration board
+## 2.5 Demonstration board<a name="demonstration"></a>
 
 - [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a)
 
