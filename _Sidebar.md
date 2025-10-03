@@ -10,7 +10,7 @@
 
 
 ## Basic vector control
-- [Vector control tutorial](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/vectorControl)
+- [Vector control tutorial](02_basicVectorControl)
 - [ctrl+elec lab](ctrlelecLab)
   - [Getting Started](labGettingStarted)
   - [Block configuration for Motor Control](labBlockconfigurationforMotorControl)
