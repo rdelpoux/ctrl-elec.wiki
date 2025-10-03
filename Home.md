@@ -20,9 +20,9 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
 ## Wiki Content
 
 
-### Getting started
+### Supported Boards
 
-- [Supported Boards](https://github.com/rdelpoux/ctrl-elec/blob/main/MCU/supportedBoard/SupportedBoards.md)
+- [Supported Boards](supportedBoard/SupportedBoards.md)
 
 ### Basic vector control
 
