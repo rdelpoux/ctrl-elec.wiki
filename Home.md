@@ -22,7 +22,7 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
 
 ### Supported Boards
 
-- [Supported Boards](supportedBoard/SupportedBoards.md)
+- [Supported Boards](01_supportedBoard_SupportedBoards)
 
 ### Basic vector control
 
