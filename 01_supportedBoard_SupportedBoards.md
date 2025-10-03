@@ -1,4 +1,4 @@
-![](./../img/logo.png)
+![](./img/logo.png)
 
 # Supported Boards
 
@@ -40,13 +40,13 @@ where
 
 - [MPLAB X IDE and IPE](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide) and [XC16 compiler](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers)
 
-[<img src="./../img/general/mplab-xide.png" />](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide) [<img src="./../img/general/xc-compiler.png"/>](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers)
+[<img src="./img/general/mplab-xide.png" />](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide) [<img src="./img/general/xc-compiler.png"/>](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers)
 
 
 
 - [Matlab](https://fr.mathworks.com/) and [Mplab Device Block for Simulink](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
 
-[<img src="./../img/general/Matlab_Logo.png"/>](https://fr.mathworks.com/)[<img src="./../img/general/mplab-deviceblocksforsimulink-whitebackground.png"/>](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
+[<img src="./img/general/Matlab_Logo.png"/>](https://fr.mathworks.com/)[<img src="./img/general/mplab-deviceblocksforsimulink-whitebackground.png"/>](https://fr.mathworks.com/matlabcentral/fileexchange/71892-mplab-device-blocks-for-simulink-dspic-pic32-and-sam-mcu)
 
 - Required MATLAB add-on packages
   - Simulink (v10.7)
@@ -64,13 +64,13 @@ The proposed examples can be used with different motors, including
 
 - [Teknic-2310P motor](https://www.digikey.fr/fr/products/detail/texas-instruments/LVSERVOMTR/5005342)
 
-<img src="./../img/supportedBoards/hudson_03.jpg" />
+<img src="./img/supportedBoards/hudson_03.jpg" />
 
 - [Hurst Long - AC300022 - with encoder](https://fr.farnell.com/en-FR/microchip/ac300022/bldc-motor-3-phase-w-encoder/dp/1688718)
 
-<img src="./../img/./../img/supportedBoards/Hurst.jpg" />
+<img src="./img/supportedBoards/Hurst.jpg" />
 
-Note that the Hurst Long do not provide encoder index and require an algorithm for initialization of the encoder. 
+Note that the Hurst Long do not provides encoder index and require an algorithm for initialization of the encoder. 
 
 ## 2.4 DSC
 
@@ -78,33 +78,33 @@ Note that the Hurst Long do not provide encoder index and require an algorithm f
 
   - [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A)
 
-    ![](./../img/supportedBoards/240711-mc16-photo-ev68m17a-front-transparent.png)
+    ![](./img/supportedBoards/240711-mc16-photo-ev68m17a-front-transparent.png)
 
   - [dsPIC33CK256MP508](https://www.microchip.com/en-us/development-tool/ev62p66a)
 
-    ![](./../img/supportedBoards/221109-mc16-photo-ev62p66a-front-transparent.png)
+    ![](./img/supportedBoards/221109-mc16-photo-ev62p66a-front-transparent.png)
 
   - [ATSAME54P20A](https://www.microchip.com/en-us/development-tool/MA320207)
   
-    ![](./../img/supportedBoards/2789-181016-mcu32-ma320207.png)
+    ![](./img/supportedBoards/2789-181016-mcu32-ma320207.png)
 
 ## 2.5 Demonstration board
 
 - [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a)
 
-  ![](./../img/supportedBoards/220920-mc16-photo-ev18h47a-angle-transparent.png)
+  ![](./img/supportedBoards/220920-mc16-photo-ev18h47a-angle-transparent.png)
 
   - The connections and use of the board for the various examples is given here: [MCLV_48V_300W_demoBoard.md](./MCLV_48V_300W_demoBoard.md)
 
 - [DSPIC33CK LOW VOLTAGE MOTOR CONTROL (LVMC) DEVELOPMENT BOARD](https://www.microchip.com/en-us/development-tool/DM330031)
 
-  ![](./../img/supportedBoards/3182-dm330031.jpg)
+  ![](./img/supportedBoards/3182-dm330031.jpg)
 
-  - The connections and use of the board for the various examples is given here: [LVMC_demoBoard.md](./LVMC_demoBoard.md)
+  - The connections and use of the board for the various examples is given here: [LVMC_demoBoard.md](./01_supportedBoard_LVMC_demoBoard.md)
 
 - [DSPICDEM™ MCLV-2 DEVELOPMENT BOARD ](https://www.microchip.com/en-us/development-tool/dm330021-2)
 
-  ![](./../img/supportedBoards/F7989578-01.png)
+  ![](./img/supportedBoards/F7989578-01.png)
 
   - The connections and use of the board for the various examples is given here: [MCLV2_demoBoard.md](./MCLV2_demoBoard.md)
 
