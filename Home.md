@@ -2,6 +2,8 @@
 
 # Welcome to the ctrl+elec wiki!
 
+[![View ctrl-elec on File Exchange](https://www.mathworks.com/matlabcentral/images/matlab-file-exchange.svg)](https://fr.mathworks.com/matlabcentral/fileexchange/135637-ctrl-elec)
+
 The ctrl + elec project aims at developing embedded advanced control strategies for Synchronous motors from surface mounted motors to reluctance motors. For more informations on the project, visit [www.ctrl-elec.fr](https://www.ctrl-elec.fr/)
 
 ## Authors
@@ -23,6 +25,10 @@ This website comes with the you tube page [@ctrl_elec](https://www.youtube.com/@
 ### Supported Boards
 
 - [Supported Boards](01_supportedBoard_SupportedBoards)
+  - [MCLV_48V_300W_demoBoard](01_supportedBoard_MCLV_48V_300W_demoBoard)
+  - [LVMC_demoBoard](01_supportedBoard_LVMC_demoBoard)
+  - [MCLV2_demoBoard](01_supportedBoard_MCLV2_demoBoard)
+
 
 ### Basic vector control
 
