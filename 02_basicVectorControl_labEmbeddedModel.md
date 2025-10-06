@@ -2,17 +2,11 @@
 
 For a successful experimental velocity vector control, the control strategy needs to be initially applied in simulation. A simulation of the motor and it's control is proposed in the section. The simulation permits to develop the embedded Simulink file.
 
-- [Simulation](#simu)
 - [Open Loop solution](#openloop)
+- [Simulation](#simu)
 - [Closed Loop solution](#closedloop)
 
-## Simulation<a name="simu"></a>
 
-- Download and open the simulation file [**MCU_vectorControl_Simulation.slx**](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/MCU_vectorControl_Simulation.slx) and the script [**MCU_initVectorControlParameters.m**](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/MCU_initVectorControlParameters.m)
-
-![](./img/ctrlelecLab/Simulation/simulinkSimulation.png)
-
-To run this simulink model, first run the mfile and then run the simulink file. Explore the simulation file and the different modes.
 
 ## Open a template Model
 
@@ -74,6 +68,14 @@ $$
 - You should visualize the following plot:
 
 ![](./img/ctrlelecLab/Embedded/plotol.png)
+
+## Simulation<a name="simu"></a>
+
+- Open the simulation file [**MCU_vectorControl_Simulation.slx**](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/MCU_vectorControl_Simulation.slx) and the script [**MCU_initVectorControlParameters.m**](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/MCU_initVectorControlParameters.m)
+
+![](./img/ctrlelecLab/Simulation/simulinkSimulation.png)
+
+To run this simulink model, first run the mfile and then run the simulink file. Explore the simulation file and the different modes.
 
 ## Closed loop control<a name="closedloop"></a>
 

@@ -8,9 +8,17 @@
 
 ## Presentation Slides<a name="slides"></a>
 
-[Click here do Download](00_TutorialSlides.pdf)
+[Click here do Download the Slides](00_TutorialSlides.pdf)
+
+
 
 [![](./img/ctrlelecLab/Slides.png)](00_TutorialSlides.pdf)
+
+[Click here to Download Matlab/Simulink files](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/v20251007.zip)
+
+[![](./img/MatlabSimulinkIcon.png)](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/v20251007.zip)
+
+
 
 ## Objectives <a name="Objectives"></a>
 
