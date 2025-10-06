@@ -10,12 +10,12 @@
 
 
 ## Basic vector control
-- [Vector control tutorial](02_basicVectorControl)
-- [ctrl+elec lab](ctrlelecLab)
-  - [Getting Started](labGettingStarted)
-  - [Block configuration for Motor Control](labBlockconfigurationforMotorControl)
-  - [Embedded Simulink model](labEmbeddedModelv2)
-  - [Observer design](Observerdesign)
+- [Vector Control Tutorial](02_basicVectorControl)
+- [ctrl+elec Lab Introduction](02_basicVectorControl_labIntro)
+  - [Hardware Specification](02_basicVectorControl_labHardwareSpecifications)
+  - [Block Configuration for Motor Control](02_basicVectorControl_labBlockConfigurationForMotorControl)
+  - [Embedded Motor Control](02_basicVectorControl_labEmbeddedModel)
+  - [Motor Speed Observer Design](02_basicVectorControl_labObserverDesign)
 
 
 ## Advanced control

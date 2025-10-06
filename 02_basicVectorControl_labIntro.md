@@ -48,20 +48,20 @@ Here, the goal is to guide users step by step towards the experimental implement
 
 ## Content <a name="content"></a>
 
-Here are described the steps in order to apply the filed oriented control solution proposed on the website [ctrl-elec.fr](https://ctrl-elec.fr/motor_control_university.html).
+Here are described the steps to apply vector control solution proposed on the website [ctrl-elec.fr](https://ctrl-elec.fr/motor_control_university.html).
 
-### [Getting Started](labGettingStarted)
+### [Hardware Specification](02_basicVectorControl_labHardwareSpecifications)
 
-It describes the the hardware and software requirement for this control strategy. The motor and its parameters are presented.
+It describes the hardware and software requirement for this control strategy. The motor and its parameters are prposed.
 
-### [Block configuration for Motor Control](labBlockconfigurationforMotorControl) 
+### [Block Configuration for Motor Control](02_basicVectorControl_labBlockConfigurationForMotorControl)
 
-The Simulink model configuration is detailed in this page. The different inputs/outputs blocs used for motor control are described.
+The Simulink model configuration is detailed in this page. The different inputs/outputs blocs used for motor control are detailled.
 
-### [Embedded Simulink model](labEmbeddedModelv2)
+### [Embedded Motor Control](02_basicVectorControl_labEmbeddedModel)
 
 For a successful experimental velocity vector control, the control strategy needs to be initially applied in simulation. A simulation of the motor and it's control is proposed in the section. The simulation permits to develop the embedded Simulink file.
 
-### [Observer design](Observerdesign)
+### [Motor Speed Observer Design](02_basicVectorControl_labObserverDesign)
 
 This page describes the steps for designing an observer using MATLAB/Simulink's External Mode, by using experimental datasets replayed offline in a Simulink model, before validating it experimentally.

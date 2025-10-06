@@ -38,11 +38,11 @@ Additional resources, including tutorials and demonstrations, are available on o
 
 ### Basic Vector Control
 - [Vector Control Tutorial](02_basicVectorControl)
-- [ctrl+elec Lab](ctrlelecLab)
-  - [Getting Started](labGettingStarted)
-  - [Block Configuration for Motor Control](labBlockconfigurationforMotorControl)
-  - [Embedded Simulink Model](labEmbeddedModelv2)
-  - [Observer Design](Observerdesign)
+- [ctrl+elec Lab Introduction](02_basicVectorControl_labIntro)
+  - [Hardware Specification](02_basicVectorControl_labHardwareSpecifications)
+  - [Block Configuration for Motor Control](02_basicVectorControl_labBlockConfigurationForMotorControl)
+  - [Embedded Motor Control](02_basicVectorControl_labEmbeddedModel)
+  - [Motor Speed Observer Design](02_basicVectorControl_labObserverDesign)
 
 ### Advanced Control
 - [Vector Control with Field Weakening](https://github.com/rdelpoux/ctrl-elec/tree/main/MCU/fieldWeakening)

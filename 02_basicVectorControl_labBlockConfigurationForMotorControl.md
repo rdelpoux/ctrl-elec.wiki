@@ -1,39 +1,9 @@
 # Block configuration for Motor Control
 
-- [Install Device Block for Simulink toolbox](toolbox)
 - [System Configuration](#config)
 - [Blink a LED](#led)
 - [Read Potentiometer on UART](#pot)
 - [Motor interface](#motor)
-
-## Install Device Block for Simulink toolbox <a name="toolbox"></a>
-
-- # PC Configuration
-
-  - Add the DFP pack to MPLABX
-
-    - Open MPLAB X IDE
-
-     ![](./img/general/mplab-xide.png)
-
-    - Download the [DFP packs here](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/DFP/Microchip.dsPIC33AK-MC_DFP-1.1.76.atpack)
-    - Open the Packs window in **Tools>Packs**
-    - Click on install **Install or Uninstall Packs>Install Pack From Local Source** 
-
-    ![](./img/ctrlelecLab/Congif/LocalSource.png)
-
-    
-
-- Install Mplab Device Block for Simulink toolbox
-
-  - Start Matlab
-
-  ![](./img/general/Matlab_Logo.png)
-
-  - Download the toolbox [**Mplab Device Block for Simulink**](https://github.com/LubinKerhuel/MPLAB-Device-Blocks-for-Simulink/raw/refs/heads/master/MCHP_Install_Blockset_3_59_2024_12_20_1420.mltbx)
-  - Run  the toolbox **MCHP_Install_Blockset_3_*.mltbx**
-
-- You may start to play with the toolboxe!
 
 ## System Configuration <a name="config"></a>
 
@@ -216,3 +186,4 @@ The quadrature encoder peripheral block provide position which can be reseted  w
 
 <img src="./img/ctrlelecLab/TowardMotorControl/QEI_main.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/QEI_Pos.png" width="400"><img src="./img/ctrlelecLab/TowardMotorControl/QEI_Speed.png" width="400">
 
+## [Back to lab Introduction](02_basicVectorControl_labIntro)

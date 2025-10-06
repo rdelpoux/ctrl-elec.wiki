@@ -67,4 +67,5 @@ The pinout of the [MCS MCLV-48V-300W Development Board](https://www.microchip.co
 |                              Ib                              |                             AN1                              |
 |                            V_BUS                             |                             AN6                              |
 
+## [Back to lab Introduction](02_basicVectorControl_labIntro)
 
