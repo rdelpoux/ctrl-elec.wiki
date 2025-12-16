@@ -7,6 +7,12 @@
 
 ## System Configuration <a name="config"></a>
 
+Download the package from [github](https://github.com/MPLAB-Blockset/MPLAB-Device-Blocks-for-Simulink/releases) and run install.p script.
+
+The install.p script provides flexibility to set the installation destination for systems with administration rights limitations.
+
+[Direct download](https://github.com/MPLAB-Blockset/MPLAB-Device-Blocks-for-Simulink/archive/refs/tags/v3.62.zip)
+
 The Mplab Solution do not support continuous time. Indeed micro-controllers are themselves discrete. 
 
 - The first step is to define the Simulink model settings as follow : 
