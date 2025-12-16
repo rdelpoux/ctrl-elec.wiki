@@ -14,12 +14,6 @@
 
 [![](./img/ctrlelecLab/Slides.png)](00_TutorialSlides.pdf)
 
-[Click here to Download Matlab/Simulink files](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/v20251007.zip)
-
-[![](./img/MatlabSimulinkIcon.png)](https://github.com/rdelpoux/ctrl-elec/raw/refs/heads/main/MCU/ctrlelecLab/v20251007.zip)
-
-
-
 ## Objectives <a name="Objectives"></a>
 
 This section provides a Lab to understand the keys for Rapid Control Prototyping of synchronous motor. Originally intended to 5th year students in the [electrical engineering department](http://ge.insa-lyon.fr/) of [INSA Lyon](http://www.insa-lyon.fr/) for the [CCSA](http://ge-option5a.insa-lyon.fr/content/ccsa-commande-de-convertisseurs-et-de-systemes-dactionnement) option, the objective of these pages is to propose an initiation to the programming environment toolbox [MPLAB Device Blocks for Simulink](https://www.mathworks.com/matlabcentral/fileexchange/71892). It allows targeting Microchip Microcontrollers directly from the Matlab-Simulink environment. 
