@@ -43,7 +43,7 @@ For a successful experimental velocity vector control, the control strategy need
 ## Open loop control<a name="openloop"></a>
 
 - On the model, you may add the LED blink blocks realized previously to ensure that the microcontroller is working correctly
-- Add also the UART Tx-Matlab Block To visualize the signals using tue Serial Link. ![](./img/ctrlelecLab/Embedded/OpenLoop.png)
+- Add also the UART Tx-Matlab Block To visualize the signals using the Serial Link. ![](./img/ctrlelecLab/Embedded/OpenLoop.png)
 
 - On the PWM input of the template, add three sinusoidal functions
 

@@ -9,9 +9,7 @@
 
 Download the package from [github](https://github.com/MPLAB-Blockset/MPLAB-Device-Blocks-for-Simulink/releases) and run install.p script.
 
-The install.p script provides flexibility to set the installation destination for systems with administration rights limitations.
-
-[Direct download](https://github.com/MPLAB-Blockset/MPLAB-Device-Blocks-for-Simulink/archive/refs/tags/v3.62.zip)
+Download the MCHP_Install_Blockset_\*.mltbx file to install the toolbox. 
 
 The Mplab Solution do not support continuous time. Indeed micro-controllers are themselves discrete. 
 
