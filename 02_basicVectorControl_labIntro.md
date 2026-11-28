@@ -8,7 +8,7 @@
 
 ## Presentation Slides<a name="slides"></a>
 
-[Click here do Download the Slides](00_TutorialSlides.pdf)
+[Click here to download the Slides](00_TutorialSlides.pdf)
 
 
 
@@ -16,13 +16,13 @@
 
 ## Objectives <a name="Objectives"></a>
 
-This section provides a Lab to understand the keys for Rapid Control Prototyping of synchronous motor. Originally intended to 5th year students in the [electrical engineering department](http://ge.insa-lyon.fr/) of [INSA Lyon](http://www.insa-lyon.fr/) for the [CCSA](http://ge-option5a.insa-lyon.fr/content/ccsa-commande-de-convertisseurs-et-de-systemes-dactionnement) option, the objective of these pages is to propose an initiation to the programming environment toolbox [MPLAB Device Blocks for Simulink](https://www.mathworks.com/matlabcentral/fileexchange/71892). It allows targeting Microchip Microcontrollers directly from the Matlab-Simulink environment. 
+This section provides a Lab to understand the keys for Rapid Control Prototyping of synchronous motor. Originally intended for 5th year students in the [electrical engineering department](http://ge.insa-lyon.fr/) of [INSA Lyon](http://www.insa-lyon.fr/) for the [CCSA](http://ge-option5a.insa-lyon.fr/content/ccsa-commande-de-convertisseurs-et-de-systemes-dactionnement) option, the objective of these pages is to propose an initiation to the programming environment toolbox [MPLAB Device Blocks for Simulink](https://www.mathworks.com/matlabcentral/fileexchange/71892). It allows targeting Microchip Microcontrollers directly from the MATLAB-Simulink environment. 
 
-Developing embedded code for microcontrollers requires skills that are out of scope of the curriculum of control system engineers which is typically limited to high level tools like Matlab/Simulink and Rapid Control Prototyping tools like dSPACE or Speedgoat. This task is often left to embedded system engineers who are specialists of hardware architecture but have little knowledge in control theory. It is clear that there is a lack of engineers able to deal with the full process from control design to hardware implementation. 
+Developing embedded code for microcontrollers requires skills that are out of scope of the curriculum of control system engineers which is typically limited to high level tools like MATLAB/Simulink and Rapid Control Prototyping tools like dSPACE or Speedgoat. This task is often left to embedded system engineers who are specialists of hardware architecture but have little knowledge in control theory. It is clear that there is a lack of engineers able to deal with the full process from control design to hardware implementation. 
 
-This observation is also confirmed by the increasing desire of students in control system courses to learn how to implement algorithms directly on dedicated hardware. Based on this assessment, it has been decided to propose a simple and fast methodology for RCP based on the interface of a microcontroller directly with Matlab/Simulink by taking advantage of the graphical interface provided by the Microchip Technology MPLAB device blocks for Simulink. 
+This observation is also confirmed by the increasing desire of students in control system courses to learn how to implement algorithms directly on dedicated hardware. Based on this assessment, it has been decided to propose a simple and fast methodology for RCP based on the interface of a microcontroller directly with MATLAB/Simulink by taking advantage of the graphical interface provided by the Microchip Technology MPLAB device blocks for Simulink. 
 
-The objective is not to hide and make totally transparent the code generation but on the contrary to make it accessible in order to tackle the problems that arise from this implementation. In addition to the teaching benefit, the second objective is to fill the gap between convenient but expensive RCP platforms and complex but cheaper microcontroller tools. The developed methodology will speed up the implementation of advanced control algorithms on real hardware by removing the phase of coding on the target :
+The objective is not to hide and make totally transparent the code generation but on the contrary to make it accessible in order to tackle the problems that arise from this implementation. In addition to the teaching benefit, the second objective is to fill the gap between convenient but expensive RCP platforms and complex but cheaper microcontroller tools. The developed methodology will speed up the implementation of advanced control algorithms on real hardware by removing the phase of coding on the target:
 
 <img src="./img/ctrlelecLab/design_process.png" width="500">
 
@@ -54,15 +54,15 @@ Here are described the steps to apply vector control solution proposed on the we
 
 ### [Hardware Specification](02_basicVectorControl_labHardwareSpecifications)
 
-It describes the hardware and software requirement for this control strategy. The motor and its parameters are prposed.
+It describes the hardware and software requirements for this control strategy. The motor and its parameters are proposed.
 
 ### [Block Configuration for Motor Control](02_basicVectorControl_labBlockConfigurationForMotorControl)
 
-The Simulink model configuration is detailed in this page. The different inputs/outputs blocs used for motor control are detailled.
+The Simulink model configuration is detailed in this page. The different inputs/outputs blocks used for motor control are detailed.
 
 ### [Embedded Motor Control](02_basicVectorControl_labEmbeddedModel)
 
-For a successful experimental velocity vector control, the control strategy needs to be initially applied in simulation. A simulation of the motor and it's control is proposed in the section. The simulation permits to develop the embedded Simulink file.
+For a successful experimental velocity vector control, the control strategy needs to be initially applied in simulation. A simulation of the motor and its control is proposed in this section. The simulation permits to develop the embedded Simulink file.
 
 ### [Motor Speed Observer Design](02_basicVectorControl_labObserverDesign)
 

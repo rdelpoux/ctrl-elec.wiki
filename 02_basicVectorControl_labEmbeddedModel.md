@@ -1,6 +1,6 @@
 # Embedded model
 
-For a successful experimental velocity vector control, the control strategy needs to be initially applied in simulation. A simulation of the motor and it's control is proposed in the section. The simulation permits to develop the embedded Simulink file.
+For a successful experimental velocity vector control, the control strategy needs to be initially applied in simulation. A simulation of the motor and its control is proposed in this section. The simulation permits to develop the embedded Simulink file.
 
 - [Open Loop solution](#openloop)
 - [Simulation](#simu)
@@ -12,17 +12,17 @@ For a successful experimental velocity vector control, the control strategy need
 
 - Start Simulink. 
 
-- In the Simulink Start Page, create a model from the template : MCLV 48V 300W - dsPIC33AK128MV106 DIM
+- In the Simulink Start Page, create a model from the template: MCLV 48V 300W - dsPIC33AK128MV106 DIM
 
   ![](./img/ctrlelecLab/Embedded/template.png)
 
-- A Simulink model opens :
+- A Simulink model opens:
 
   ![](./img/ctrlelecLab/Embedded/ModelFromTemplate.png)
 
-  - This model requires some configurations to be adapted to the motor parameters. Double click on the Board Subsystem and configure following parameters : 
+  - This model requires some configurations to be adapted to the motor parameters. Double click on the Board Subsystem and configure following parameters:
 
-    - Set Board Variants as **Internal Op-amp**. It allows the use on micro-controller internal operational amplifier for ADC measurements
+    - Set Board Variants as **Internal Op-amp**. It allows the use of micro-controller internal operational amplifier for ADC measurements
 
     - Set motor pole pairs to **4**
 
@@ -32,18 +32,18 @@ For a successful experimental velocity vector control, the control strategy need
 
     - Save the model. 
 
-    - A the end the block should looks like : 
+    - At the end the block should look like:
 
       <img src="./img/ctrlelecLab/Embedded/BoardConfig.png" style="zoom:75%;" />
 
-    - To not hesitate to click on the gray arrow in the left bottom conner of the block to open the template and feel free to explore the Simulink model. 
+    - Do not hesitate to click on the gray arrow in the left bottom corner of the block to open the template and feel free to explore the Simulink model. 
 
   ![](./img/ctrlelecLab/Embedded/TemplateMod.png)
 
 ## Open loop control<a name="openloop"></a>
 
 - On the model, you may add the LED blink blocks realized previously to ensure that the microcontroller is working correctly
-- Add also the UART Tx-Matlab Block To visualize the signals using the Serial Link. ![](./img/ctrlelecLab/Embedded/OpenLoop.png)
+- Add also the UART Tx-Matlab Block to visualize the signals using the Serial Link. ![](./img/ctrlelecLab/Embedded/OpenLoop.png)
 
 - On the PWM input of the template, add three sinusoidal functions
 
@@ -61,7 +61,7 @@ $$
 
 
 
-- To visualize the signals with **picgui**, download the [**DataVisu.m**](https://raw.githubusercontent.com/rdelpoux/ctrl-elec/refs/heads/main/MCU/ctrlelecLab/DataVisu.m) script, and write **DataVisu** in the main window as follows. This will allow you the visualize the different signals properly.
+- To visualize the signals with **picgui**, download the [**DataVisu.m**](https://raw.githubusercontent.com/rdelpoux/ctrl-elec/refs/heads/main/MCU/ctrlelecLab/DataVisu.m) script, and write **DataVisu** in the main window as follows. This will allow you to visualize the different signals properly.
 
 ![](./img/ctrlelecLab/Embedded/PuiguiOL.png)
 
@@ -75,7 +75,7 @@ $$
 
 ![](./img/ctrlelecLab/Simulation/simulinkSimulation.png)
 
-To run this simulink model, first run the mfile and then run the simulink file. Explore the simulation file and the different modes.
+To run this Simulink model, first run the mfile and then run the simulink file. Explore the simulation file and the different modes.
 
 ## Closed loop control<a name="closedloop"></a>
 
@@ -83,7 +83,7 @@ To run this simulink model, first run the mfile and then run the simulink file. 
 
 - Migrate the controller from simulation to the motor program step by step. 
 
-  - Try first the park transformation 
+  - Try first the Park transformation 
 
   ![](./img/ctrlelecLab/Embedded/ParkClosedLoop.png)
 

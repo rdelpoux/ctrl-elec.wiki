@@ -5,7 +5,7 @@
 ## Table of contents
 
 1. [Motor specifications](#motor)
-3. [Hardware configuration ]("config")
+3. [Hardware configuration](#config)
 
 ## Motor specifications <a name="motor"></a>
 
@@ -15,7 +15,7 @@
 
 The proposed motor for this experimentation is a Permanent Magnet Synchronous Motor (PMSM)
 
-[Teknic-2310P motor](https://www.digikey.fr/fr/products/detail/texas-instruments/LVSERVOMTR/5005342). The motor parameters are :
+[Teknic-2310P motor](https://www.digikey.fr/fr/products/detail/texas-instruments/LVSERVOMTR/5005342). The motor parameters are:
 
 | Parameter         | Value                 |
 | ----------------- | --------------------- |
@@ -28,11 +28,11 @@ The proposed motor for this experimentation is a Permanent Magnet Synchronous Mo
 | Inertia           | J =1.10^-5 kg.m^2     |
 | Fluid friction    | f = 1.10^-5 N.m.s/rad |
 
-The motor parameters have been identified on-line using the procedure described on the video : 
+The motor parameters have been identified on-line using the procedure described on the video:
 
 ["All In One" motor Parameters Identification and control embedded in a dsPIC DSCs](https://www.youtube.com/watch?v=YwpB8wvrOGs)
 
-Further details can be found on the identification procedure can be found in the article available [here](https://www.sciencedirect.com/science/article/abs/pii/S0967066114000458):
+Further details on the identification procedure can be found in the article available [here](https://www.sciencedirect.com/science/article/abs/pii/S0967066114000458):
 
 - R. Delpoux, M. Bodson, T. Floquet, Parameter estimation of permanent magnet stepper motors without mechanical sensors, Control Engineering Practice, Volume 26, 2014, Pages 178-187.
 
@@ -40,7 +40,7 @@ The motor is equipped with an incremental encoder. The encoder has 1000 counts/r
 
 ## Hardware configuration <a name="config"></a>
 
-The pinout of the [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a) with the [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A) is described in from datasheets. The table below provide important pinout informations:
+The pinout of the [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a) with the [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A) is described in the datasheets. The table below provides important pinout information:
 
 | [MCS MCLV-48V-300W Development Board](https://www.microchip.com/en-us/development-tool/ev18h47a) | [dsPIC33AK128MC106](https://www.microchip.com/en-us/development-tool/EV68M17A) |
 | :----------------------------------------------------------: | :----------------------------------------------------------: |
